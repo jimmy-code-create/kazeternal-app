@@ -1,0 +1,266 @@
+[
+ {
+  "id": "word-001",
+  "word": "BREEZE",
+  "hintEn": "A gentle wind",
+  "hintZh": "微风"
+ },
+ {
+  "id": "word-002",
+  "word": "ETERNAL",
+  "hintEn": "Without end",
+  "hintZh": "永恒的"
+ },
+ {
+  "id": "word-003",
+  "word": "HARBOR",
+  "hintEn": "A safe place for boats",
+  "hintZh": "港湾"
+ },
+ {
+  "id": "word-004",
+  "word": "LANTERN",
+  "hintEn": "A light you can carry",
+  "hintZh": "灯笼"
+ },
+ {
+  "id": "word-005",
+  "word": "MEADOW",
+  "hintEn": "A field of grass and flowers",
+  "hintZh": "草地"
+ },
+ {
+  "id": "word-006",
+  "word": "RIVER",
+  "hintEn": "Water that keeps moving",
+  "hintZh": "河流"
+ },
+ {
+  "id": "word-007",
+  "word": "WHISPER",
+  "hintEn": "A very quiet voice",
+  "hintZh": "耳语"
+ },
+ {
+  "id": "word-008",
+  "word": "PROMISE",
+  "hintEn": "A word you keep",
+  "hintZh": "承诺"
+ },
+ {
+  "id": "word-009",
+  "word": "SUNRISE",
+  "hintEn": "The day begins with it",
+  "hintZh": "日出"
+ },
+ {
+  "id": "word-010",
+  "word": "SUMMER",
+  "hintEn": "The warm season",
+  "hintZh": "夏天"
+ },
+ {
+  "id": "word-011",
+  "word": "GARDEN",
+  "hintEn": "Where flowers grow",
+  "hintZh": "花园"
+ },
+ {
+  "id": "word-012",
+  "word": "LETTER",
+  "hintEn": "A message on paper",
+  "hintZh": "信件"
+ },
+ {
+  "id": "word-013",
+  "word": "MEMORY",
+  "hintEn": "Something you remember",
+  "hintZh": "回忆"
+ },
+ {
+  "id": "word-014",
+  "word": "MIRROR",
+  "hintEn": "It shows your face",
+  "hintZh": "镜子"
+ },
+ {
+  "id": "word-015",
+  "word": "ORBIT",
+  "hintEn": "The path around a star",
+  "hintZh": "轨道"
+ },
+ {
+  "id": "word-016",
+  "word": "PEBBLE",
+  "hintEn": "A small smooth stone",
+  "hintZh": "小石子"
+ },
+ {
+  "id": "word-017",
+  "word": "PLANET",
+  "hintEn": "Earth is one",
+  "hintZh": "行星"
+ },
+ {
+  "id": "word-018",
+  "word": "RAINBOW",
+  "hintEn": "Colors after rain",
+  "hintZh": "彩虹"
+ },
+ {
+  "id": "word-019",
+  "word": "SILVER",
+  "hintEn": "A shiny gray metal",
+  "hintZh": "银"
+ },
+ {
+  "id": "word-020",
+  "word": "SPARK",
+  "hintEn": "A tiny flash of fire",
+  "hintZh": "火花"
+ },
+ {
+  "id": "word-021",
+  "word": "STARLIGHT",
+  "hintEn": "It reaches us from far away",
+  "hintZh": "星光"
+ },
+ {
+  "id": "word-022",
+  "word": "TIDE",
+  "hintEn": "The sea moves in and out",
+  "hintZh": "潮汐"
+ },
+ {
+  "id": "word-023",
+  "word": "VELVET",
+  "hintEn": "A soft fabric",
+  "hintZh": "天鹅绒"
+ },
+ {
+  "id": "word-024",
+  "word": "WINDOW",
+  "hintEn": "You look through it",
+  "hintZh": "窗户"
+ },
+ {
+  "id": "word-025",
+  "word": "WINTER",
+  "hintEn": "The cold season",
+  "hintZh": "冬天"
+ },
+ {
+  "id": "word-026",
+  "word": "CANDLE",
+  "hintEn": "It burns with a small flame",
+  "hintZh": "蜡烛"
+ },
+ {
+  "id": "word-027",
+  "word": "CLOUD",
+  "hintEn": "It floats in the sky",
+  "hintZh": "云"
+ },
+ {
+  "id": "word-028",
+  "word": "DREAM",
+  "hintEn": "It happens when you sleep",
+  "hintZh": "梦"
+ },
+ {
+  "id": "word-029",
+  "word": "EMBER",
+  "hintEn": "A glowing bit of fire",
+  "hintZh": "余烬"
+ },
+ {
+  "id": "word-030",
+  "word": "FLOWER",
+  "hintEn": "It blooms",
+  "hintZh": "花"
+ },
+ {
+  "id": "word-031",
+  "word": "FOREST",
+  "hintEn": "Many trees together",
+  "hintZh": "森林"
+ },
+ {
+  "id": "word-032",
+  "word": "FUTURE",
+  "hintEn": "It has not happened yet",
+  "hintZh": "未来"
+ },
+ {
+  "id": "word-033",
+  "word": "ISLAND",
+  "hintEn": "Land surrounded by water",
+  "hintZh": "岛屿"
+ },
+ {
+  "id": "word-034",
+  "word": "JOURNEY",
+  "hintEn": "A trip from one place to another",
+  "hintZh": "旅程"
+ },
+ {
+  "id": "word-035",
+  "word": "KINDNESS",
+  "hintEn": "Care given freely",
+  "hintZh": "善意"
+ },
+ {
+  "id": "word-036",
+  "word": "LIGHT",
+  "hintEn": "It helps you see",
+  "hintZh": "光"
+ },
+ {
+  "id": "word-037",
+  "word": "MOON",
+  "hintEn": "It shines at night",
+  "hintZh": "月亮"
+ },
+ {
+  "id": "word-038",
+  "word": "OCEAN",
+  "hintEn": "A very large sea",
+  "hintZh": "海洋"
+ },
+ {
+  "id": "word-039",
+  "word": "PETAL",
+  "hintEn": "Part of a flower",
+  "hintZh": "花瓣"
+ },
+ {
+  "id": "word-040",
+  "word": "QUIET",
+  "hintEn": "Almost no sound",
+  "hintZh": "安静"
+ },
+ {
+  "id": "word-041",
+  "word": "SHELTER",
+  "hintEn": "It keeps you safe",
+  "hintZh": "庇护所"
+ },
+ {
+  "id": "word-042",
+  "word": "STORY",
+  "hintEn": "It has a beginning and an end",
+  "hintZh": "故事"
+ },
+ {
+  "id": "word-043",
+  "word": "TRAIL",
+  "hintEn": "A path through nature",
+  "hintZh": "小径"
+ },
+ {
+  "id": "word-044",
+  "word": "VOICE",
+  "hintEn": "You speak with it",
+  "hintZh": "声音"
+ }
+]

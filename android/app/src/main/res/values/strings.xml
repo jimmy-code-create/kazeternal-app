@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kazeternal</string>
+    <string name="title_activity_main">Kazeternal</string>
+    <string name="package_name">com.kazeternal.app</string>
+    <string name="custom_url_scheme">com.kazeternal.app</string>
+</resources>

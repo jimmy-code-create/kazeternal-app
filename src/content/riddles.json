@@ -1,0 +1,324 @@
+[
+ {
+  "id": "riddle-001",
+  "en": "I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?",
+  "zh": "我没有嘴却能说话，没有耳朵却能听见。我没有身体，却会在风里活过来。我是什么？",
+  "enAnswer": "An echo",
+  "zhAnswer": "回声"
+ },
+ {
+  "id": "riddle-002",
+  "en": "The more you take, the more you leave behind. What am I?",
+  "zh": "你拿走越多，留下的也越多。我是什么？",
+  "enAnswer": "Footsteps",
+  "zhAnswer": "脚印"
+ },
+ {
+  "id": "riddle-003",
+  "en": "I have keys but no locks, space but no room. You can enter, but not go outside. What am I?",
+  "zh": "我有钥匙却没有锁，有空间却没有房间。你可以进来，却出不去。我是什么？",
+  "enAnswer": "A keyboard",
+  "zhAnswer": "键盘"
+ },
+ {
+  "id": "riddle-004",
+  "en": "What has to be broken before you can use it?",
+  "zh": "必须在被打破之后才能使用的是什么？",
+  "enAnswer": "An egg",
+  "zhAnswer": "鸡蛋"
+ },
+ {
+  "id": "riddle-005",
+  "en": "I am not alive, but I grow. I do not have lungs, but I need air. What am I?",
+  "zh": "我不是生命，却会生长。我没有肺，却需要空气。我是什么？",
+  "enAnswer": "Fire",
+  "zhAnswer": "火"
+ },
+ {
+  "id": "riddle-006",
+  "en": "What gets wetter as it dries?",
+  "zh": "越擦干，反而越湿的是什么？",
+  "enAnswer": "A towel",
+  "zhAnswer": "毛巾"
+ },
+ {
+  "id": "riddle-007",
+  "en": "What has a head and a tail but no body?",
+  "zh": "有头有尾，却没有身体的是什么？",
+  "enAnswer": "A coin",
+  "zhAnswer": "硬币"
+ },
+ {
+  "id": "riddle-008",
+  "en": "What goes up but never comes down?",
+  "zh": "一直向上，却从不落下来的是什么？",
+  "enAnswer": "Your age",
+  "zhAnswer": "年龄"
+ },
+ {
+  "id": "riddle-009",
+  "en": "What can travel all around the world while staying in one corner?",
+  "zh": "可以环游世界，却一直待在一个角落的是什么？",
+  "enAnswer": "A postage stamp",
+  "zhAnswer": "邮票"
+ },
+ {
+  "id": "riddle-010",
+  "en": "What has many teeth but never bites?",
+  "zh": "有很多牙齿，却从不咬人的是什么？",
+  "enAnswer": "A comb",
+  "zhAnswer": "梳子"
+ },
+ {
+  "id": "riddle-011",
+  "en": "What has words but never speaks?",
+  "zh": "有千言万语，却从不开口的是什么？",
+  "enAnswer": "A book",
+  "zhAnswer": "书"
+ },
+ {
+  "id": "riddle-012",
+  "en": "What has a neck but no head?",
+  "zh": "有脖子却没有头的是什么？",
+  "enAnswer": "A bottle",
+  "zhAnswer": "瓶子"
+ },
+ {
+  "id": "riddle-013",
+  "en": "What has hands but cannot clap?",
+  "zh": "有手却不会鼓掌的是什么？",
+  "enAnswer": "A clock",
+  "zhAnswer": "时钟"
+ },
+ {
+  "id": "riddle-014",
+  "en": "What has cities but no houses, forests but no trees, and rivers but no water?",
+  "zh": "有城市却没有房屋，有森林却没有树，有河流却没有水的是什么？",
+  "enAnswer": "A map",
+  "zhAnswer": "地图"
+ },
+ {
+  "id": "riddle-015",
+  "en": "What can fill a room but takes up no space?",
+  "zh": "可以填满一个房间，却不占任何空间的是什么？",
+  "enAnswer": "Light",
+  "zhAnswer": "光"
+ },
+ {
+  "id": "riddle-016",
+  "en": "What has one eye but cannot see?",
+  "zh": "只有一只眼睛，却看不见的是什么？",
+  "enAnswer": "A needle",
+  "zhAnswer": "针"
+ },
+ {
+  "id": "riddle-017",
+  "en": "What runs but never walks, has a bed but never sleeps?",
+  "zh": "会奔跑却从不走路，有河床却从不睡觉的是什么？",
+  "enAnswer": "A river",
+  "zhAnswer": "河流"
+ },
+ {
+  "id": "riddle-018",
+  "en": "What has an endless supply of letters but never writes?",
+  "zh": "有取之不尽的字，却从不写字的是什么？",
+  "enAnswer": "A mailbox",
+  "zhAnswer": "邮箱"
+ },
+ {
+  "id": "riddle-019",
+  "en": "What belongs to you, but other people use it more than you do?",
+  "zh": "属于你，却被别人用得比你还多的是什么？",
+  "enAnswer": "Your name",
+  "zhAnswer": "你的名字"
+ },
+ {
+  "id": "riddle-020",
+  "en": "What has a thumb and four fingers but is not alive?",
+  "zh": "有拇指和四根手指，却不是活物的是什么？",
+  "enAnswer": "A glove",
+  "zhAnswer": "手套"
+ },
+ {
+  "id": "riddle-021",
+  "en": "What can be cracked, made, told, and played?",
+  "zh": "可以被敲开、被编造、被讲述，也可以被玩的是什么？",
+  "enAnswer": "A joke",
+  "zhAnswer": "笑话"
+ },
+ {
+  "id": "riddle-022",
+  "en": "What has a heart that does not beat?",
+  "zh": "有一颗不会跳动的心的是什么？",
+  "enAnswer": "An artichoke",
+  "zhAnswer": "洋蓟"
+ },
+ {
+  "id": "riddle-023",
+  "en": "I shrink every time I am used. What am I?",
+  "zh": "每次被使用，我都会变小。我是什么？",
+  "enAnswer": "A bar of soap",
+  "zhAnswer": "一块肥皂"
+ },
+ {
+  "id": "riddle-024",
+  "en": "What is full of holes but still holds water?",
+  "zh": "浑身是洞，却依然能装水的是什么？",
+  "enAnswer": "A sponge",
+  "zhAnswer": "海绵"
+ },
+ {
+  "id": "riddle-025",
+  "en": "What can you catch but never throw?",
+  "zh": "你能接住，却永远扔不出去的是什么？",
+  "enAnswer": "A cold",
+  "zhAnswer": "感冒"
+ },
+ {
+  "id": "riddle-026",
+  "en": "What goes through cities and fields but never moves?",
+  "zh": "穿过城市和田野，却从不移动的是什么？",
+  "enAnswer": "A road",
+  "zhAnswer": "道路"
+ },
+ {
+  "id": "riddle-027",
+  "en": "What has one foot but no legs?",
+  "zh": "只有一只脚，却没有腿的是什么？",
+  "enAnswer": "A ruler",
+  "zhAnswer": "尺子"
+ },
+ {
+  "id": "riddle-028",
+  "en": "What is so fragile that saying its name breaks it?",
+  "zh": "它是如此脆弱，只要说出它的名字，它就会破碎。是什么？",
+  "enAnswer": "Silence",
+  "zhAnswer": "沉默"
+ },
+ {
+  "id": "riddle-029",
+  "en": "What has no beginning, end, or middle?",
+  "zh": "没有开始，没有结尾，也没有中间的是什么？",
+  "enAnswer": "A circle",
+  "zhAnswer": "圆"
+ },
+ {
+  "id": "riddle-030",
+  "en": "I have branches, but no fruit, trunk, or leaves. What am I?",
+  "zh": "我有分枝，却没有果实、树干或叶子。我是什么？",
+  "enAnswer": "A bank",
+  "zhAnswer": "银行"
+ },
+ {
+  "id": "riddle-031",
+  "en": "What can you keep after giving it to someone?",
+  "zh": "给了别人之后，你依然拥有的东西是什么？",
+  "enAnswer": "Your word",
+  "zhAnswer": "你的承诺"
+ },
+ {
+  "id": "riddle-032",
+  "en": "What building has the most stories?",
+  "zh": "哪座建筑拥有最多的“故事”（楼层）？",
+  "enAnswer": "A library",
+  "zhAnswer": "图书馆"
+ },
+ {
+  "id": "riddle-033",
+  "en": "What tastes better than it smells?",
+  "zh": "闻起来一般，尝起来却更好的是什么？",
+  "enAnswer": "A tongue",
+  "zhAnswer": "舌头"
+ },
+ {
+  "id": "riddle-034",
+  "en": "I am always in front of you but can never be seen. What am I?",
+  "zh": "我一直在你前面，却永远看不见。我是什么？",
+  "enAnswer": "The future",
+  "zhAnswer": "未来"
+ },
+ {
+  "id": "riddle-035",
+  "en": "What has four wheels and flies?",
+  "zh": "有四个轮子，还会“飞”的是什么？",
+  "enAnswer": "A garbage truck",
+  "zhAnswer": "垃圾车"
+ },
+ {
+  "id": "riddle-036",
+  "en": "What goes down but never goes up?",
+  "zh": "只会下降，却从不上升的是什么？",
+  "enAnswer": "Rain",
+  "zhAnswer": "雨"
+ },
+ {
+  "id": "riddle-037",
+  "en": "What has many rings but no fingers?",
+  "zh": "有很多“戒指”（环），却没有手指的是什么？",
+  "enAnswer": "A phone",
+  "zhAnswer": "电话"
+ },
+ {
+  "id": "riddle-038",
+  "en": "What is easy to get into but hard to get out of?",
+  "zh": "很容易进去，却很难出来的是什么？",
+  "enAnswer": "Trouble",
+  "zhAnswer": "麻烦"
+ },
+ {
+  "id": "riddle-039",
+  "en": "What did the ocean say to the beach?",
+  "zh": "海洋对海滩说了什么？",
+  "enAnswer": "Nothing, it just waved.",
+  "zhAnswer": "什么也没说，它只是挥了挥手（海浪）。"
+ },
+ {
+  "id": "riddle-040",
+  "en": "What has a bed but never sleeps, and a mouth but never eats?",
+  "zh": "有床却从不睡觉，有嘴却从不吃东西的是什么？",
+  "enAnswer": "A river",
+  "zhAnswer": "河流"
+ },
+ {
+  "id": "riddle-041",
+  "en": "What is orange and sounds like a parrot?",
+  "zh": "什么是橙色的，而且听起来像鹦鹉？",
+  "enAnswer": "A carrot",
+  "zhAnswer": "胡萝卜"
+ },
+ {
+  "id": "riddle-042",
+  "en": "What can be sweet, sour, salty, or bitter, but has no calories?",
+  "zh": "可以是甜、酸、咸或苦，却没有卡路里的是什么？",
+  "enAnswer": "A word",
+  "zhAnswer": "一句话"
+ },
+ {
+  "id": "riddle-043",
+  "en": "What gets bigger the more you take away from it?",
+  "zh": "你拿走得越多，它反而越大的是什么？",
+  "enAnswer": "A hole",
+  "zhAnswer": "洞"
+ },
+ {
+  "id": "riddle-044",
+  "en": "What has a bottom at the top?",
+  "zh": "顶部就是底部的是什么？",
+  "enAnswer": "Your legs",
+  "zhAnswer": "你的双腿"
+ },
+ {
+  "id": "riddle-045",
+  "en": "What can be opened but not closed?",
+  "zh": "可以被打开，却无法被关上的是什么？",
+  "enAnswer": "An eye",
+  "zhAnswer": "眼睛"
+ },
+ {
+  "id": "riddle-046",
+  "en": "What has knots but no rope?",
+  "zh": "有结却没有绳子的是什么？",
+  "enAnswer": "A tree",
+  "zhAnswer": "树"
+ }
+]

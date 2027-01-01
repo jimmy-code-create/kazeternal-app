@@ -1,0 +1,752 @@
+[
+ {
+  "id": "friend-001",
+  "en": "What is a small thing your closest friend does that makes your day better?",
+  "zh": "你最好的朋友做的什么小事，会让你的这一天变好？"
+ },
+ {
+  "id": "friend-002",
+  "en": "What is a small thing your family does that makes your day better?",
+  "zh": "你的家人做的什么小事，会让你的这一天变好？"
+ },
+ {
+  "id": "friend-003",
+  "en": "What is a small thing a childhood friend does that makes your day better?",
+  "zh": "一位儿时的朋友做的什么小事，会让你的这一天变好？"
+ },
+ {
+  "id": "friend-004",
+  "en": "What is a small thing a teacher who changed something in you does that makes your day better?",
+  "zh": "一位改变过你的老师做的什么小事，会让你的这一天变好？"
+ },
+ {
+  "id": "friend-005",
+  "en": "What is a small thing a sibling or cousin does that makes your day better?",
+  "zh": "你的兄弟姐妹或表亲做的什么小事，会让你的这一天变好？"
+ },
+ {
+  "id": "friend-006",
+  "en": "What is a small thing a grandparent does that makes your day better?",
+  "zh": "你的爷爷奶奶或外公外婆做的什么小事，会让你的这一天变好？"
+ },
+ {
+  "id": "friend-007",
+  "en": "What is a small thing your future self does that makes your day better?",
+  "zh": "未来的自己做的什么小事，会让你的这一天变好？"
+ },
+ {
+  "id": "friend-008",
+  "en": "What is a small thing a stranger who once helped you does that makes your day better?",
+  "zh": "一位曾帮过你的陌生人做的什么小事，会让你的这一天变好？"
+ },
+ {
+  "id": "friend-009",
+  "en": "What is a small thing a friend who always listens does that makes your day better?",
+  "zh": "一个总会听你说话的朋友做的什么小事，会让你的这一天变好？"
+ },
+ {
+  "id": "friend-010",
+  "en": "What is a small thing a friend you have not seen in years does that makes your day better?",
+  "zh": "多年未见的朋友做的什么小事，会让你的这一天变好？"
+ },
+ {
+  "id": "friend-011",
+  "en": "What is a tradition you would start with your closest friend?",
+  "zh": "你想和你最好的朋友一起开始什么小传统？"
+ },
+ {
+  "id": "friend-012",
+  "en": "What is a tradition you would start with your family?",
+  "zh": "你想和你的家人一起开始什么小传统？"
+ },
+ {
+  "id": "friend-013",
+  "en": "What is a tradition you would start with a childhood friend?",
+  "zh": "你想和一位儿时的朋友一起开始什么小传统？"
+ },
+ {
+  "id": "friend-014",
+  "en": "What is a tradition you would start with a teacher who changed something in you?",
+  "zh": "你想和一位改变过你的老师一起开始什么小传统？"
+ },
+ {
+  "id": "friend-015",
+  "en": "What is a tradition you would start with a sibling or cousin?",
+  "zh": "你想和你的兄弟姐妹或表亲一起开始什么小传统？"
+ },
+ {
+  "id": "friend-016",
+  "en": "What is a tradition you would start with a grandparent?",
+  "zh": "你想和你的爷爷奶奶或外公外婆一起开始什么小传统？"
+ },
+ {
+  "id": "friend-017",
+  "en": "What is a tradition you would start with your future self?",
+  "zh": "你想和未来的自己一起开始什么小传统？"
+ },
+ {
+  "id": "friend-018",
+  "en": "What is a tradition you would start with a stranger who once helped you?",
+  "zh": "你想和一位曾帮过你的陌生人一起开始什么小传统？"
+ },
+ {
+  "id": "friend-019",
+  "en": "What is a tradition you would start with a friend who always listens?",
+  "zh": "你想和一个总会听你说话的朋友一起开始什么小传统？"
+ },
+ {
+  "id": "friend-020",
+  "en": "What is a tradition you would start with a friend you have not seen in years?",
+  "zh": "你想和多年未见的朋友一起开始什么小传统？"
+ },
+ {
+  "id": "friend-021",
+  "en": "What is a place you would love to visit with your closest friend?",
+  "zh": "你想和你最好的朋友一起去哪里？"
+ },
+ {
+  "id": "friend-022",
+  "en": "What is a place you would love to visit with your family?",
+  "zh": "你想和你的家人一起去哪里？"
+ },
+ {
+  "id": "friend-023",
+  "en": "What is a place you would love to visit with a childhood friend?",
+  "zh": "你想和一位儿时的朋友一起去哪里？"
+ },
+ {
+  "id": "friend-024",
+  "en": "What is a place you would love to visit with a teacher who changed something in you?",
+  "zh": "你想和一位改变过你的老师一起去哪里？"
+ },
+ {
+  "id": "friend-025",
+  "en": "What is a place you would love to visit with a sibling or cousin?",
+  "zh": "你想和你的兄弟姐妹或表亲一起去哪里？"
+ },
+ {
+  "id": "friend-026",
+  "en": "What is a place you would love to visit with a grandparent?",
+  "zh": "你想和你的爷爷奶奶或外公外婆一起去哪里？"
+ },
+ {
+  "id": "friend-027",
+  "en": "What is a place you would love to visit with your future self?",
+  "zh": "你想和未来的自己一起去哪里？"
+ },
+ {
+  "id": "friend-028",
+  "en": "What is a place you would love to visit with a stranger who once helped you?",
+  "zh": "你想和一位曾帮过你的陌生人一起去哪里？"
+ },
+ {
+  "id": "friend-029",
+  "en": "What is a place you would love to visit with a friend who always listens?",
+  "zh": "你想和一个总会听你说话的朋友一起去哪里？"
+ },
+ {
+  "id": "friend-030",
+  "en": "What is a place you would love to visit with a friend you have not seen in years?",
+  "zh": "你想和多年未见的朋友一起去哪里？"
+ },
+ {
+  "id": "friend-031",
+  "en": "What song would be on the soundtrack of your friendship with your closest friend?",
+  "zh": "你和你最好的朋友的友谊，会配哪一首歌？"
+ },
+ {
+  "id": "friend-032",
+  "en": "What song would be on the soundtrack of your friendship with your family?",
+  "zh": "你和你的家人的友谊，会配哪一首歌？"
+ },
+ {
+  "id": "friend-033",
+  "en": "What song would be on the soundtrack of your friendship with a childhood friend?",
+  "zh": "你和一位儿时的朋友的友谊，会配哪一首歌？"
+ },
+ {
+  "id": "friend-034",
+  "en": "What song would be on the soundtrack of your friendship with a teacher who changed something in you?",
+  "zh": "你和一位改变过你的老师的友谊，会配哪一首歌？"
+ },
+ {
+  "id": "friend-035",
+  "en": "What song would be on the soundtrack of your friendship with a sibling or cousin?",
+  "zh": "你和你的兄弟姐妹或表亲的友谊，会配哪一首歌？"
+ },
+ {
+  "id": "friend-036",
+  "en": "What song would be on the soundtrack of your friendship with a grandparent?",
+  "zh": "你和你的爷爷奶奶或外公外婆的友谊，会配哪一首歌？"
+ },
+ {
+  "id": "friend-037",
+  "en": "What song would be on the soundtrack of your friendship with your future self?",
+  "zh": "你和未来的自己的友谊，会配哪一首歌？"
+ },
+ {
+  "id": "friend-038",
+  "en": "What song would be on the soundtrack of your friendship with a stranger who once helped you?",
+  "zh": "你和一位曾帮过你的陌生人的友谊，会配哪一首歌？"
+ },
+ {
+  "id": "friend-039",
+  "en": "What song would be on the soundtrack of your friendship with a friend who always listens?",
+  "zh": "你和一个总会听你说话的朋友的友谊，会配哪一首歌？"
+ },
+ {
+  "id": "friend-040",
+  "en": "What song would be on the soundtrack of your friendship with a friend you have not seen in years?",
+  "zh": "你和多年未见的朋友的友谊，会配哪一首歌？"
+ },
+ {
+  "id": "friend-041",
+  "en": "What is a silly inside joke you would invent with your closest friend?",
+  "zh": "你想和你最好的朋友发明一个什么傻傻的专属梗？"
+ },
+ {
+  "id": "friend-042",
+  "en": "What is a silly inside joke you would invent with your family?",
+  "zh": "你想和你的家人发明一个什么傻傻的专属梗？"
+ },
+ {
+  "id": "friend-043",
+  "en": "What is a silly inside joke you would invent with a childhood friend?",
+  "zh": "你想和一位儿时的朋友发明一个什么傻傻的专属梗？"
+ },
+ {
+  "id": "friend-044",
+  "en": "What is a silly inside joke you would invent with a teacher who changed something in you?",
+  "zh": "你想和一位改变过你的老师发明一个什么傻傻的专属梗？"
+ },
+ {
+  "id": "friend-045",
+  "en": "What is a silly inside joke you would invent with a sibling or cousin?",
+  "zh": "你想和你的兄弟姐妹或表亲发明一个什么傻傻的专属梗？"
+ },
+ {
+  "id": "friend-046",
+  "en": "What is a silly inside joke you would invent with a grandparent?",
+  "zh": "你想和你的爷爷奶奶或外公外婆发明一个什么傻傻的专属梗？"
+ },
+ {
+  "id": "friend-047",
+  "en": "What is a silly inside joke you would invent with your future self?",
+  "zh": "你想和未来的自己发明一个什么傻傻的专属梗？"
+ },
+ {
+  "id": "friend-048",
+  "en": "What is a silly inside joke you would invent with a stranger who once helped you?",
+  "zh": "你想和一位曾帮过你的陌生人发明一个什么傻傻的专属梗？"
+ },
+ {
+  "id": "friend-049",
+  "en": "What is a silly inside joke you would invent with a friend who always listens?",
+  "zh": "你想和一个总会听你说话的朋友发明一个什么傻傻的专属梗？"
+ },
+ {
+  "id": "friend-050",
+  "en": "What is a silly inside joke you would invent with a friend you have not seen in years?",
+  "zh": "你想和多年未见的朋友发明一个什么傻傻的专属梗？"
+ },
+ {
+  "id": "friend-051",
+  "en": "What is the best gift you could give your closest friend that money cannot buy?",
+  "zh": "有什么礼物是花钱买不到、却最适合送给你最好的朋友的？"
+ },
+ {
+  "id": "friend-052",
+  "en": "What is the best gift you could give your family that money cannot buy?",
+  "zh": "有什么礼物是花钱买不到、却最适合送给你的家人的？"
+ },
+ {
+  "id": "friend-053",
+  "en": "What is the best gift you could give a childhood friend that money cannot buy?",
+  "zh": "有什么礼物是花钱买不到、却最适合送给一位儿时的朋友的？"
+ },
+ {
+  "id": "friend-054",
+  "en": "What is the best gift you could give a teacher who changed something in you that money cannot buy?",
+  "zh": "有什么礼物是花钱买不到、却最适合送给一位改变过你的老师的？"
+ },
+ {
+  "id": "friend-055",
+  "en": "What is the best gift you could give a sibling or cousin that money cannot buy?",
+  "zh": "有什么礼物是花钱买不到、却最适合送给你的兄弟姐妹或表亲的？"
+ },
+ {
+  "id": "friend-056",
+  "en": "What is the best gift you could give a grandparent that money cannot buy?",
+  "zh": "有什么礼物是花钱买不到、却最适合送给你的爷爷奶奶或外公外婆的？"
+ },
+ {
+  "id": "friend-057",
+  "en": "What is the best gift you could give your future self that money cannot buy?",
+  "zh": "有什么礼物是花钱买不到、却最适合送给未来的自己的？"
+ },
+ {
+  "id": "friend-058",
+  "en": "What is the best gift you could give a stranger who once helped you that money cannot buy?",
+  "zh": "有什么礼物是花钱买不到、却最适合送给一位曾帮过你的陌生人的？"
+ },
+ {
+  "id": "friend-059",
+  "en": "What is the best gift you could give a friend who always listens that money cannot buy?",
+  "zh": "有什么礼物是花钱买不到、却最适合送给一个总会听你说话的朋友的？"
+ },
+ {
+  "id": "friend-060",
+  "en": "What is the best gift you could give a friend you have not seen in years that money cannot buy?",
+  "zh": "有什么礼物是花钱买不到、却最适合送给多年未见的朋友的？"
+ },
+ {
+  "id": "friend-061",
+  "en": "What would a perfect lazy day with your closest friend look like?",
+  "zh": "和你最好的朋友一起度过完美懒散的一天，会是什么样？"
+ },
+ {
+  "id": "friend-062",
+  "en": "What would a perfect lazy day with your family look like?",
+  "zh": "和你的家人一起度过完美懒散的一天，会是什么样？"
+ },
+ {
+  "id": "friend-063",
+  "en": "What would a perfect lazy day with a childhood friend look like?",
+  "zh": "和一位儿时的朋友一起度过完美懒散的一天，会是什么样？"
+ },
+ {
+  "id": "friend-064",
+  "en": "What would a perfect lazy day with a teacher who changed something in you look like?",
+  "zh": "和一位改变过你的老师一起度过完美懒散的一天，会是什么样？"
+ },
+ {
+  "id": "friend-065",
+  "en": "What would a perfect lazy day with a sibling or cousin look like?",
+  "zh": "和你的兄弟姐妹或表亲一起度过完美懒散的一天，会是什么样？"
+ },
+ {
+  "id": "friend-066",
+  "en": "What would a perfect lazy day with a grandparent look like?",
+  "zh": "和你的爷爷奶奶或外公外婆一起度过完美懒散的一天，会是什么样？"
+ },
+ {
+  "id": "friend-067",
+  "en": "What would a perfect lazy day with your future self look like?",
+  "zh": "和未来的自己一起度过完美懒散的一天，会是什么样？"
+ },
+ {
+  "id": "friend-068",
+  "en": "What would a perfect lazy day with a stranger who once helped you look like?",
+  "zh": "和一位曾帮过你的陌生人一起度过完美懒散的一天，会是什么样？"
+ },
+ {
+  "id": "friend-069",
+  "en": "What would a perfect lazy day with a friend who always listens look like?",
+  "zh": "和一个总会听你说话的朋友一起度过完美懒散的一天，会是什么样？"
+ },
+ {
+  "id": "friend-070",
+  "en": "What would a perfect lazy day with a friend you have not seen in years look like?",
+  "zh": "和多年未见的朋友一起度过完美懒散的一天，会是什么样？"
+ },
+ {
+  "id": "friend-071",
+  "en": "What is one thing you always want to ask your closest friend?",
+  "zh": "有什么问题，是你一直想问你最好的朋友的？"
+ },
+ {
+  "id": "friend-072",
+  "en": "What is one thing you always want to ask your family?",
+  "zh": "有什么问题，是你一直想问你的家人的？"
+ },
+ {
+  "id": "friend-073",
+  "en": "What is one thing you always want to ask a childhood friend?",
+  "zh": "有什么问题，是你一直想问一位儿时的朋友的？"
+ },
+ {
+  "id": "friend-074",
+  "en": "What is one thing you always want to ask a teacher who changed something in you?",
+  "zh": "有什么问题，是你一直想问一位改变过你的老师的？"
+ },
+ {
+  "id": "friend-075",
+  "en": "What is one thing you always want to ask a sibling or cousin?",
+  "zh": "有什么问题，是你一直想问你的兄弟姐妹或表亲的？"
+ },
+ {
+  "id": "friend-076",
+  "en": "What is one thing you always want to ask a grandparent?",
+  "zh": "有什么问题，是你一直想问你的爷爷奶奶或外公外婆的？"
+ },
+ {
+  "id": "friend-077",
+  "en": "What is one thing you always want to ask your future self?",
+  "zh": "有什么问题，是你一直想问未来的自己的？"
+ },
+ {
+  "id": "friend-078",
+  "en": "What is one thing you always want to ask a stranger who once helped you?",
+  "zh": "有什么问题，是你一直想问一位曾帮过你的陌生人的？"
+ },
+ {
+  "id": "friend-079",
+  "en": "What is one thing you always want to ask a friend who always listens?",
+  "zh": "有什么问题，是你一直想问一个总会听你说话的朋友的？"
+ },
+ {
+  "id": "friend-080",
+  "en": "What is one thing you always want to ask a friend you have not seen in years?",
+  "zh": "有什么问题，是你一直想问多年未见的朋友的？"
+ },
+ {
+  "id": "friend-081",
+  "en": "How would you cheer your closest friend up on a hard day?",
+  "zh": "在你最好的朋友难过的时候，你会怎样让对方好受一点？"
+ },
+ {
+  "id": "friend-082",
+  "en": "How would you cheer your family up on a hard day?",
+  "zh": "在你的家人难过的时候，你会怎样让对方好受一点？"
+ },
+ {
+  "id": "friend-083",
+  "en": "How would you cheer a childhood friend up on a hard day?",
+  "zh": "在一位儿时的朋友难过的时候，你会怎样让对方好受一点？"
+ },
+ {
+  "id": "friend-084",
+  "en": "How would you cheer a teacher who changed something in you up on a hard day?",
+  "zh": "在一位改变过你的老师难过的时候，你会怎样让对方好受一点？"
+ },
+ {
+  "id": "friend-085",
+  "en": "How would you cheer a sibling or cousin up on a hard day?",
+  "zh": "在你的兄弟姐妹或表亲难过的时候，你会怎样让对方好受一点？"
+ },
+ {
+  "id": "friend-086",
+  "en": "How would you cheer a grandparent up on a hard day?",
+  "zh": "在你的爷爷奶奶或外公外婆难过的时候，你会怎样让对方好受一点？"
+ },
+ {
+  "id": "friend-087",
+  "en": "How would you cheer your future self up on a hard day?",
+  "zh": "在未来的自己难过的时候，你会怎样让对方好受一点？"
+ },
+ {
+  "id": "friend-088",
+  "en": "How would you cheer a stranger who once helped you up on a hard day?",
+  "zh": "在一位曾帮过你的陌生人难过的时候，你会怎样让对方好受一点？"
+ },
+ {
+  "id": "friend-089",
+  "en": "How would you cheer a friend who always listens up on a hard day?",
+  "zh": "在一个总会听你说话的朋友难过的时候，你会怎样让对方好受一点？"
+ },
+ {
+  "id": "friend-090",
+  "en": "How would you cheer a friend you have not seen in years up on a hard day?",
+  "zh": "在多年未见的朋友难过的时候，你会怎样让对方好受一点？"
+ },
+ {
+  "id": "friend-091",
+  "en": "What is a tiny adventure you could have with your closest friend this month?",
+  "zh": "这个月，你能和你最好的朋友一起完成什么小小冒险？"
+ },
+ {
+  "id": "friend-092",
+  "en": "What is a tiny adventure you could have with your family this month?",
+  "zh": "这个月，你能和你的家人一起完成什么小小冒险？"
+ },
+ {
+  "id": "friend-093",
+  "en": "What is a tiny adventure you could have with a childhood friend this month?",
+  "zh": "这个月，你能和一位儿时的朋友一起完成什么小小冒险？"
+ },
+ {
+  "id": "friend-094",
+  "en": "What is a tiny adventure you could have with a teacher who changed something in you this month?",
+  "zh": "这个月，你能和一位改变过你的老师一起完成什么小小冒险？"
+ },
+ {
+  "id": "friend-095",
+  "en": "What is a tiny adventure you could have with a sibling or cousin this month?",
+  "zh": "这个月，你能和你的兄弟姐妹或表亲一起完成什么小小冒险？"
+ },
+ {
+  "id": "friend-096",
+  "en": "What is a tiny adventure you could have with a grandparent this month?",
+  "zh": "这个月，你能和你的爷爷奶奶或外公外婆一起完成什么小小冒险？"
+ },
+ {
+  "id": "friend-097",
+  "en": "What is a tiny adventure you could have with your future self this month?",
+  "zh": "这个月，你能和未来的自己一起完成什么小小冒险？"
+ },
+ {
+  "id": "friend-098",
+  "en": "What is a tiny adventure you could have with a stranger who once helped you this month?",
+  "zh": "这个月，你能和一位曾帮过你的陌生人一起完成什么小小冒险？"
+ },
+ {
+  "id": "friend-099",
+  "en": "What is a tiny adventure you could have with a friend who always listens this month?",
+  "zh": "这个月，你能和一个总会听你说话的朋友一起完成什么小小冒险？"
+ },
+ {
+  "id": "friend-100",
+  "en": "What is a tiny adventure you could have with a friend you have not seen in years this month?",
+  "zh": "这个月，你能和多年未见的朋友一起完成什么小小冒险？"
+ },
+ {
+  "id": "friend-101",
+  "en": "What is something your closest friend would be surprisingly good at?",
+  "zh": "你最好的朋友会在什么事情上出人意料地擅长？"
+ },
+ {
+  "id": "friend-102",
+  "en": "What is something your family would be surprisingly good at?",
+  "zh": "你的家人会在什么事情上出人意料地擅长？"
+ },
+ {
+  "id": "friend-103",
+  "en": "What is something a childhood friend would be surprisingly good at?",
+  "zh": "一位儿时的朋友会在什么事情上出人意料地擅长？"
+ },
+ {
+  "id": "friend-104",
+  "en": "What is something a teacher who changed something in you would be surprisingly good at?",
+  "zh": "一位改变过你的老师会在什么事情上出人意料地擅长？"
+ },
+ {
+  "id": "friend-105",
+  "en": "What is something a sibling or cousin would be surprisingly good at?",
+  "zh": "你的兄弟姐妹或表亲会在什么事情上出人意料地擅长？"
+ },
+ {
+  "id": "friend-106",
+  "en": "What is something a grandparent would be surprisingly good at?",
+  "zh": "你的爷爷奶奶或外公外婆会在什么事情上出人意料地擅长？"
+ },
+ {
+  "id": "friend-107",
+  "en": "What is something your future self would be surprisingly good at?",
+  "zh": "未来的自己会在什么事情上出人意料地擅长？"
+ },
+ {
+  "id": "friend-108",
+  "en": "What is something a stranger who once helped you would be surprisingly good at?",
+  "zh": "一位曾帮过你的陌生人会在什么事情上出人意料地擅长？"
+ },
+ {
+  "id": "friend-109",
+  "en": "What is something a friend who always listens would be surprisingly good at?",
+  "zh": "一个总会听你说话的朋友会在什么事情上出人意料地擅长？"
+ },
+ {
+  "id": "friend-110",
+  "en": "What is something a friend you have not seen in years would be surprisingly good at?",
+  "zh": "多年未见的朋友会在什么事情上出人意料地擅长？"
+ },
+ {
+  "id": "friend-111",
+  "en": "What is a meal you would cook for your closest friend?",
+  "zh": "你会为你最好的朋友做一顿什么饭？"
+ },
+ {
+  "id": "friend-112",
+  "en": "What is a meal you would cook for your family?",
+  "zh": "你会为你的家人做一顿什么饭？"
+ },
+ {
+  "id": "friend-113",
+  "en": "What is a meal you would cook for a childhood friend?",
+  "zh": "你会为一位儿时的朋友做一顿什么饭？"
+ },
+ {
+  "id": "friend-114",
+  "en": "What is a meal you would cook for a teacher who changed something in you?",
+  "zh": "你会为一位改变过你的老师做一顿什么饭？"
+ },
+ {
+  "id": "friend-115",
+  "en": "What is a meal you would cook for a sibling or cousin?",
+  "zh": "你会为你的兄弟姐妹或表亲做一顿什么饭？"
+ },
+ {
+  "id": "friend-116",
+  "en": "What is a meal you would cook for a grandparent?",
+  "zh": "你会为你的爷爷奶奶或外公外婆做一顿什么饭？"
+ },
+ {
+  "id": "friend-117",
+  "en": "What is a meal you would cook for your future self?",
+  "zh": "你会为未来的自己做一顿什么饭？"
+ },
+ {
+  "id": "friend-118",
+  "en": "What is a meal you would cook for a stranger who once helped you?",
+  "zh": "你会为一位曾帮过你的陌生人做一顿什么饭？"
+ },
+ {
+  "id": "friend-119",
+  "en": "What is a meal you would cook for a friend who always listens?",
+  "zh": "你会为一个总会听你说话的朋友做一顿什么饭？"
+ },
+ {
+  "id": "friend-120",
+  "en": "What is a meal you would cook for a friend you have not seen in years?",
+  "zh": "你会为多年未见的朋友做一顿什么饭？"
+ },
+ {
+  "id": "friend-121",
+  "en": "What is a photo you would love to take with your closest friend?",
+  "zh": "你想和你最好的朋友拍一张什么样的照片？"
+ },
+ {
+  "id": "friend-122",
+  "en": "What is a photo you would love to take with your family?",
+  "zh": "你想和你的家人拍一张什么样的照片？"
+ },
+ {
+  "id": "friend-123",
+  "en": "What is a photo you would love to take with a childhood friend?",
+  "zh": "你想和一位儿时的朋友拍一张什么样的照片？"
+ },
+ {
+  "id": "friend-124",
+  "en": "What is a photo you would love to take with a teacher who changed something in you?",
+  "zh": "你想和一位改变过你的老师拍一张什么样的照片？"
+ },
+ {
+  "id": "friend-125",
+  "en": "What is a photo you would love to take with a sibling or cousin?",
+  "zh": "你想和你的兄弟姐妹或表亲拍一张什么样的照片？"
+ },
+ {
+  "id": "friend-126",
+  "en": "What is a photo you would love to take with a grandparent?",
+  "zh": "你想和你的爷爷奶奶或外公外婆拍一张什么样的照片？"
+ },
+ {
+  "id": "friend-127",
+  "en": "What is a photo you would love to take with your future self?",
+  "zh": "你想和未来的自己拍一张什么样的照片？"
+ },
+ {
+  "id": "friend-128",
+  "en": "What is a photo you would love to take with a stranger who once helped you?",
+  "zh": "你想和一位曾帮过你的陌生人拍一张什么样的照片？"
+ },
+ {
+  "id": "friend-129",
+  "en": "What is a photo you would love to take with a friend who always listens?",
+  "zh": "你想和一个总会听你说话的朋友拍一张什么样的照片？"
+ },
+ {
+  "id": "friend-130",
+  "en": "What is a photo you would love to take with a friend you have not seen in years?",
+  "zh": "你想和多年未见的朋友拍一张什么样的照片？"
+ },
+ {
+  "id": "friend-131",
+  "en": "What is a promise you would like to keep with your closest friend?",
+  "zh": "你想和你最好的朋友守住一个什么约定？"
+ },
+ {
+  "id": "friend-132",
+  "en": "What is a promise you would like to keep with your family?",
+  "zh": "你想和你的家人守住一个什么约定？"
+ },
+ {
+  "id": "friend-133",
+  "en": "What is a promise you would like to keep with a childhood friend?",
+  "zh": "你想和一位儿时的朋友守住一个什么约定？"
+ },
+ {
+  "id": "friend-134",
+  "en": "What is a promise you would like to keep with a teacher who changed something in you?",
+  "zh": "你想和一位改变过你的老师守住一个什么约定？"
+ },
+ {
+  "id": "friend-135",
+  "en": "What is a promise you would like to keep with a sibling or cousin?",
+  "zh": "你想和你的兄弟姐妹或表亲守住一个什么约定？"
+ },
+ {
+  "id": "friend-136",
+  "en": "What is a promise you would like to keep with a grandparent?",
+  "zh": "你想和你的爷爷奶奶或外公外婆守住一个什么约定？"
+ },
+ {
+  "id": "friend-137",
+  "en": "What is a promise you would like to keep with your future self?",
+  "zh": "你想和未来的自己守住一个什么约定？"
+ },
+ {
+  "id": "friend-138",
+  "en": "What is a promise you would like to keep with a stranger who once helped you?",
+  "zh": "你想和一位曾帮过你的陌生人守住一个什么约定？"
+ },
+ {
+  "id": "friend-139",
+  "en": "What is a promise you would like to keep with a friend who always listens?",
+  "zh": "你想和一个总会听你说话的朋友守住一个什么约定？"
+ },
+ {
+  "id": "friend-140",
+  "en": "What is a promise you would like to keep with a friend you have not seen in years?",
+  "zh": "你想和多年未见的朋友守住一个什么约定？"
+ },
+ {
+  "id": "friend-141",
+  "en": "What is the kindest thing you could do for your closest friend this week?",
+  "zh": "这周你能为你最好的朋友做的一件最温柔的小事是什么？"
+ },
+ {
+  "id": "friend-142",
+  "en": "What is the kindest thing you could do for your family this week?",
+  "zh": "这周你能为你的家人做的一件最温柔的小事是什么？"
+ },
+ {
+  "id": "friend-143",
+  "en": "What is the kindest thing you could do for a childhood friend this week?",
+  "zh": "这周你能为一位儿时的朋友做的一件最温柔的小事是什么？"
+ },
+ {
+  "id": "friend-144",
+  "en": "What is the kindest thing you could do for a teacher who changed something in you this week?",
+  "zh": "这周你能为一位改变过你的老师做的一件最温柔的小事是什么？"
+ },
+ {
+  "id": "friend-145",
+  "en": "What is the kindest thing you could do for a sibling or cousin this week?",
+  "zh": "这周你能为你的兄弟姐妹或表亲做的一件最温柔的小事是什么？"
+ },
+ {
+  "id": "friend-146",
+  "en": "What is the kindest thing you could do for a grandparent this week?",
+  "zh": "这周你能为你的爷爷奶奶或外公外婆做的一件最温柔的小事是什么？"
+ },
+ {
+  "id": "friend-147",
+  "en": "What is the kindest thing you could do for your future self this week?",
+  "zh": "这周你能为未来的自己做的一件最温柔的小事是什么？"
+ },
+ {
+  "id": "friend-148",
+  "en": "What is the kindest thing you could do for a stranger who once helped you this week?",
+  "zh": "这周你能为一位曾帮过你的陌生人做的一件最温柔的小事是什么？"
+ },
+ {
+  "id": "friend-149",
+  "en": "What is the kindest thing you could do for a friend who always listens this week?",
+  "zh": "这周你能为一个总会听你说话的朋友做的一件最温柔的小事是什么？"
+ },
+ {
+  "id": "friend-150",
+  "en": "What is the kindest thing you could do for a friend you have not seen in years this week?",
+  "zh": "这周你能为多年未见的朋友做的一件最温柔的小事是什么？"
+ }
+]

@@ -1,0 +1,2102 @@
+[
+ {
+  "id": "wyr-001",
+  "enA": "Would you rather always feel a gentle breeze on your face",
+  "enB": "or be able to talk to animals for one day?",
+  "zhA": "你宁愿脸上一直有温柔的微风",
+  "zhB": "，还是有一天能听懂动物说话？"
+ },
+ {
+  "id": "wyr-002",
+  "enA": "Would you rather always know when someone is thinking of you",
+  "enB": "or live within walking distance of your best friend?",
+  "zhA": "你宁愿总能知道有人在想你",
+  "zhB": "，还是和最好的朋友住在步行可达的地方？"
+ },
+ {
+  "id": "wyr-003",
+  "enA": "Would you rather wake up to the sound of rain",
+  "enB": "or live in a house with a big kitchen table?",
+  "zhA": "你宁愿在雨声里醒来",
+  "zhB": "，还是住在一间有大餐桌的房子里？"
+ },
+ {
+  "id": "wyr-004",
+  "enA": "Would you rather watch a sunset from somewhere new every week",
+  "enB": "or get a postcard from every place you have never visited?",
+  "zhA": "你宁愿每周在一个新地方看日落",
+  "zhB": "，还是收到每一处没去过的地方寄来的明信片？"
+ },
+ {
+  "id": "wyr-005",
+  "enA": "Would you rather have a song that always feels like home",
+  "enB": "or always feel a gentle breeze on your face?",
+  "zhA": "你宁愿有一首永远像家一样的歌",
+  "zhB": "，还是脸上一直有温柔的微风？"
+ },
+ {
+  "id": "wyr-006",
+  "enA": "Would you rather never lose the smell of your favorite season",
+  "enB": "or share a quiet breakfast with someone you love?",
+  "zhA": "你宁愿永远记得最喜欢季节的气味",
+  "zhB": "，还是和爱的人吃一顿安静的早餐？"
+ },
+ {
+  "id": "wyr-007",
+  "enA": "Would you rather be able to send a hug through your phone",
+  "enB": "or have a library that never runs out of books?",
+  "zhA": "你宁愿能隔着手机送出一个拥抱",
+  "zhB": "，还是拥有一座永远读不完的图书馆？"
+ },
+ {
+  "id": "wyr-008",
+  "enA": "Would you rather hear the ocean whenever you miss someone",
+  "enB": "or make a wish that always comes true, once a year?",
+  "zhA": "你宁愿想念一个人时就能听见海",
+  "zhB": "，还是每年有一个一定能实现的愿望？"
+ },
+ {
+  "id": "wyr-009",
+  "enA": "Would you rather have a window seat on every long journey",
+  "enB": "or always find a penny heads up?",
+  "zhA": "你宁愿每段长途都有靠窗的位置",
+  "zhB": "，还是总能捡到正面朝上的硬币？"
+ },
+ {
+  "id": "wyr-010",
+  "enA": "Would you rather keep every handwritten note you receive",
+  "enB": "or be able to pause a perfect hug for ten more seconds?",
+  "zhA": "你宁愿保留收到的每一张手写便条",
+  "zhB": "，还是能让一个完美的拥抱再延长十秒？"
+ },
+ {
+  "id": "wyr-011",
+  "enA": "Would you rather always find the perfect words at the right moment",
+  "enB": "or never lose the smell of your favorite season?",
+  "zhA": "你宁愿在恰当的时刻总能说出恰当的话",
+  "zhB": "，还是永远记得最喜欢季节的气味？"
+ },
+ {
+  "id": "wyr-012",
+  "enA": "Would you rather share a quiet breakfast with someone you love",
+  "enB": "or have a tiny cafe that only you and your friends know?",
+  "zhA": "你宁愿和爱的人吃一顿安静的早餐",
+  "zhB": "，还是有一家只属于你和朋友的小咖啡馆？"
+ },
+ {
+  "id": "wyr-013",
+  "enA": "Would you rather have a garden that blooms all year",
+  "enB": "or always remember the exact sound of a loved one’s laugh?",
+  "zhA": "你宁愿拥有一座四季开花的院子",
+  "zhB": "，还是永远记得爱的人的笑声？"
+ },
+ {
+  "id": "wyr-014",
+  "enA": "Would you rather see the first snow with your favorite people",
+  "enB": "or read a letter that arrives ten years from now?",
+  "zhA": "你宁愿和最喜欢的人一起看初雪",
+  "zhB": "，还是读一封十年后寄来的信？"
+ },
+ {
+  "id": "wyr-015",
+  "enA": "Would you rather remember every dream you have ever had",
+  "enB": "or be able to fix anything with a little tape?",
+  "zhA": "你宁愿记得自己做过的每一个梦",
+  "zhB": "，还是用一点胶带就能修好所有东西？"
+ },
+ {
+  "id": "wyr-016",
+  "enA": "Would you rather always wake up five minutes before your alarm",
+  "enB": "or hear a childhood lullaby whenever you need calm?",
+  "zhA": "你宁愿总能在闹钟响前五分钟醒来",
+  "zhB": "，还是需要安静时就能听见童年的摇篮曲？"
+ },
+ {
+  "id": "wyr-017",
+  "enA": "Would you rather have a tiny cafe that only you and your friends know",
+  "enB": "or always find the perfect words at the right moment?",
+  "zhA": "你宁愿有一家只属于你和朋友的小咖啡馆",
+  "zhB": "，还是在恰当的时刻总能说出恰当的话？"
+ },
+ {
+  "id": "wyr-018",
+  "enA": "Would you rather be able to talk to animals for one day",
+  "enB": "or be able to revisit one perfect afternoon?",
+  "zhA": "你宁愿有一天能听懂动物说话",
+  "zhB": "，还是能重温一个完美的下午？"
+ },
+ {
+  "id": "wyr-019",
+  "enA": "Would you rather carry a little sunlight in your pocket",
+  "enB": "or have a secret handshake with everyone you love?",
+  "zhA": "你宁愿口袋里装着一小束阳光",
+  "zhB": "，还是和每个爱的人都有专属握手？"
+ },
+ {
+  "id": "wyr-020",
+  "enA": "Would you rather always find a parking space right outside",
+  "enB": "or be able to taste a memory from childhood?",
+  "zhA": "你宁愿总能在门口找到停车位",
+  "zhB": "，还是能尝到童年某段记忆的味道？"
+ },
+ {
+  "id": "wyr-021",
+  "enA": "Would you rather have every meal cooked by someone who loves you",
+  "enB": "or always have a book you cannot put down?",
+  "zhA": "你宁愿每一餐都由爱你的人来做",
+  "zhB": "，还是总有一本让你放不下的书？"
+ },
+ {
+  "id": "wyr-022",
+  "enA": "Would you rather be able to revisit one perfect afternoon",
+  "enB": "or have a song that always feels like home?",
+  "zhA": "你宁愿能重温一个完美的下午",
+  "zhB": "，还是有一首永远像家一样的歌？"
+ },
+ {
+  "id": "wyr-023",
+  "enA": "Would you rather have a library that never runs out of books",
+  "enB": "or always wake up five minutes before your alarm?",
+  "zhA": "你宁愿拥有一座永远读不完的图书馆",
+  "zhB": "，还是总能在闹钟响前五分钟醒来？"
+ },
+ {
+  "id": "wyr-024",
+  "enA": "Would you rather hear your favorite song for the first time again",
+  "enB": "or be able to slow down time when you are happy?",
+  "zhA": "你宁愿再听一次最喜欢的歌，像第一次那样",
+  "zhB": "，还是开心的时候可以让时间慢下来？"
+ },
+ {
+  "id": "wyr-025",
+  "enA": "Would you rather always have fresh flowers on the table",
+  "enB": "or have a friend who always answers on the first ring?",
+  "zhA": "你宁愿桌上永远有新鲜的花",
+  "zhB": "，还是有一个总在第一声就接电话的朋友？"
+ },
+ {
+  "id": "wyr-026",
+  "enA": "Would you rather spend a whole day with no notifications",
+  "enB": "or have a mirror that shows your kindest self?",
+  "zhA": "你宁愿一整天没有通知打扰",
+  "zhB": "，还是有一面能照出你最温柔样子的镜子？"
+ },
+ {
+  "id": "wyr-027",
+  "enA": "Would you rather be able to slow down time when you are happy",
+  "enB": "or have a friend who saves you the last bite?",
+  "zhA": "你宁愿开心的时候可以让时间慢下来",
+  "zhB": "，还是有一个会把最后一口留给你的朋友？"
+ },
+ {
+  "id": "wyr-028",
+  "enA": "Would you rather always remember the exact sound of a loved one’s laugh",
+  "enB": "or keep every handwritten note you receive?",
+  "zhA": "你宁愿永远记得爱的人的笑声",
+  "zhB": "，还是保留收到的每一张手写便条？"
+ },
+ {
+  "id": "wyr-029",
+  "enA": "Would you rather live within walking distance of your best friend",
+  "enB": "or have every meal cooked by someone who loves you?",
+  "zhA": "你宁愿和最好的朋友住在步行可达的地方",
+  "zhB": "，还是每一餐都由爱你的人来做？"
+ },
+ {
+  "id": "wyr-030",
+  "enA": "Would you rather have a blanket that is always warm",
+  "enB": "or be the person who always remembers birthdays?",
+  "zhA": "你宁愿有一条永远温暖的毯子",
+  "zhB": "，还是成为那个总能记住别人生日的人？"
+ },
+ {
+  "id": "wyr-031",
+  "enA": "Would you rather take a train through the mountains at sunrise",
+  "enB": "or go stargazing with no plans for tomorrow?",
+  "zhA": "你宁愿在日出时坐火车穿过群山",
+  "zhB": "，还是去看星星，明天没有任何安排？"
+ },
+ {
+  "id": "wyr-032",
+  "enA": "Would you rather be the person who always remembers birthdays",
+  "enB": "or wake up to fresh bread every Saturday?",
+  "zhA": "你宁愿成为那个总能记住别人生日的人",
+  "zhB": "，还是每周六被新鲜面包的香味叫醒？"
+ },
+ {
+  "id": "wyr-033",
+  "enA": "Would you rather have a secret handshake with everyone you love",
+  "enB": "or watch a sunset from somewhere new every week?",
+  "zhA": "你宁愿和每个爱的人都有专属握手",
+  "zhB": "，还是每周在一个新地方看日落？"
+ },
+ {
+  "id": "wyr-034",
+  "enA": "Would you rather make a wish that always comes true, once a year",
+  "enB": "or remember every dream you have ever had?",
+  "zhA": "你宁愿每年有一个一定能实现的愿望",
+  "zhB": "，还是记得自己做过的每一个梦？"
+ },
+ {
+  "id": "wyr-035",
+  "enA": "Would you rather fall asleep under a clear sky full of stars",
+  "enB": "or spend a whole day with no notifications?",
+  "zhA": "你宁愿在满天繁星下入睡",
+  "zhB": "，还是一整天没有通知打扰？"
+ },
+ {
+  "id": "wyr-036",
+  "enA": "Would you rather always have the right snack in your bag",
+  "enB": "or be able to paint the sky any color you want?",
+  "zhA": "你宁愿包里总有刚刚好的零食",
+  "zhB": "，还是能把天空涂成任何你想要的颜色？"
+ },
+ {
+  "id": "wyr-037",
+  "enA": "Would you rather be able to paint the sky any color you want",
+  "enB": "or spend a rainy day doing crafts with friends?",
+  "zhA": "你宁愿能把天空涂成任何你想要的颜色",
+  "zhB": "，还是和朋友们在下雨天做手工？"
+ },
+ {
+  "id": "wyr-038",
+  "enA": "Would you rather have a friend who always answers on the first ring",
+  "enB": "or keep a jar of every place you have traveled?",
+  "zhA": "你宁愿有一个总在第一声就接电话的朋友",
+  "zhB": "，还是用一个玻璃罐收藏去过的每个地方？"
+ },
+ {
+  "id": "wyr-039",
+  "enA": "Would you rather read a letter that arrives ten years from now",
+  "enB": "or have a window seat on every long journey?",
+  "zhA": "你宁愿读一封十年后寄来的信",
+  "zhB": "，还是每段长途都有靠窗的位置？"
+ },
+ {
+  "id": "wyr-040",
+  "enA": "Would you rather live in a house with a big kitchen table",
+  "enB": "or always find a parking space right outside?",
+  "zhA": "你宁愿住在一间有大餐桌的房子里",
+  "zhB": "，还是总能在门口找到停车位？"
+ },
+ {
+  "id": "wyr-041",
+  "enA": "Would you rather celebrate small wins every single day",
+  "enB": "or take a train through the mountains at sunrise?",
+  "zhA": "你宁愿每天都为小小的胜利庆祝",
+  "zhB": "，还是在日出时坐火车穿过群山？"
+ },
+ {
+  "id": "wyr-042",
+  "enA": "Would you rather have a map that shows where your friends are",
+  "enB": "or go stargazing with no plans for tomorrow?",
+  "zhA": "你宁愿有一张能看见朋友在哪里的人地图",
+  "zhB": "，还是去看星星，明天没有任何安排？"
+ },
+ {
+  "id": "wyr-043",
+  "enA": "Would you rather go stargazing with no plans for tomorrow",
+  "enB": "or be able to share a dream with someone?",
+  "zhA": "你宁愿去看星星，明天没有任何安排",
+  "zhB": "，还是能把一个梦分享给另一个人？"
+ },
+ {
+  "id": "wyr-044",
+  "enA": "Would you rather be able to taste a memory from childhood",
+  "enB": "or wake up to the sound of rain?",
+  "zhA": "你宁愿能尝到童年某段记忆的味道",
+  "zhB": "，还是在雨声里醒来？"
+ },
+ {
+  "id": "wyr-045",
+  "enA": "Would you rather always find a penny heads up",
+  "enB": "or see the first snow with your favorite people?",
+  "zhA": "你宁愿总能捡到正面朝上的硬币",
+  "zhB": "，还是和最喜欢的人一起看初雪？"
+ },
+ {
+  "id": "wyr-046",
+  "enA": "Would you rather have a porch built for two rocking chairs",
+  "enB": "or always have fresh flowers on the table?",
+  "zhA": "你宁愿有一个放着两把摇椅的门廊",
+  "zhB": "，还是桌上永远有新鲜的花？"
+ },
+ {
+  "id": "wyr-047",
+  "enA": "Would you rather know what a pet is thinking just by looking at it",
+  "enB": "or always have the right snack in your bag?",
+  "zhA": "你宁愿看一眼就知道宠物在想什么",
+  "zhB": "，还是包里总有刚刚好的零食？"
+ },
+ {
+  "id": "wyr-048",
+  "enA": "Would you rather spend a rainy day doing crafts with friends",
+  "enB": "or know what a pet is thinking just by looking at it?",
+  "zhA": "你宁愿和朋友们在下雨天做手工",
+  "zhB": "，还是看一眼就知道宠物在想什么？"
+ },
+ {
+  "id": "wyr-049",
+  "enA": "Would you rather have a mirror that shows your kindest self",
+  "enB": "or always find the shortest line at the supermarket?",
+  "zhA": "你宁愿有一面能照出你最温柔样子的镜子",
+  "zhB": "，还是在超市总能排到最短的队？"
+ },
+ {
+  "id": "wyr-050",
+  "enA": "Would you rather be able to fix anything with a little tape",
+  "enB": "or hear the ocean whenever you miss someone?",
+  "zhA": "你宁愿用一点胶带就能修好所有东西",
+  "zhB": "，还是想念一个人时就能听见海？"
+ },
+ {
+  "id": "wyr-051",
+  "enA": "Would you rather get a postcard from every place you have never visited",
+  "enB": "or carry a little sunlight in your pocket?",
+  "zhA": "你宁愿收到每一处没去过的地方寄来的明信片",
+  "zhB": "，还是口袋里装着一小束阳光？"
+ },
+ {
+  "id": "wyr-052",
+  "enA": "Would you rather have a favorite mug that never breaks",
+  "enB": "or have a blanket that is always warm?",
+  "zhA": "你宁愿有一个永远摔不碎的喜欢的杯子",
+  "zhB": "，还是有一条永远温暖的毯子？"
+ },
+ {
+  "id": "wyr-053",
+  "enA": "Would you rather be able to share a dream with someone",
+  "enB": "or celebrate small wins every single day?",
+  "zhA": "你宁愿能把一个梦分享给另一个人",
+  "zhB": "，还是每天都为小小的胜利庆祝？"
+ },
+ {
+  "id": "wyr-054",
+  "enA": "Would you rather wake up to fresh bread every Saturday",
+  "enB": "or have a favorite mug that never breaks?",
+  "zhA": "你宁愿每周六被新鲜面包的香味叫醒",
+  "zhB": "，还是有一个永远摔不碎的喜欢的杯子？"
+ },
+ {
+  "id": "wyr-055",
+  "enA": "Would you rather always have a book you cannot put down",
+  "enB": "or always know when someone is thinking of you?",
+  "zhA": "你宁愿总有一本让你放不下的书",
+  "zhB": "，还是总能知道有人在想你？"
+ },
+ {
+  "id": "wyr-056",
+  "enA": "Would you rather be able to pause a perfect hug for ten more seconds",
+  "enB": "or have a garden that blooms all year?",
+  "zhA": "你宁愿能让一个完美的拥抱再延长十秒",
+  "zhB": "，还是拥有一座四季开花的院子？"
+ },
+ {
+  "id": "wyr-057",
+  "enA": "Would you rather have a little boat to row on a quiet lake",
+  "enB": "or hear your favorite song for the first time again?",
+  "zhA": "你宁愿有一条可以在安静湖面上划的小船",
+  "zhB": "，还是再听一次最喜欢的歌，像第一次那样？"
+ },
+ {
+  "id": "wyr-058",
+  "enA": "Would you rather always find the shortest line at the supermarket",
+  "enB": "or fall asleep under a clear sky full of stars?",
+  "zhA": "你宁愿在超市总能排到最短的队",
+  "zhB": "，还是在满天繁星下入睡？"
+ },
+ {
+  "id": "wyr-059",
+  "enA": "Would you rather keep a jar of every place you have traveled",
+  "enB": "or have a porch built for two rocking chairs?",
+  "zhA": "你宁愿用一个玻璃罐收藏去过的每个地方",
+  "zhB": "，还是有一个放着两把摇椅的门廊？"
+ },
+ {
+  "id": "wyr-060",
+  "enA": "Would you rather have a friend who saves you the last bite",
+  "enB": "or have a little boat to row on a quiet lake?",
+  "zhA": "你宁愿有一个会把最后一口留给你的朋友",
+  "zhB": "，还是有一条可以在安静湖面上划的小船？"
+ },
+ {
+  "id": "wyr-061",
+  "enA": "Would you rather hear a childhood lullaby whenever you need calm",
+  "enB": "or be able to send a hug through your phone?",
+  "zhA": "你宁愿需要安静时就能听见童年的摇篮曲",
+  "zhB": "，还是能隔着手机送出一个拥抱？"
+ },
+ {
+  "id": "wyr-062",
+  "enA": "Would you rather always feel a gentle breeze on your face",
+  "enB": "or always have fresh flowers on the table?",
+  "zhA": "你宁愿脸上一直有温柔的微风",
+  "zhB": "，还是桌上永远有新鲜的花？"
+ },
+ {
+  "id": "wyr-063",
+  "enA": "Would you rather always know when someone is thinking of you",
+  "enB": "or always have the right snack in your bag?",
+  "zhA": "你宁愿总能知道有人在想你",
+  "zhB": "，还是包里总有刚刚好的零食？"
+ },
+ {
+  "id": "wyr-064",
+  "enA": "Would you rather wake up to the sound of rain",
+  "enB": "or know what a pet is thinking just by looking at it?",
+  "zhA": "你宁愿在雨声里醒来",
+  "zhB": "，还是看一眼就知道宠物在想什么？"
+ },
+ {
+  "id": "wyr-065",
+  "enA": "Would you rather watch a sunset from somewhere new every week",
+  "enB": "or always find the shortest line at the supermarket?",
+  "zhA": "你宁愿每周在一个新地方看日落",
+  "zhB": "，还是在超市总能排到最短的队？"
+ },
+ {
+  "id": "wyr-066",
+  "enA": "Would you rather have a song that always feels like home",
+  "enB": "or hear the ocean whenever you miss someone?",
+  "zhA": "你宁愿有一首永远像家一样的歌",
+  "zhB": "，还是想念一个人时就能听见海？"
+ },
+ {
+  "id": "wyr-067",
+  "enA": "Would you rather never lose the smell of your favorite season",
+  "enB": "or carry a little sunlight in your pocket?",
+  "zhA": "你宁愿永远记得最喜欢季节的气味",
+  "zhB": "，还是口袋里装着一小束阳光？"
+ },
+ {
+  "id": "wyr-068",
+  "enA": "Would you rather be able to send a hug through your phone",
+  "enB": "or have a blanket that is always warm?",
+  "zhA": "你宁愿能隔着手机送出一个拥抱",
+  "zhB": "，还是有一条永远温暖的毯子？"
+ },
+ {
+  "id": "wyr-069",
+  "enA": "Would you rather hear the ocean whenever you miss someone",
+  "enB": "or celebrate small wins every single day?",
+  "zhA": "你宁愿想念一个人时就能听见海",
+  "zhB": "，还是每天都为小小的胜利庆祝？"
+ },
+ {
+  "id": "wyr-070",
+  "enA": "Would you rather have a window seat on every long journey",
+  "enB": "or have a favorite mug that never breaks?",
+  "zhA": "你宁愿每段长途都有靠窗的位置",
+  "zhB": "，还是有一个永远摔不碎的喜欢的杯子？"
+ },
+ {
+  "id": "wyr-071",
+  "enA": "Would you rather keep every handwritten note you receive",
+  "enB": "or always know when someone is thinking of you?",
+  "zhA": "你宁愿保留收到的每一张手写便条",
+  "zhB": "，还是总能知道有人在想你？"
+ },
+ {
+  "id": "wyr-072",
+  "enA": "Would you rather always find the perfect words at the right moment",
+  "enB": "or have a garden that blooms all year?",
+  "zhA": "你宁愿在恰当的时刻总能说出恰当的话",
+  "zhB": "，还是拥有一座四季开花的院子？"
+ },
+ {
+  "id": "wyr-073",
+  "enA": "Would you rather share a quiet breakfast with someone you love",
+  "enB": "or hear your favorite song for the first time again?",
+  "zhA": "你宁愿和爱的人吃一顿安静的早餐",
+  "zhB": "，还是再听一次最喜欢的歌，像第一次那样？"
+ },
+ {
+  "id": "wyr-074",
+  "enA": "Would you rather have a garden that blooms all year",
+  "enB": "or fall asleep under a clear sky full of stars?",
+  "zhA": "你宁愿拥有一座四季开花的院子",
+  "zhB": "，还是在满天繁星下入睡？"
+ },
+ {
+  "id": "wyr-075",
+  "enA": "Would you rather see the first snow with your favorite people",
+  "enB": "or have a porch built for two rocking chairs?",
+  "zhA": "你宁愿和最喜欢的人一起看初雪",
+  "zhB": "，还是有一个放着两把摇椅的门廊？"
+ },
+ {
+  "id": "wyr-076",
+  "enA": "Would you rather remember every dream you have ever had",
+  "enB": "or have a little boat to row on a quiet lake?",
+  "zhA": "你宁愿记得自己做过的每一个梦",
+  "zhB": "，还是有一条可以在安静湖面上划的小船？"
+ },
+ {
+  "id": "wyr-077",
+  "enA": "Would you rather always wake up five minutes before your alarm",
+  "enB": "or be able to send a hug through your phone?",
+  "zhA": "你宁愿总能在闹钟响前五分钟醒来",
+  "zhB": "，还是能隔着手机送出一个拥抱？"
+ },
+ {
+  "id": "wyr-078",
+  "enA": "Would you rather have a tiny cafe that only you and your friends know",
+  "enB": "or be able to talk to animals for one day?",
+  "zhA": "你宁愿有一家只属于你和朋友的小咖啡馆",
+  "zhB": "，还是有一天能听懂动物说话？"
+ },
+ {
+  "id": "wyr-079",
+  "enA": "Would you rather be able to talk to animals for one day",
+  "enB": "or live within walking distance of your best friend?",
+  "zhA": "你宁愿有一天能听懂动物说话",
+  "zhB": "，还是和最好的朋友住在步行可达的地方？"
+ },
+ {
+  "id": "wyr-080",
+  "enA": "Would you rather carry a little sunlight in your pocket",
+  "enB": "or live in a house with a big kitchen table?",
+  "zhA": "你宁愿口袋里装着一小束阳光",
+  "zhB": "，还是住在一间有大餐桌的房子里？"
+ },
+ {
+  "id": "wyr-081",
+  "enA": "Would you rather always find a parking space right outside",
+  "enB": "or get a postcard from every place you have never visited?",
+  "zhA": "你宁愿总能在门口找到停车位",
+  "zhB": "，还是收到每一处没去过的地方寄来的明信片？"
+ },
+ {
+  "id": "wyr-082",
+  "enA": "Would you rather have every meal cooked by someone who loves you",
+  "enB": "or always feel a gentle breeze on your face?",
+  "zhA": "你宁愿每一餐都由爱你的人来做",
+  "zhB": "，还是脸上一直有温柔的微风？"
+ },
+ {
+  "id": "wyr-083",
+  "enA": "Would you rather be able to revisit one perfect afternoon",
+  "enB": "or share a quiet breakfast with someone you love?",
+  "zhA": "你宁愿能重温一个完美的下午",
+  "zhB": "，还是和爱的人吃一顿安静的早餐？"
+ },
+ {
+  "id": "wyr-084",
+  "enA": "Would you rather have a library that never runs out of books",
+  "enB": "or hear your favorite song for the first time again?",
+  "zhA": "你宁愿拥有一座永远读不完的图书馆",
+  "zhB": "，还是再听一次最喜欢的歌，像第一次那样？"
+ },
+ {
+  "id": "wyr-085",
+  "enA": "Would you rather hear your favorite song for the first time again",
+  "enB": "or make a wish that always comes true, once a year?",
+  "zhA": "你宁愿再听一次最喜欢的歌，像第一次那样",
+  "zhB": "，还是每年有一个一定能实现的愿望？"
+ },
+ {
+  "id": "wyr-086",
+  "enA": "Would you rather always have fresh flowers on the table",
+  "enB": "or always find a penny heads up?",
+  "zhA": "你宁愿桌上永远有新鲜的花",
+  "zhB": "，还是总能捡到正面朝上的硬币？"
+ },
+ {
+  "id": "wyr-087",
+  "enA": "Would you rather spend a whole day with no notifications",
+  "enB": "or be able to pause a perfect hug for ten more seconds?",
+  "zhA": "你宁愿一整天没有通知打扰",
+  "zhB": "，还是能让一个完美的拥抱再延长十秒？"
+ },
+ {
+  "id": "wyr-088",
+  "enA": "Would you rather be able to slow down time when you are happy",
+  "enB": "or never lose the smell of your favorite season?",
+  "zhA": "你宁愿开心的时候可以让时间慢下来",
+  "zhB": "，还是永远记得最喜欢季节的气味？"
+ },
+ {
+  "id": "wyr-089",
+  "enA": "Would you rather always remember the exact sound of a loved one’s laugh",
+  "enB": "or have a tiny cafe that only you and your friends know?",
+  "zhA": "你宁愿永远记得爱的人的笑声",
+  "zhB": "，还是有一家只属于你和朋友的小咖啡馆？"
+ },
+ {
+  "id": "wyr-090",
+  "enA": "Would you rather live within walking distance of your best friend",
+  "enB": "or always remember the exact sound of a loved one’s laugh?",
+  "zhA": "你宁愿和最好的朋友住在步行可达的地方",
+  "zhB": "，还是永远记得爱的人的笑声？"
+ },
+ {
+  "id": "wyr-091",
+  "enA": "Would you rather have a blanket that is always warm",
+  "enB": "or read a letter that arrives ten years from now?",
+  "zhA": "你宁愿有一条永远温暖的毯子",
+  "zhB": "，还是读一封十年后寄来的信？"
+ },
+ {
+  "id": "wyr-092",
+  "enA": "Would you rather take a train through the mountains at sunrise",
+  "enB": "or be able to fix anything with a little tape?",
+  "zhA": "你宁愿在日出时坐火车穿过群山",
+  "zhB": "，还是用一点胶带就能修好所有东西？"
+ },
+ {
+  "id": "wyr-093",
+  "enA": "Would you rather be the person who always remembers birthdays",
+  "enB": "or hear a childhood lullaby whenever you need calm?",
+  "zhA": "你宁愿成为那个总能记住别人生日的人",
+  "zhB": "，还是需要安静时就能听见童年的摇篮曲？"
+ },
+ {
+  "id": "wyr-094",
+  "enA": "Would you rather have a secret handshake with everyone you love",
+  "enB": "or always find the perfect words at the right moment?",
+  "zhA": "你宁愿和每个爱的人都有专属握手",
+  "zhB": "，还是在恰当的时刻总能说出恰当的话？"
+ },
+ {
+  "id": "wyr-095",
+  "enA": "Would you rather make a wish that always comes true, once a year",
+  "enB": "or be able to revisit one perfect afternoon?",
+  "zhA": "你宁愿每年有一个一定能实现的愿望",
+  "zhB": "，还是能重温一个完美的下午？"
+ },
+ {
+  "id": "wyr-096",
+  "enA": "Would you rather fall asleep under a clear sky full of stars",
+  "enB": "or have a secret handshake with everyone you love?",
+  "zhA": "你宁愿在满天繁星下入睡",
+  "zhB": "，还是和每个爱的人都有专属握手？"
+ },
+ {
+  "id": "wyr-097",
+  "enA": "Would you rather always have the right snack in your bag",
+  "enB": "or be able to taste a memory from childhood?",
+  "zhA": "你宁愿包里总有刚刚好的零食",
+  "zhB": "，还是能尝到童年某段记忆的味道？"
+ },
+ {
+  "id": "wyr-098",
+  "enA": "Would you rather be able to paint the sky any color you want",
+  "enB": "or always have a book you cannot put down?",
+  "zhA": "你宁愿能把天空涂成任何你想要的颜色",
+  "zhB": "，还是总有一本让你放不下的书？"
+ },
+ {
+  "id": "wyr-099",
+  "enA": "Would you rather have a friend who always answers on the first ring",
+  "enB": "or have a song that always feels like home?",
+  "zhA": "你宁愿有一个总在第一声就接电话的朋友",
+  "zhB": "，还是有一首永远像家一样的歌？"
+ },
+ {
+  "id": "wyr-100",
+  "enA": "Would you rather read a letter that arrives ten years from now",
+  "enB": "or always wake up five minutes before your alarm?",
+  "zhA": "你宁愿读一封十年后寄来的信",
+  "zhB": "，还是总能在闹钟响前五分钟醒来？"
+ },
+ {
+  "id": "wyr-101",
+  "enA": "Would you rather live in a house with a big kitchen table",
+  "enB": "or be able to slow down time when you are happy?",
+  "zhA": "你宁愿住在一间有大餐桌的房子里",
+  "zhB": "，还是开心的时候可以让时间慢下来？"
+ },
+ {
+  "id": "wyr-102",
+  "enA": "Would you rather celebrate small wins every single day",
+  "enB": "or have a friend who always answers on the first ring?",
+  "zhA": "你宁愿每天都为小小的胜利庆祝",
+  "zhB": "，还是有一个总在第一声就接电话的朋友？"
+ },
+ {
+  "id": "wyr-103",
+  "enA": "Would you rather have a map that shows where your friends are",
+  "enB": "or have a mirror that shows your kindest self?",
+  "zhA": "你宁愿有一张能看见朋友在哪里的人地图",
+  "zhB": "，还是有一面能照出你最温柔样子的镜子？"
+ },
+ {
+  "id": "wyr-104",
+  "enA": "Would you rather go stargazing with no plans for tomorrow",
+  "enB": "or have a friend who saves you the last bite?",
+  "zhA": "你宁愿去看星星，明天没有任何安排",
+  "zhB": "，还是有一个会把最后一口留给你的朋友？"
+ },
+ {
+  "id": "wyr-105",
+  "enA": "Would you rather be able to taste a memory from childhood",
+  "enB": "or keep every handwritten note you receive?",
+  "zhA": "你宁愿能尝到童年某段记忆的味道",
+  "zhB": "，还是保留收到的每一张手写便条？"
+ },
+ {
+  "id": "wyr-106",
+  "enA": "Would you rather always find a penny heads up",
+  "enB": "or have every meal cooked by someone who loves you?",
+  "zhA": "你宁愿总能捡到正面朝上的硬币",
+  "zhB": "，还是每一餐都由爱你的人来做？"
+ },
+ {
+  "id": "wyr-107",
+  "enA": "Would you rather have a porch built for two rocking chairs",
+  "enB": "or be the person who always remembers birthdays?",
+  "zhA": "你宁愿有一个放着两把摇椅的门廊",
+  "zhB": "，还是成为那个总能记住别人生日的人？"
+ },
+ {
+  "id": "wyr-108",
+  "enA": "Would you rather know what a pet is thinking just by looking at it",
+  "enB": "or go stargazing with no plans for tomorrow?",
+  "zhA": "你宁愿看一眼就知道宠物在想什么",
+  "zhB": "，还是去看星星，明天没有任何安排？"
+ },
+ {
+  "id": "wyr-109",
+  "enA": "Would you rather spend a rainy day doing crafts with friends",
+  "enB": "or wake up to fresh bread every Saturday?",
+  "zhA": "你宁愿和朋友们在下雨天做手工",
+  "zhB": "，还是每周六被新鲜面包的香味叫醒？"
+ },
+ {
+  "id": "wyr-110",
+  "enA": "Would you rather have a mirror that shows your kindest self",
+  "enB": "or watch a sunset from somewhere new every week?",
+  "zhA": "你宁愿有一面能照出你最温柔样子的镜子",
+  "zhB": "，还是每周在一个新地方看日落？"
+ },
+ {
+  "id": "wyr-111",
+  "enA": "Would you rather be able to fix anything with a little tape",
+  "enB": "or remember every dream you have ever had?",
+  "zhA": "你宁愿用一点胶带就能修好所有东西",
+  "zhB": "，还是记得自己做过的每一个梦？"
+ },
+ {
+  "id": "wyr-112",
+  "enA": "Would you rather get a postcard from every place you have never visited",
+  "enB": "or spend a whole day with no notifications?",
+  "zhA": "你宁愿收到每一处没去过的地方寄来的明信片",
+  "zhB": "，还是一整天没有通知打扰？"
+ },
+ {
+  "id": "wyr-113",
+  "enA": "Would you rather have a favorite mug that never breaks",
+  "enB": "or be able to paint the sky any color you want?",
+  "zhA": "你宁愿有一个永远摔不碎的喜欢的杯子",
+  "zhB": "，还是能把天空涂成任何你想要的颜色？"
+ },
+ {
+  "id": "wyr-114",
+  "enA": "Would you rather be able to share a dream with someone",
+  "enB": "or spend a rainy day doing crafts with friends?",
+  "zhA": "你宁愿能把一个梦分享给另一个人",
+  "zhB": "，还是和朋友们在下雨天做手工？"
+ },
+ {
+  "id": "wyr-115",
+  "enA": "Would you rather wake up to fresh bread every Saturday",
+  "enB": "or keep a jar of every place you have traveled?",
+  "zhA": "你宁愿每周六被新鲜面包的香味叫醒",
+  "zhB": "，还是用一个玻璃罐收藏去过的每个地方？"
+ },
+ {
+  "id": "wyr-116",
+  "enA": "Would you rather always have a book you cannot put down",
+  "enB": "or have a window seat on every long journey?",
+  "zhA": "你宁愿总有一本让你放不下的书",
+  "zhB": "，还是每段长途都有靠窗的位置？"
+ },
+ {
+  "id": "wyr-117",
+  "enA": "Would you rather be able to pause a perfect hug for ten more seconds",
+  "enB": "or always find a parking space right outside?",
+  "zhA": "你宁愿能让一个完美的拥抱再延长十秒",
+  "zhB": "，还是总能在门口找到停车位？"
+ },
+ {
+  "id": "wyr-118",
+  "enA": "Would you rather have a little boat to row on a quiet lake",
+  "enB": "or take a train through the mountains at sunrise?",
+  "zhA": "你宁愿有一条可以在安静湖面上划的小船",
+  "zhB": "，还是在日出时坐火车穿过群山？"
+ },
+ {
+  "id": "wyr-119",
+  "enA": "Would you rather always find the shortest line at the supermarket",
+  "enB": "or have a map that shows where your friends are?",
+  "zhA": "你宁愿在超市总能排到最短的队",
+  "zhB": "，还是有一张能看见朋友在哪里的人地图？"
+ },
+ {
+  "id": "wyr-120",
+  "enA": "Would you rather keep a jar of every place you have traveled",
+  "enB": "or be able to share a dream with someone?",
+  "zhA": "你宁愿用一个玻璃罐收藏去过的每个地方",
+  "zhB": "，还是能把一个梦分享给另一个人？"
+ },
+ {
+  "id": "wyr-121",
+  "enA": "Would you rather have a friend who saves you the last bite",
+  "enB": "or wake up to the sound of rain?",
+  "zhA": "你宁愿有一个会把最后一口留给你的朋友",
+  "zhB": "，还是在雨声里醒来？"
+ },
+ {
+  "id": "wyr-122",
+  "enA": "Would you rather hear a childhood lullaby whenever you need calm",
+  "enB": "or see the first snow with your favorite people?",
+  "zhA": "你宁愿需要安静时就能听见童年的摇篮曲",
+  "zhB": "，还是和最喜欢的人一起看初雪？"
+ },
+ {
+  "id": "wyr-123",
+  "enA": "Would you rather always feel a gentle breeze on your face",
+  "enB": "or be the person who always remembers birthdays?",
+  "zhA": "你宁愿脸上一直有温柔的微风",
+  "zhB": "，还是成为那个总能记住别人生日的人？"
+ },
+ {
+  "id": "wyr-124",
+  "enA": "Would you rather always know when someone is thinking of you",
+  "enB": "or go stargazing with no plans for tomorrow?",
+  "zhA": "你宁愿总能知道有人在想你",
+  "zhB": "，还是去看星星，明天没有任何安排？"
+ },
+ {
+  "id": "wyr-125",
+  "enA": "Would you rather wake up to the sound of rain",
+  "enB": "or wake up to fresh bread every Saturday?",
+  "zhA": "你宁愿在雨声里醒来",
+  "zhB": "，还是每周六被新鲜面包的香味叫醒？"
+ },
+ {
+  "id": "wyr-126",
+  "enA": "Would you rather watch a sunset from somewhere new every week",
+  "enB": "or have a song that always feels like home?",
+  "zhA": "你宁愿每周在一个新地方看日落",
+  "zhB": "，还是有一首永远像家一样的歌？"
+ },
+ {
+  "id": "wyr-127",
+  "enA": "Would you rather have a song that always feels like home",
+  "enB": "or remember every dream you have ever had?",
+  "zhA": "你宁愿有一首永远像家一样的歌",
+  "zhB": "，还是记得自己做过的每一个梦？"
+ },
+ {
+  "id": "wyr-128",
+  "enA": "Would you rather never lose the smell of your favorite season",
+  "enB": "or spend a whole day with no notifications?",
+  "zhA": "你宁愿永远记得最喜欢季节的气味",
+  "zhB": "，还是一整天没有通知打扰？"
+ },
+ {
+  "id": "wyr-129",
+  "enA": "Would you rather be able to send a hug through your phone",
+  "enB": "or be able to paint the sky any color you want?",
+  "zhA": "你宁愿能隔着手机送出一个拥抱",
+  "zhB": "，还是能把天空涂成任何你想要的颜色？"
+ },
+ {
+  "id": "wyr-130",
+  "enA": "Would you rather hear the ocean whenever you miss someone",
+  "enB": "or spend a rainy day doing crafts with friends?",
+  "zhA": "你宁愿想念一个人时就能听见海",
+  "zhB": "，还是和朋友们在下雨天做手工？"
+ },
+ {
+  "id": "wyr-131",
+  "enA": "Would you rather have a window seat on every long journey",
+  "enB": "or keep a jar of every place you have traveled?",
+  "zhA": "你宁愿每段长途都有靠窗的位置",
+  "zhB": "，还是用一个玻璃罐收藏去过的每个地方？"
+ },
+ {
+  "id": "wyr-132",
+  "enA": "Would you rather keep every handwritten note you receive",
+  "enB": "or have a window seat on every long journey?",
+  "zhA": "你宁愿保留收到的每一张手写便条",
+  "zhB": "，还是每段长途都有靠窗的位置？"
+ },
+ {
+  "id": "wyr-133",
+  "enA": "Would you rather always find the perfect words at the right moment",
+  "enB": "or always find a parking space right outside?",
+  "zhA": "你宁愿在恰当的时刻总能说出恰当的话",
+  "zhB": "，还是总能在门口找到停车位？"
+ },
+ {
+  "id": "wyr-134",
+  "enA": "Would you rather share a quiet breakfast with someone you love",
+  "enB": "or take a train through the mountains at sunrise?",
+  "zhA": "你宁愿和爱的人吃一顿安静的早餐",
+  "zhB": "，还是在日出时坐火车穿过群山？"
+ },
+ {
+  "id": "wyr-135",
+  "enA": "Would you rather have a garden that blooms all year",
+  "enB": "or have a map that shows where your friends are?",
+  "zhA": "你宁愿拥有一座四季开花的院子",
+  "zhB": "，还是有一张能看见朋友在哪里的人地图？"
+ },
+ {
+  "id": "wyr-136",
+  "enA": "Would you rather see the first snow with your favorite people",
+  "enB": "or be able to share a dream with someone?",
+  "zhA": "你宁愿和最喜欢的人一起看初雪",
+  "zhB": "，还是能把一个梦分享给另一个人？"
+ },
+ {
+  "id": "wyr-137",
+  "enA": "Would you rather remember every dream you have ever had",
+  "enB": "or wake up to the sound of rain?",
+  "zhA": "你宁愿记得自己做过的每一个梦",
+  "zhB": "，还是在雨声里醒来？"
+ },
+ {
+  "id": "wyr-138",
+  "enA": "Would you rather always wake up five minutes before your alarm",
+  "enB": "or see the first snow with your favorite people?",
+  "zhA": "你宁愿总能在闹钟响前五分钟醒来",
+  "zhB": "，还是和最喜欢的人一起看初雪？"
+ },
+ {
+  "id": "wyr-139",
+  "enA": "Would you rather have a tiny cafe that only you and your friends know",
+  "enB": "or always have fresh flowers on the table?",
+  "zhA": "你宁愿有一家只属于你和朋友的小咖啡馆",
+  "zhB": "，还是桌上永远有新鲜的花？"
+ },
+ {
+  "id": "wyr-140",
+  "enA": "Would you rather be able to talk to animals for one day",
+  "enB": "or always have the right snack in your bag?",
+  "zhA": "你宁愿有一天能听懂动物说话",
+  "zhB": "，还是包里总有刚刚好的零食？"
+ },
+ {
+  "id": "wyr-141",
+  "enA": "Would you rather carry a little sunlight in your pocket",
+  "enB": "or know what a pet is thinking just by looking at it?",
+  "zhA": "你宁愿口袋里装着一小束阳光",
+  "zhB": "，还是看一眼就知道宠物在想什么？"
+ },
+ {
+  "id": "wyr-142",
+  "enA": "Would you rather always find a parking space right outside",
+  "enB": "or always find the shortest line at the supermarket?",
+  "zhA": "你宁愿总能在门口找到停车位",
+  "zhB": "，还是在超市总能排到最短的队？"
+ },
+ {
+  "id": "wyr-143",
+  "enA": "Would you rather have every meal cooked by someone who loves you",
+  "enB": "or hear the ocean whenever you miss someone?",
+  "zhA": "你宁愿每一餐都由爱你的人来做",
+  "zhB": "，还是想念一个人时就能听见海？"
+ },
+ {
+  "id": "wyr-144",
+  "enA": "Would you rather be able to revisit one perfect afternoon",
+  "enB": "or carry a little sunlight in your pocket?",
+  "zhA": "你宁愿能重温一个完美的下午",
+  "zhB": "，还是口袋里装着一小束阳光？"
+ },
+ {
+  "id": "wyr-145",
+  "enA": "Would you rather have a library that never runs out of books",
+  "enB": "or have a blanket that is always warm?",
+  "zhA": "你宁愿拥有一座永远读不完的图书馆",
+  "zhB": "，还是有一条永远温暖的毯子？"
+ },
+ {
+  "id": "wyr-146",
+  "enA": "Would you rather hear your favorite song for the first time again",
+  "enB": "or celebrate small wins every single day?",
+  "zhA": "你宁愿再听一次最喜欢的歌，像第一次那样",
+  "zhB": "，还是每天都为小小的胜利庆祝？"
+ },
+ {
+  "id": "wyr-147",
+  "enA": "Would you rather always have fresh flowers on the table",
+  "enB": "or have a favorite mug that never breaks?",
+  "zhA": "你宁愿桌上永远有新鲜的花",
+  "zhB": "，还是有一个永远摔不碎的喜欢的杯子？"
+ },
+ {
+  "id": "wyr-148",
+  "enA": "Would you rather spend a whole day with no notifications",
+  "enB": "or always know when someone is thinking of you?",
+  "zhA": "你宁愿一整天没有通知打扰",
+  "zhB": "，还是总能知道有人在想你？"
+ },
+ {
+  "id": "wyr-149",
+  "enA": "Would you rather be able to slow down time when you are happy",
+  "enB": "or have a garden that blooms all year?",
+  "zhA": "你宁愿开心的时候可以让时间慢下来",
+  "zhB": "，还是拥有一座四季开花的院子？"
+ },
+ {
+  "id": "wyr-150",
+  "enA": "Would you rather always remember the exact sound of a loved one’s laugh",
+  "enB": "or hear your favorite song for the first time again?",
+  "zhA": "你宁愿永远记得爱的人的笑声",
+  "zhB": "，还是再听一次最喜欢的歌，像第一次那样？"
+ },
+ {
+  "id": "wyr-151",
+  "enA": "Would you rather live within walking distance of your best friend",
+  "enB": "or fall asleep under a clear sky full of stars?",
+  "zhA": "你宁愿和最好的朋友住在步行可达的地方",
+  "zhB": "，还是在满天繁星下入睡？"
+ },
+ {
+  "id": "wyr-152",
+  "enA": "Would you rather have a blanket that is always warm",
+  "enB": "or have a porch built for two rocking chairs?",
+  "zhA": "你宁愿有一条永远温暖的毯子",
+  "zhB": "，还是有一个放着两把摇椅的门廊？"
+ },
+ {
+  "id": "wyr-153",
+  "enA": "Would you rather take a train through the mountains at sunrise",
+  "enB": "or have a little boat to row on a quiet lake?",
+  "zhA": "你宁愿在日出时坐火车穿过群山",
+  "zhB": "，还是有一条可以在安静湖面上划的小船？"
+ },
+ {
+  "id": "wyr-154",
+  "enA": "Would you rather be the person who always remembers birthdays",
+  "enB": "or be able to send a hug through your phone?",
+  "zhA": "你宁愿成为那个总能记住别人生日的人",
+  "zhB": "，还是能隔着手机送出一个拥抱？"
+ },
+ {
+  "id": "wyr-155",
+  "enA": "Would you rather have a secret handshake with everyone you love",
+  "enB": "or be able to talk to animals for one day?",
+  "zhA": "你宁愿和每个爱的人都有专属握手",
+  "zhB": "，还是有一天能听懂动物说话？"
+ },
+ {
+  "id": "wyr-156",
+  "enA": "Would you rather make a wish that always comes true, once a year",
+  "enB": "or live within walking distance of your best friend?",
+  "zhA": "你宁愿每年有一个一定能实现的愿望",
+  "zhB": "，还是和最好的朋友住在步行可达的地方？"
+ },
+ {
+  "id": "wyr-157",
+  "enA": "Would you rather fall asleep under a clear sky full of stars",
+  "enB": "or live in a house with a big kitchen table?",
+  "zhA": "你宁愿在满天繁星下入睡",
+  "zhB": "，还是住在一间有大餐桌的房子里？"
+ },
+ {
+  "id": "wyr-158",
+  "enA": "Would you rather always have the right snack in your bag",
+  "enB": "or get a postcard from every place you have never visited?",
+  "zhA": "你宁愿包里总有刚刚好的零食",
+  "zhB": "，还是收到每一处没去过的地方寄来的明信片？"
+ },
+ {
+  "id": "wyr-159",
+  "enA": "Would you rather be able to paint the sky any color you want",
+  "enB": "or always feel a gentle breeze on your face?",
+  "zhA": "你宁愿能把天空涂成任何你想要的颜色",
+  "zhB": "，还是脸上一直有温柔的微风？"
+ },
+ {
+  "id": "wyr-160",
+  "enA": "Would you rather have a friend who always answers on the first ring",
+  "enB": "or share a quiet breakfast with someone you love?",
+  "zhA": "你宁愿有一个总在第一声就接电话的朋友",
+  "zhB": "，还是和爱的人吃一顿安静的早餐？"
+ },
+ {
+  "id": "wyr-161",
+  "enA": "Would you rather read a letter that arrives ten years from now",
+  "enB": "or have a library that never runs out of books?",
+  "zhA": "你宁愿读一封十年后寄来的信",
+  "zhB": "，还是拥有一座永远读不完的图书馆？"
+ },
+ {
+  "id": "wyr-162",
+  "enA": "Would you rather live in a house with a big kitchen table",
+  "enB": "or make a wish that always comes true, once a year?",
+  "zhA": "你宁愿住在一间有大餐桌的房子里",
+  "zhB": "，还是每年有一个一定能实现的愿望？"
+ },
+ {
+  "id": "wyr-163",
+  "enA": "Would you rather celebrate small wins every single day",
+  "enB": "or always find a penny heads up?",
+  "zhA": "你宁愿每天都为小小的胜利庆祝",
+  "zhB": "，还是总能捡到正面朝上的硬币？"
+ },
+ {
+  "id": "wyr-164",
+  "enA": "Would you rather have a map that shows where your friends are",
+  "enB": "or be able to pause a perfect hug for ten more seconds?",
+  "zhA": "你宁愿有一张能看见朋友在哪里的人地图",
+  "zhB": "，还是能让一个完美的拥抱再延长十秒？"
+ },
+ {
+  "id": "wyr-165",
+  "enA": "Would you rather go stargazing with no plans for tomorrow",
+  "enB": "or never lose the smell of your favorite season?",
+  "zhA": "你宁愿去看星星，明天没有任何安排",
+  "zhB": "，还是永远记得最喜欢季节的气味？"
+ },
+ {
+  "id": "wyr-166",
+  "enA": "Would you rather be able to taste a memory from childhood",
+  "enB": "or have a tiny cafe that only you and your friends know?",
+  "zhA": "你宁愿能尝到童年某段记忆的味道",
+  "zhB": "，还是有一家只属于你和朋友的小咖啡馆？"
+ },
+ {
+  "id": "wyr-167",
+  "enA": "Would you rather always find a penny heads up",
+  "enB": "or always remember the exact sound of a loved one’s laugh?",
+  "zhA": "你宁愿总能捡到正面朝上的硬币",
+  "zhB": "，还是永远记得爱的人的笑声？"
+ },
+ {
+  "id": "wyr-168",
+  "enA": "Would you rather have a porch built for two rocking chairs",
+  "enB": "or read a letter that arrives ten years from now?",
+  "zhA": "你宁愿有一个放着两把摇椅的门廊",
+  "zhB": "，还是读一封十年后寄来的信？"
+ },
+ {
+  "id": "wyr-169",
+  "enA": "Would you rather know what a pet is thinking just by looking at it",
+  "enB": "or be able to fix anything with a little tape?",
+  "zhA": "你宁愿看一眼就知道宠物在想什么",
+  "zhB": "，还是用一点胶带就能修好所有东西？"
+ },
+ {
+  "id": "wyr-170",
+  "enA": "Would you rather spend a rainy day doing crafts with friends",
+  "enB": "or hear a childhood lullaby whenever you need calm?",
+  "zhA": "你宁愿和朋友们在下雨天做手工",
+  "zhB": "，还是需要安静时就能听见童年的摇篮曲？"
+ },
+ {
+  "id": "wyr-171",
+  "enA": "Would you rather have a mirror that shows your kindest self",
+  "enB": "or always find the perfect words at the right moment?",
+  "zhA": "你宁愿有一面能照出你最温柔样子的镜子",
+  "zhB": "，还是在恰当的时刻总能说出恰当的话？"
+ },
+ {
+  "id": "wyr-172",
+  "enA": "Would you rather be able to fix anything with a little tape",
+  "enB": "or be able to revisit one perfect afternoon?",
+  "zhA": "你宁愿用一点胶带就能修好所有东西",
+  "zhB": "，还是能重温一个完美的下午？"
+ },
+ {
+  "id": "wyr-173",
+  "enA": "Would you rather get a postcard from every place you have never visited",
+  "enB": "or have a secret handshake with everyone you love?",
+  "zhA": "你宁愿收到每一处没去过的地方寄来的明信片",
+  "zhB": "，还是和每个爱的人都有专属握手？"
+ },
+ {
+  "id": "wyr-174",
+  "enA": "Would you rather have a favorite mug that never breaks",
+  "enB": "or be able to taste a memory from childhood?",
+  "zhA": "你宁愿有一个永远摔不碎的喜欢的杯子",
+  "zhB": "，还是能尝到童年某段记忆的味道？"
+ },
+ {
+  "id": "wyr-175",
+  "enA": "Would you rather be able to share a dream with someone",
+  "enB": "or always have a book you cannot put down?",
+  "zhA": "你宁愿能把一个梦分享给另一个人",
+  "zhB": "，还是总有一本让你放不下的书？"
+ },
+ {
+  "id": "wyr-176",
+  "enA": "Would you rather wake up to fresh bread every Saturday",
+  "enB": "or have a song that always feels like home?",
+  "zhA": "你宁愿每周六被新鲜面包的香味叫醒",
+  "zhB": "，还是有一首永远像家一样的歌？"
+ },
+ {
+  "id": "wyr-177",
+  "enA": "Would you rather always have a book you cannot put down",
+  "enB": "or always wake up five minutes before your alarm?",
+  "zhA": "你宁愿总有一本让你放不下的书",
+  "zhB": "，还是总能在闹钟响前五分钟醒来？"
+ },
+ {
+  "id": "wyr-178",
+  "enA": "Would you rather be able to pause a perfect hug for ten more seconds",
+  "enB": "or be able to slow down time when you are happy?",
+  "zhA": "你宁愿能让一个完美的拥抱再延长十秒",
+  "zhB": "，还是开心的时候可以让时间慢下来？"
+ },
+ {
+  "id": "wyr-179",
+  "enA": "Would you rather have a little boat to row on a quiet lake",
+  "enB": "or have a friend who always answers on the first ring?",
+  "zhA": "你宁愿有一条可以在安静湖面上划的小船",
+  "zhB": "，还是有一个总在第一声就接电话的朋友？"
+ },
+ {
+  "id": "wyr-180",
+  "enA": "Would you rather always find the shortest line at the supermarket",
+  "enB": "or have a mirror that shows your kindest self?",
+  "zhA": "你宁愿在超市总能排到最短的队",
+  "zhB": "，还是有一面能照出你最温柔样子的镜子？"
+ },
+ {
+  "id": "wyr-181",
+  "enA": "Would you rather keep a jar of every place you have traveled",
+  "enB": "or have a friend who saves you the last bite?",
+  "zhA": "你宁愿用一个玻璃罐收藏去过的每个地方",
+  "zhB": "，还是有一个会把最后一口留给你的朋友？"
+ },
+ {
+  "id": "wyr-182",
+  "enA": "Would you rather have a friend who saves you the last bite",
+  "enB": "or keep every handwritten note you receive?",
+  "zhA": "你宁愿有一个会把最后一口留给你的朋友",
+  "zhB": "，还是保留收到的每一张手写便条？"
+ },
+ {
+  "id": "wyr-183",
+  "enA": "Would you rather hear a childhood lullaby whenever you need calm",
+  "enB": "or have every meal cooked by someone who loves you?",
+  "zhA": "你宁愿需要安静时就能听见童年的摇篮曲",
+  "zhB": "，还是每一餐都由爱你的人来做？"
+ },
+ {
+  "id": "wyr-184",
+  "enA": "Would you rather always feel a gentle breeze on your face",
+  "enB": "or read a letter that arrives ten years from now?",
+  "zhA": "你宁愿脸上一直有温柔的微风",
+  "zhB": "，还是读一封十年后寄来的信？"
+ },
+ {
+  "id": "wyr-185",
+  "enA": "Would you rather always know when someone is thinking of you",
+  "enB": "or be able to fix anything with a little tape?",
+  "zhA": "你宁愿总能知道有人在想你",
+  "zhB": "，还是用一点胶带就能修好所有东西？"
+ },
+ {
+  "id": "wyr-186",
+  "enA": "Would you rather wake up to the sound of rain",
+  "enB": "or hear a childhood lullaby whenever you need calm?",
+  "zhA": "你宁愿在雨声里醒来",
+  "zhB": "，还是需要安静时就能听见童年的摇篮曲？"
+ },
+ {
+  "id": "wyr-187",
+  "enA": "Would you rather watch a sunset from somewhere new every week",
+  "enB": "or always find the perfect words at the right moment?",
+  "zhA": "你宁愿每周在一个新地方看日落",
+  "zhB": "，还是在恰当的时刻总能说出恰当的话？"
+ },
+ {
+  "id": "wyr-188",
+  "enA": "Would you rather have a song that always feels like home",
+  "enB": "or be able to revisit one perfect afternoon?",
+  "zhA": "你宁愿有一首永远像家一样的歌",
+  "zhB": "，还是能重温一个完美的下午？"
+ },
+ {
+  "id": "wyr-189",
+  "enA": "Would you rather never lose the smell of your favorite season",
+  "enB": "or have a secret handshake with everyone you love?",
+  "zhA": "你宁愿永远记得最喜欢季节的气味",
+  "zhB": "，还是和每个爱的人都有专属握手？"
+ },
+ {
+  "id": "wyr-190",
+  "enA": "Would you rather be able to send a hug through your phone",
+  "enB": "or be able to taste a memory from childhood?",
+  "zhA": "你宁愿能隔着手机送出一个拥抱",
+  "zhB": "，还是能尝到童年某段记忆的味道？"
+ },
+ {
+  "id": "wyr-191",
+  "enA": "Would you rather hear the ocean whenever you miss someone",
+  "enB": "or always have a book you cannot put down?",
+  "zhA": "你宁愿想念一个人时就能听见海",
+  "zhB": "，还是总有一本让你放不下的书？"
+ },
+ {
+  "id": "wyr-192",
+  "enA": "Would you rather have a window seat on every long journey",
+  "enB": "or have a song that always feels like home?",
+  "zhA": "你宁愿每段长途都有靠窗的位置",
+  "zhB": "，还是有一首永远像家一样的歌？"
+ },
+ {
+  "id": "wyr-193",
+  "enA": "Would you rather keep every handwritten note you receive",
+  "enB": "or always wake up five minutes before your alarm?",
+  "zhA": "你宁愿保留收到的每一张手写便条",
+  "zhB": "，还是总能在闹钟响前五分钟醒来？"
+ },
+ {
+  "id": "wyr-194",
+  "enA": "Would you rather always find the perfect words at the right moment",
+  "enB": "or be able to slow down time when you are happy?",
+  "zhA": "你宁愿在恰当的时刻总能说出恰当的话",
+  "zhB": "，还是开心的时候可以让时间慢下来？"
+ },
+ {
+  "id": "wyr-195",
+  "enA": "Would you rather share a quiet breakfast with someone you love",
+  "enB": "or have a friend who always answers on the first ring?",
+  "zhA": "你宁愿和爱的人吃一顿安静的早餐",
+  "zhB": "，还是有一个总在第一声就接电话的朋友？"
+ },
+ {
+  "id": "wyr-196",
+  "enA": "Would you rather have a garden that blooms all year",
+  "enB": "or have a mirror that shows your kindest self?",
+  "zhA": "你宁愿拥有一座四季开花的院子",
+  "zhB": "，还是有一面能照出你最温柔样子的镜子？"
+ },
+ {
+  "id": "wyr-197",
+  "enA": "Would you rather see the first snow with your favorite people",
+  "enB": "or have a friend who saves you the last bite?",
+  "zhA": "你宁愿和最喜欢的人一起看初雪",
+  "zhB": "，还是有一个会把最后一口留给你的朋友？"
+ },
+ {
+  "id": "wyr-198",
+  "enA": "Would you rather remember every dream you have ever had",
+  "enB": "or keep every handwritten note you receive?",
+  "zhA": "你宁愿记得自己做过的每一个梦",
+  "zhB": "，还是保留收到的每一张手写便条？"
+ },
+ {
+  "id": "wyr-199",
+  "enA": "Would you rather always wake up five minutes before your alarm",
+  "enB": "or have every meal cooked by someone who loves you?",
+  "zhA": "你宁愿总能在闹钟响前五分钟醒来",
+  "zhB": "，还是每一餐都由爱你的人来做？"
+ },
+ {
+  "id": "wyr-200",
+  "enA": "Would you rather have a tiny cafe that only you and your friends know",
+  "enB": "or be the person who always remembers birthdays?",
+  "zhA": "你宁愿有一家只属于你和朋友的小咖啡馆",
+  "zhB": "，还是成为那个总能记住别人生日的人？"
+ },
+ {
+  "id": "wyr-201",
+  "enA": "Would you rather be able to talk to animals for one day",
+  "enB": "or go stargazing with no plans for tomorrow?",
+  "zhA": "你宁愿有一天能听懂动物说话",
+  "zhB": "，还是去看星星，明天没有任何安排？"
+ },
+ {
+  "id": "wyr-202",
+  "enA": "Would you rather carry a little sunlight in your pocket",
+  "enB": "or wake up to fresh bread every Saturday?",
+  "zhA": "你宁愿口袋里装着一小束阳光",
+  "zhB": "，还是每周六被新鲜面包的香味叫醒？"
+ },
+ {
+  "id": "wyr-203",
+  "enA": "Would you rather always find a parking space right outside",
+  "enB": "or watch a sunset from somewhere new every week?",
+  "zhA": "你宁愿总能在门口找到停车位",
+  "zhB": "，还是每周在一个新地方看日落？"
+ },
+ {
+  "id": "wyr-204",
+  "enA": "Would you rather have every meal cooked by someone who loves you",
+  "enB": "or remember every dream you have ever had?",
+  "zhA": "你宁愿每一餐都由爱你的人来做",
+  "zhB": "，还是记得自己做过的每一个梦？"
+ },
+ {
+  "id": "wyr-205",
+  "enA": "Would you rather be able to revisit one perfect afternoon",
+  "enB": "or spend a whole day with no notifications?",
+  "zhA": "你宁愿能重温一个完美的下午",
+  "zhB": "，还是一整天没有通知打扰？"
+ },
+ {
+  "id": "wyr-206",
+  "enA": "Would you rather have a library that never runs out of books",
+  "enB": "or be able to paint the sky any color you want?",
+  "zhA": "你宁愿拥有一座永远读不完的图书馆",
+  "zhB": "，还是能把天空涂成任何你想要的颜色？"
+ },
+ {
+  "id": "wyr-207",
+  "enA": "Would you rather hear your favorite song for the first time again",
+  "enB": "or spend a rainy day doing crafts with friends?",
+  "zhA": "你宁愿再听一次最喜欢的歌，像第一次那样",
+  "zhB": "，还是和朋友们在下雨天做手工？"
+ },
+ {
+  "id": "wyr-208",
+  "enA": "Would you rather always have fresh flowers on the table",
+  "enB": "or keep a jar of every place you have traveled?",
+  "zhA": "你宁愿桌上永远有新鲜的花",
+  "zhB": "，还是用一个玻璃罐收藏去过的每个地方？"
+ },
+ {
+  "id": "wyr-209",
+  "enA": "Would you rather spend a whole day with no notifications",
+  "enB": "or have a window seat on every long journey?",
+  "zhA": "你宁愿一整天没有通知打扰",
+  "zhB": "，还是每段长途都有靠窗的位置？"
+ },
+ {
+  "id": "wyr-210",
+  "enA": "Would you rather be able to slow down time when you are happy",
+  "enB": "or always find a parking space right outside?",
+  "zhA": "你宁愿开心的时候可以让时间慢下来",
+  "zhB": "，还是总能在门口找到停车位？"
+ },
+ {
+  "id": "wyr-211",
+  "enA": "Would you rather always remember the exact sound of a loved one’s laugh",
+  "enB": "or take a train through the mountains at sunrise?",
+  "zhA": "你宁愿永远记得爱的人的笑声",
+  "zhB": "，还是在日出时坐火车穿过群山？"
+ },
+ {
+  "id": "wyr-212",
+  "enA": "Would you rather live within walking distance of your best friend",
+  "enB": "or have a map that shows where your friends are?",
+  "zhA": "你宁愿和最好的朋友住在步行可达的地方",
+  "zhB": "，还是有一张能看见朋友在哪里的人地图？"
+ },
+ {
+  "id": "wyr-213",
+  "enA": "Would you rather have a blanket that is always warm",
+  "enB": "or be able to share a dream with someone?",
+  "zhA": "你宁愿有一条永远温暖的毯子",
+  "zhB": "，还是能把一个梦分享给另一个人？"
+ },
+ {
+  "id": "wyr-214",
+  "enA": "Would you rather take a train through the mountains at sunrise",
+  "enB": "or wake up to the sound of rain?",
+  "zhA": "你宁愿在日出时坐火车穿过群山",
+  "zhB": "，还是在雨声里醒来？"
+ },
+ {
+  "id": "wyr-215",
+  "enA": "Would you rather be the person who always remembers birthdays",
+  "enB": "or see the first snow with your favorite people?",
+  "zhA": "你宁愿成为那个总能记住别人生日的人",
+  "zhB": "，还是和最喜欢的人一起看初雪？"
+ },
+ {
+  "id": "wyr-216",
+  "enA": "Would you rather have a secret handshake with everyone you love",
+  "enB": "or always have fresh flowers on the table?",
+  "zhA": "你宁愿和每个爱的人都有专属握手",
+  "zhB": "，还是桌上永远有新鲜的花？"
+ },
+ {
+  "id": "wyr-217",
+  "enA": "Would you rather make a wish that always comes true, once a year",
+  "enB": "or always have the right snack in your bag?",
+  "zhA": "你宁愿每年有一个一定能实现的愿望",
+  "zhB": "，还是包里总有刚刚好的零食？"
+ },
+ {
+  "id": "wyr-218",
+  "enA": "Would you rather fall asleep under a clear sky full of stars",
+  "enB": "or know what a pet is thinking just by looking at it?",
+  "zhA": "你宁愿在满天繁星下入睡",
+  "zhB": "，还是看一眼就知道宠物在想什么？"
+ },
+ {
+  "id": "wyr-219",
+  "enA": "Would you rather always have the right snack in your bag",
+  "enB": "or always find the shortest line at the supermarket?",
+  "zhA": "你宁愿包里总有刚刚好的零食",
+  "zhB": "，还是在超市总能排到最短的队？"
+ },
+ {
+  "id": "wyr-220",
+  "enA": "Would you rather be able to paint the sky any color you want",
+  "enB": "or hear the ocean whenever you miss someone?",
+  "zhA": "你宁愿能把天空涂成任何你想要的颜色",
+  "zhB": "，还是想念一个人时就能听见海？"
+ },
+ {
+  "id": "wyr-221",
+  "enA": "Would you rather have a friend who always answers on the first ring",
+  "enB": "or carry a little sunlight in your pocket?",
+  "zhA": "你宁愿有一个总在第一声就接电话的朋友",
+  "zhB": "，还是口袋里装着一小束阳光？"
+ },
+ {
+  "id": "wyr-222",
+  "enA": "Would you rather read a letter that arrives ten years from now",
+  "enB": "or have a blanket that is always warm?",
+  "zhA": "你宁愿读一封十年后寄来的信",
+  "zhB": "，还是有一条永远温暖的毯子？"
+ },
+ {
+  "id": "wyr-223",
+  "enA": "Would you rather live in a house with a big kitchen table",
+  "enB": "or celebrate small wins every single day?",
+  "zhA": "你宁愿住在一间有大餐桌的房子里",
+  "zhB": "，还是每天都为小小的胜利庆祝？"
+ },
+ {
+  "id": "wyr-224",
+  "enA": "Would you rather celebrate small wins every single day",
+  "enB": "or have a favorite mug that never breaks?",
+  "zhA": "你宁愿每天都为小小的胜利庆祝",
+  "zhB": "，还是有一个永远摔不碎的喜欢的杯子？"
+ },
+ {
+  "id": "wyr-225",
+  "enA": "Would you rather have a map that shows where your friends are",
+  "enB": "or always know when someone is thinking of you?",
+  "zhA": "你宁愿有一张能看见朋友在哪里的人地图",
+  "zhB": "，还是总能知道有人在想你？"
+ },
+ {
+  "id": "wyr-226",
+  "enA": "Would you rather go stargazing with no plans for tomorrow",
+  "enB": "or have a garden that blooms all year?",
+  "zhA": "你宁愿去看星星，明天没有任何安排",
+  "zhB": "，还是拥有一座四季开花的院子？"
+ },
+ {
+  "id": "wyr-227",
+  "enA": "Would you rather be able to taste a memory from childhood",
+  "enB": "or hear your favorite song for the first time again?",
+  "zhA": "你宁愿能尝到童年某段记忆的味道",
+  "zhB": "，还是再听一次最喜欢的歌，像第一次那样？"
+ },
+ {
+  "id": "wyr-228",
+  "enA": "Would you rather always find a penny heads up",
+  "enB": "or fall asleep under a clear sky full of stars?",
+  "zhA": "你宁愿总能捡到正面朝上的硬币",
+  "zhB": "，还是在满天繁星下入睡？"
+ },
+ {
+  "id": "wyr-229",
+  "enA": "Would you rather have a porch built for two rocking chairs",
+  "enB": "or know what a pet is thinking just by looking at it?",
+  "zhA": "你宁愿有一个放着两把摇椅的门廊",
+  "zhB": "，还是看一眼就知道宠物在想什么？"
+ },
+ {
+  "id": "wyr-230",
+  "enA": "Would you rather know what a pet is thinking just by looking at it",
+  "enB": "or have a little boat to row on a quiet lake?",
+  "zhA": "你宁愿看一眼就知道宠物在想什么",
+  "zhB": "，还是有一条可以在安静湖面上划的小船？"
+ },
+ {
+  "id": "wyr-231",
+  "enA": "Would you rather spend a rainy day doing crafts with friends",
+  "enB": "or be able to send a hug through your phone?",
+  "zhA": "你宁愿和朋友们在下雨天做手工",
+  "zhB": "，还是能隔着手机送出一个拥抱？"
+ },
+ {
+  "id": "wyr-232",
+  "enA": "Would you rather have a mirror that shows your kindest self",
+  "enB": "or be able to talk to animals for one day?",
+  "zhA": "你宁愿有一面能照出你最温柔样子的镜子",
+  "zhB": "，还是有一天能听懂动物说话？"
+ },
+ {
+  "id": "wyr-233",
+  "enA": "Would you rather be able to fix anything with a little tape",
+  "enB": "or live within walking distance of your best friend?",
+  "zhA": "你宁愿用一点胶带就能修好所有东西",
+  "zhB": "，还是和最好的朋友住在步行可达的地方？"
+ },
+ {
+  "id": "wyr-234",
+  "enA": "Would you rather get a postcard from every place you have never visited",
+  "enB": "or live in a house with a big kitchen table?",
+  "zhA": "你宁愿收到每一处没去过的地方寄来的明信片",
+  "zhB": "，还是住在一间有大餐桌的房子里？"
+ },
+ {
+  "id": "wyr-235",
+  "enA": "Would you rather have a favorite mug that never breaks",
+  "enB": "or get a postcard from every place you have never visited?",
+  "zhA": "你宁愿有一个永远摔不碎的喜欢的杯子",
+  "zhB": "，还是收到每一处没去过的地方寄来的明信片？"
+ },
+ {
+  "id": "wyr-236",
+  "enA": "Would you rather be able to share a dream with someone",
+  "enB": "or always feel a gentle breeze on your face?",
+  "zhA": "你宁愿能把一个梦分享给另一个人",
+  "zhB": "，还是脸上一直有温柔的微风？"
+ },
+ {
+  "id": "wyr-237",
+  "enA": "Would you rather wake up to fresh bread every Saturday",
+  "enB": "or share a quiet breakfast with someone you love?",
+  "zhA": "你宁愿每周六被新鲜面包的香味叫醒",
+  "zhB": "，还是和爱的人吃一顿安静的早餐？"
+ },
+ {
+  "id": "wyr-238",
+  "enA": "Would you rather always have a book you cannot put down",
+  "enB": "or have a library that never runs out of books?",
+  "zhA": "你宁愿总有一本让你放不下的书",
+  "zhB": "，还是拥有一座永远读不完的图书馆？"
+ },
+ {
+  "id": "wyr-239",
+  "enA": "Would you rather be able to pause a perfect hug for ten more seconds",
+  "enB": "or make a wish that always comes true, once a year?",
+  "zhA": "你宁愿能让一个完美的拥抱再延长十秒",
+  "zhB": "，还是每年有一个一定能实现的愿望？"
+ },
+ {
+  "id": "wyr-240",
+  "enA": "Would you rather have a little boat to row on a quiet lake",
+  "enB": "or always find a penny heads up?",
+  "zhA": "你宁愿有一条可以在安静湖面上划的小船",
+  "zhB": "，还是总能捡到正面朝上的硬币？"
+ },
+ {
+  "id": "wyr-241",
+  "enA": "Would you rather always find the shortest line at the supermarket",
+  "enB": "or be able to pause a perfect hug for ten more seconds?",
+  "zhA": "你宁愿在超市总能排到最短的队",
+  "zhB": "，还是能让一个完美的拥抱再延长十秒？"
+ },
+ {
+  "id": "wyr-242",
+  "enA": "Would you rather keep a jar of every place you have traveled",
+  "enB": "or never lose the smell of your favorite season?",
+  "zhA": "你宁愿用一个玻璃罐收藏去过的每个地方",
+  "zhB": "，还是永远记得最喜欢季节的气味？"
+ },
+ {
+  "id": "wyr-243",
+  "enA": "Would you rather have a friend who saves you the last bite",
+  "enB": "or have a tiny cafe that only you and your friends know?",
+  "zhA": "你宁愿有一个会把最后一口留给你的朋友",
+  "zhB": "，还是有一家只属于你和朋友的小咖啡馆？"
+ },
+ {
+  "id": "wyr-244",
+  "enA": "Would you rather hear a childhood lullaby whenever you need calm",
+  "enB": "or always remember the exact sound of a loved one’s laugh?",
+  "zhA": "你宁愿需要安静时就能听见童年的摇篮曲",
+  "zhB": "，还是永远记得爱的人的笑声？"
+ },
+ {
+  "id": "wyr-245",
+  "enA": "Would you rather always feel a gentle breeze on your face",
+  "enB": "or have a porch built for two rocking chairs?",
+  "zhA": "你宁愿脸上一直有温柔的微风",
+  "zhB": "，还是有一个放着两把摇椅的门廊？"
+ },
+ {
+  "id": "wyr-246",
+  "enA": "Would you rather always know when someone is thinking of you",
+  "enB": "or have a little boat to row on a quiet lake?",
+  "zhA": "你宁愿总能知道有人在想你",
+  "zhB": "，还是有一条可以在安静湖面上划的小船？"
+ },
+ {
+  "id": "wyr-247",
+  "enA": "Would you rather wake up to the sound of rain",
+  "enB": "or be able to send a hug through your phone?",
+  "zhA": "你宁愿在雨声里醒来",
+  "zhB": "，还是能隔着手机送出一个拥抱？"
+ },
+ {
+  "id": "wyr-248",
+  "enA": "Would you rather watch a sunset from somewhere new every week",
+  "enB": "or be able to talk to animals for one day?",
+  "zhA": "你宁愿每周在一个新地方看日落",
+  "zhB": "，还是有一天能听懂动物说话？"
+ },
+ {
+  "id": "wyr-249",
+  "enA": "Would you rather have a song that always feels like home",
+  "enB": "or live within walking distance of your best friend?",
+  "zhA": "你宁愿有一首永远像家一样的歌",
+  "zhB": "，还是和最好的朋友住在步行可达的地方？"
+ },
+ {
+  "id": "wyr-250",
+  "enA": "Would you rather never lose the smell of your favorite season",
+  "enB": "or live in a house with a big kitchen table?",
+  "zhA": "你宁愿永远记得最喜欢季节的气味",
+  "zhB": "，还是住在一间有大餐桌的房子里？"
+ },
+ {
+  "id": "wyr-251",
+  "enA": "Would you rather be able to send a hug through your phone",
+  "enB": "or get a postcard from every place you have never visited?",
+  "zhA": "你宁愿能隔着手机送出一个拥抱",
+  "zhB": "，还是收到每一处没去过的地方寄来的明信片？"
+ },
+ {
+  "id": "wyr-252",
+  "enA": "Would you rather hear the ocean whenever you miss someone",
+  "enB": "or always feel a gentle breeze on your face?",
+  "zhA": "你宁愿想念一个人时就能听见海",
+  "zhB": "，还是脸上一直有温柔的微风？"
+ },
+ {
+  "id": "wyr-253",
+  "enA": "Would you rather have a window seat on every long journey",
+  "enB": "or share a quiet breakfast with someone you love?",
+  "zhA": "你宁愿每段长途都有靠窗的位置",
+  "zhB": "，还是和爱的人吃一顿安静的早餐？"
+ },
+ {
+  "id": "wyr-254",
+  "enA": "Would you rather keep every handwritten note you receive",
+  "enB": "or have a library that never runs out of books?",
+  "zhA": "你宁愿保留收到的每一张手写便条",
+  "zhB": "，还是拥有一座永远读不完的图书馆？"
+ },
+ {
+  "id": "wyr-255",
+  "enA": "Would you rather always find the perfect words at the right moment",
+  "enB": "or make a wish that always comes true, once a year?",
+  "zhA": "你宁愿在恰当的时刻总能说出恰当的话",
+  "zhB": "，还是每年有一个一定能实现的愿望？"
+ },
+ {
+  "id": "wyr-256",
+  "enA": "Would you rather share a quiet breakfast with someone you love",
+  "enB": "or always find a penny heads up?",
+  "zhA": "你宁愿和爱的人吃一顿安静的早餐",
+  "zhB": "，还是总能捡到正面朝上的硬币？"
+ },
+ {
+  "id": "wyr-257",
+  "enA": "Would you rather have a garden that blooms all year",
+  "enB": "or be able to pause a perfect hug for ten more seconds?",
+  "zhA": "你宁愿拥有一座四季开花的院子",
+  "zhB": "，还是能让一个完美的拥抱再延长十秒？"
+ },
+ {
+  "id": "wyr-258",
+  "enA": "Would you rather see the first snow with your favorite people",
+  "enB": "or never lose the smell of your favorite season?",
+  "zhA": "你宁愿和最喜欢的人一起看初雪",
+  "zhB": "，还是永远记得最喜欢季节的气味？"
+ },
+ {
+  "id": "wyr-259",
+  "enA": "Would you rather remember every dream you have ever had",
+  "enB": "or have a tiny cafe that only you and your friends know?",
+  "zhA": "你宁愿记得自己做过的每一个梦",
+  "zhB": "，还是有一家只属于你和朋友的小咖啡馆？"
+ },
+ {
+  "id": "wyr-260",
+  "enA": "Would you rather always wake up five minutes before your alarm",
+  "enB": "or always remember the exact sound of a loved one’s laugh?",
+  "zhA": "你宁愿总能在闹钟响前五分钟醒来",
+  "zhB": "，还是永远记得爱的人的笑声？"
+ },
+ {
+  "id": "wyr-261",
+  "enA": "Would you rather have a tiny cafe that only you and your friends know",
+  "enB": "or read a letter that arrives ten years from now?",
+  "zhA": "你宁愿有一家只属于你和朋友的小咖啡馆",
+  "zhB": "，还是读一封十年后寄来的信？"
+ },
+ {
+  "id": "wyr-262",
+  "enA": "Would you rather be able to talk to animals for one day",
+  "enB": "or be able to fix anything with a little tape?",
+  "zhA": "你宁愿有一天能听懂动物说话",
+  "zhB": "，还是用一点胶带就能修好所有东西？"
+ },
+ {
+  "id": "wyr-263",
+  "enA": "Would you rather carry a little sunlight in your pocket",
+  "enB": "or hear a childhood lullaby whenever you need calm?",
+  "zhA": "你宁愿口袋里装着一小束阳光",
+  "zhB": "，还是需要安静时就能听见童年的摇篮曲？"
+ },
+ {
+  "id": "wyr-264",
+  "enA": "Would you rather always find a parking space right outside",
+  "enB": "or always find the perfect words at the right moment?",
+  "zhA": "你宁愿总能在门口找到停车位",
+  "zhB": "，还是在恰当的时刻总能说出恰当的话？"
+ },
+ {
+  "id": "wyr-265",
+  "enA": "Would you rather have every meal cooked by someone who loves you",
+  "enB": "or be able to revisit one perfect afternoon?",
+  "zhA": "你宁愿每一餐都由爱你的人来做",
+  "zhB": "，还是能重温一个完美的下午？"
+ },
+ {
+  "id": "wyr-266",
+  "enA": "Would you rather be able to revisit one perfect afternoon",
+  "enB": "or have a secret handshake with everyone you love?",
+  "zhA": "你宁愿能重温一个完美的下午",
+  "zhB": "，还是和每个爱的人都有专属握手？"
+ },
+ {
+  "id": "wyr-267",
+  "enA": "Would you rather have a library that never runs out of books",
+  "enB": "or be able to taste a memory from childhood?",
+  "zhA": "你宁愿拥有一座永远读不完的图书馆",
+  "zhB": "，还是能尝到童年某段记忆的味道？"
+ },
+ {
+  "id": "wyr-268",
+  "enA": "Would you rather hear your favorite song for the first time again",
+  "enB": "or always have a book you cannot put down?",
+  "zhA": "你宁愿再听一次最喜欢的歌，像第一次那样",
+  "zhB": "，还是总有一本让你放不下的书？"
+ },
+ {
+  "id": "wyr-269",
+  "enA": "Would you rather always have fresh flowers on the table",
+  "enB": "or have a song that always feels like home?",
+  "zhA": "你宁愿桌上永远有新鲜的花",
+  "zhB": "，还是有一首永远像家一样的歌？"
+ },
+ {
+  "id": "wyr-270",
+  "enA": "Would you rather spend a whole day with no notifications",
+  "enB": "or always wake up five minutes before your alarm?",
+  "zhA": "你宁愿一整天没有通知打扰",
+  "zhB": "，还是总能在闹钟响前五分钟醒来？"
+ },
+ {
+  "id": "wyr-271",
+  "enA": "Would you rather be able to slow down time when you are happy",
+  "enB": "or always remember the exact sound of a loved one’s laugh?",
+  "zhA": "你宁愿开心的时候可以让时间慢下来",
+  "zhB": "，还是永远记得爱的人的笑声？"
+ },
+ {
+  "id": "wyr-272",
+  "enA": "Would you rather always remember the exact sound of a loved one’s laugh",
+  "enB": "or have a friend who always answers on the first ring?",
+  "zhA": "你宁愿永远记得爱的人的笑声",
+  "zhB": "，还是有一个总在第一声就接电话的朋友？"
+ },
+ {
+  "id": "wyr-273",
+  "enA": "Would you rather live within walking distance of your best friend",
+  "enB": "or have a mirror that shows your kindest self?",
+  "zhA": "你宁愿和最好的朋友住在步行可达的地方",
+  "zhB": "，还是有一面能照出你最温柔样子的镜子？"
+ },
+ {
+  "id": "wyr-274",
+  "enA": "Would you rather have a blanket that is always warm",
+  "enB": "or have a friend who saves you the last bite?",
+  "zhA": "你宁愿有一条永远温暖的毯子",
+  "zhB": "，还是有一个会把最后一口留给你的朋友？"
+ },
+ {
+  "id": "wyr-275",
+  "enA": "Would you rather take a train through the mountains at sunrise",
+  "enB": "or keep every handwritten note you receive?",
+  "zhA": "你宁愿在日出时坐火车穿过群山",
+  "zhB": "，还是保留收到的每一张手写便条？"
+ },
+ {
+  "id": "wyr-276",
+  "enA": "Would you rather be the person who always remembers birthdays",
+  "enB": "or have every meal cooked by someone who loves you?",
+  "zhA": "你宁愿成为那个总能记住别人生日的人",
+  "zhB": "，还是每一餐都由爱你的人来做？"
+ },
+ {
+  "id": "wyr-277",
+  "enA": "Would you rather have a secret handshake with everyone you love",
+  "enB": "or be the person who always remembers birthdays?",
+  "zhA": "你宁愿和每个爱的人都有专属握手",
+  "zhB": "，还是成为那个总能记住别人生日的人？"
+ },
+ {
+  "id": "wyr-278",
+  "enA": "Would you rather make a wish that always comes true, once a year",
+  "enB": "or go stargazing with no plans for tomorrow?",
+  "zhA": "你宁愿每年有一个一定能实现的愿望",
+  "zhB": "，还是去看星星，明天没有任何安排？"
+ },
+ {
+  "id": "wyr-279",
+  "enA": "Would you rather fall asleep under a clear sky full of stars",
+  "enB": "or wake up to fresh bread every Saturday?",
+  "zhA": "你宁愿在满天繁星下入睡",
+  "zhB": "，还是每周六被新鲜面包的香味叫醒？"
+ },
+ {
+  "id": "wyr-280",
+  "enA": "Would you rather always have the right snack in your bag",
+  "enB": "or watch a sunset from somewhere new every week?",
+  "zhA": "你宁愿包里总有刚刚好的零食",
+  "zhB": "，还是每周在一个新地方看日落？"
+ },
+ {
+  "id": "wyr-281",
+  "enA": "Would you rather be able to paint the sky any color you want",
+  "enB": "or remember every dream you have ever had?",
+  "zhA": "你宁愿能把天空涂成任何你想要的颜色",
+  "zhB": "，还是记得自己做过的每一个梦？"
+ },
+ {
+  "id": "wyr-282",
+  "enA": "Would you rather have a friend who always answers on the first ring",
+  "enB": "or spend a whole day with no notifications?",
+  "zhA": "你宁愿有一个总在第一声就接电话的朋友",
+  "zhB": "，还是一整天没有通知打扰？"
+ },
+ {
+  "id": "wyr-283",
+  "enA": "Would you rather read a letter that arrives ten years from now",
+  "enB": "or be able to paint the sky any color you want?",
+  "zhA": "你宁愿读一封十年后寄来的信",
+  "zhB": "，还是能把天空涂成任何你想要的颜色？"
+ },
+ {
+  "id": "wyr-284",
+  "enA": "Would you rather live in a house with a big kitchen table",
+  "enB": "or spend a rainy day doing crafts with friends?",
+  "zhA": "你宁愿住在一间有大餐桌的房子里",
+  "zhB": "，还是和朋友们在下雨天做手工？"
+ },
+ {
+  "id": "wyr-285",
+  "enA": "Would you rather celebrate small wins every single day",
+  "enB": "or keep a jar of every place you have traveled?",
+  "zhA": "你宁愿每天都为小小的胜利庆祝",
+  "zhB": "，还是用一个玻璃罐收藏去过的每个地方？"
+ },
+ {
+  "id": "wyr-286",
+  "enA": "Would you rather have a map that shows where your friends are",
+  "enB": "or have a window seat on every long journey?",
+  "zhA": "你宁愿有一张能看见朋友在哪里的人地图",
+  "zhB": "，还是每段长途都有靠窗的位置？"
+ },
+ {
+  "id": "wyr-287",
+  "enA": "Would you rather go stargazing with no plans for tomorrow",
+  "enB": "or always find a parking space right outside?",
+  "zhA": "你宁愿去看星星，明天没有任何安排",
+  "zhB": "，还是总能在门口找到停车位？"
+ },
+ {
+  "id": "wyr-288",
+  "enA": "Would you rather be able to taste a memory from childhood",
+  "enB": "or take a train through the mountains at sunrise?",
+  "zhA": "你宁愿能尝到童年某段记忆的味道",
+  "zhB": "，还是在日出时坐火车穿过群山？"
+ },
+ {
+  "id": "wyr-289",
+  "enA": "Would you rather always find a penny heads up",
+  "enB": "or have a map that shows where your friends are?",
+  "zhA": "你宁愿总能捡到正面朝上的硬币",
+  "zhB": "，还是有一张能看见朋友在哪里的人地图？"
+ },
+ {
+  "id": "wyr-290",
+  "enA": "Would you rather have a porch built for two rocking chairs",
+  "enB": "or be able to share a dream with someone?",
+  "zhA": "你宁愿有一个放着两把摇椅的门廊",
+  "zhB": "，还是能把一个梦分享给另一个人？"
+ },
+ {
+  "id": "wyr-291",
+  "enA": "Would you rather know what a pet is thinking just by looking at it",
+  "enB": "or wake up to the sound of rain?",
+  "zhA": "你宁愿看一眼就知道宠物在想什么",
+  "zhB": "，还是在雨声里醒来？"
+ },
+ {
+  "id": "wyr-292",
+  "enA": "Would you rather spend a rainy day doing crafts with friends",
+  "enB": "or see the first snow with your favorite people?",
+  "zhA": "你宁愿和朋友们在下雨天做手工",
+  "zhB": "，还是和最喜欢的人一起看初雪？"
+ },
+ {
+  "id": "wyr-293",
+  "enA": "Would you rather have a mirror that shows your kindest self",
+  "enB": "or always have fresh flowers on the table?",
+  "zhA": "你宁愿有一面能照出你最温柔样子的镜子",
+  "zhB": "，还是桌上永远有新鲜的花？"
+ },
+ {
+  "id": "wyr-294",
+  "enA": "Would you rather be able to fix anything with a little tape",
+  "enB": "or always have the right snack in your bag?",
+  "zhA": "你宁愿用一点胶带就能修好所有东西",
+  "zhB": "，还是包里总有刚刚好的零食？"
+ },
+ {
+  "id": "wyr-295",
+  "enA": "Would you rather get a postcard from every place you have never visited",
+  "enB": "or know what a pet is thinking just by looking at it?",
+  "zhA": "你宁愿收到每一处没去过的地方寄来的明信片",
+  "zhB": "，还是看一眼就知道宠物在想什么？"
+ },
+ {
+  "id": "wyr-296",
+  "enA": "Would you rather have a favorite mug that never breaks",
+  "enB": "or always find the shortest line at the supermarket?",
+  "zhA": "你宁愿有一个永远摔不碎的喜欢的杯子",
+  "zhB": "，还是在超市总能排到最短的队？"
+ },
+ {
+  "id": "wyr-297",
+  "enA": "Would you rather be able to share a dream with someone",
+  "enB": "or hear the ocean whenever you miss someone?",
+  "zhA": "你宁愿能把一个梦分享给另一个人",
+  "zhB": "，还是想念一个人时就能听见海？"
+ },
+ {
+  "id": "wyr-298",
+  "enA": "Would you rather wake up to fresh bread every Saturday",
+  "enB": "or carry a little sunlight in your pocket?",
+  "zhA": "你宁愿每周六被新鲜面包的香味叫醒",
+  "zhB": "，还是口袋里装着一小束阳光？"
+ },
+ {
+  "id": "wyr-299",
+  "enA": "Would you rather always have a book you cannot put down",
+  "enB": "or have a blanket that is always warm?",
+  "zhA": "你宁愿总有一本让你放不下的书",
+  "zhB": "，还是有一条永远温暖的毯子？"
+ },
+ {
+  "id": "wyr-300",
+  "enA": "Would you rather be able to pause a perfect hug for ten more seconds",
+  "enB": "or celebrate small wins every single day?",
+  "zhA": "你宁愿能让一个完美的拥抱再延长十秒",
+  "zhB": "，还是每天都为小小的胜利庆祝？"
+ }
+]

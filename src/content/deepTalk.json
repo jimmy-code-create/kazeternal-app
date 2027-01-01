@@ -1,0 +1,752 @@
+[
+ {
+  "id": "deep-001",
+  "en": "What has a choice you made this year taught you about yourself?",
+  "zh": "你今年做过的一个选择让你更了解了自己什么？"
+ },
+ {
+  "id": "deep-002",
+  "en": "What has the idea of home taught you about yourself?",
+  "zh": "“家”这个想法让你更了解了自己什么？"
+ },
+ {
+  "id": "deep-003",
+  "en": "What has what love looks like in ordinary life taught you about yourself?",
+  "zh": "日常生活里的爱是什么样子让你更了解了自己什么？"
+ },
+ {
+  "id": "deep-004",
+  "en": "What has a fear you are learning to face taught you about yourself?",
+  "zh": "一个你正在学着面对的恐惧让你更了解了自己什么？"
+ },
+ {
+  "id": "deep-005",
+  "en": "What has the person you are becoming taught you about yourself?",
+  "zh": "你正在成为的那个人让你更了解了自己什么？"
+ },
+ {
+  "id": "deep-006",
+  "en": "What has a belief you changed your mind about taught you about yourself?",
+  "zh": "一个你改变过看法的信念让你更了解了自己什么？"
+ },
+ {
+  "id": "deep-007",
+  "en": "What has the last time you felt truly understood taught you about yourself?",
+  "zh": "你最近一次真正被理解的时候让你更了解了自己什么？"
+ },
+ {
+  "id": "deep-008",
+  "en": "What has a memory you carry gently taught you about yourself?",
+  "zh": "一段你轻轻珍藏的回忆让你更了解了自己什么？"
+ },
+ {
+  "id": "deep-009",
+  "en": "What has what rest means to you taught you about yourself?",
+  "zh": "“休息”对你意味着什么让你更了解了自己什么？"
+ },
+ {
+  "id": "deep-010",
+  "en": "What has a hope you rarely say out loud taught you about yourself?",
+  "zh": "一个你很少说出口的希望让你更了解了自己什么？"
+ },
+ {
+  "id": "deep-011",
+  "en": "What would you like to say to someone about a choice you made this year?",
+  "zh": "关于你今年做过的一个选择，你有什么想对某个人说的话？"
+ },
+ {
+  "id": "deep-012",
+  "en": "What would you like to say to someone about the idea of home?",
+  "zh": "关于“家”这个想法，你有什么想对某个人说的话？"
+ },
+ {
+  "id": "deep-013",
+  "en": "What would you like to say to someone about what love looks like in ordinary life?",
+  "zh": "关于日常生活里的爱是什么样子，你有什么想对某个人说的话？"
+ },
+ {
+  "id": "deep-014",
+  "en": "What would you like to say to someone about a fear you are learning to face?",
+  "zh": "关于一个你正在学着面对的恐惧，你有什么想对某个人说的话？"
+ },
+ {
+  "id": "deep-015",
+  "en": "What would you like to say to someone about the person you are becoming?",
+  "zh": "关于你正在成为的那个人，你有什么想对某个人说的话？"
+ },
+ {
+  "id": "deep-016",
+  "en": "What would you like to say to someone about a belief you changed your mind about?",
+  "zh": "关于一个你改变过看法的信念，你有什么想对某个人说的话？"
+ },
+ {
+  "id": "deep-017",
+  "en": "What would you like to say to someone about the last time you felt truly understood?",
+  "zh": "关于你最近一次真正被理解的时候，你有什么想对某个人说的话？"
+ },
+ {
+  "id": "deep-018",
+  "en": "What would you like to say to someone about a memory you carry gently?",
+  "zh": "关于一段你轻轻珍藏的回忆，你有什么想对某个人说的话？"
+ },
+ {
+  "id": "deep-019",
+  "en": "What would you like to say to someone about what rest means to you?",
+  "zh": "关于“休息”对你意味着什么，你有什么想对某个人说的话？"
+ },
+ {
+  "id": "deep-020",
+  "en": "What would you like to say to someone about a hope you rarely say out loud?",
+  "zh": "关于一个你很少说出口的希望，你有什么想对某个人说的话？"
+ },
+ {
+  "id": "deep-021",
+  "en": "When did a choice you made this year surprise you?",
+  "zh": "你今年做过的一个选择什么时候让你感到意外？"
+ },
+ {
+  "id": "deep-022",
+  "en": "When did the idea of home surprise you?",
+  "zh": "“家”这个想法什么时候让你感到意外？"
+ },
+ {
+  "id": "deep-023",
+  "en": "When did what love looks like in ordinary life surprise you?",
+  "zh": "日常生活里的爱是什么样子什么时候让你感到意外？"
+ },
+ {
+  "id": "deep-024",
+  "en": "When did a fear you are learning to face surprise you?",
+  "zh": "一个你正在学着面对的恐惧什么时候让你感到意外？"
+ },
+ {
+  "id": "deep-025",
+  "en": "When did the person you are becoming surprise you?",
+  "zh": "你正在成为的那个人什么时候让你感到意外？"
+ },
+ {
+  "id": "deep-026",
+  "en": "When did a belief you changed your mind about surprise you?",
+  "zh": "一个你改变过看法的信念什么时候让你感到意外？"
+ },
+ {
+  "id": "deep-027",
+  "en": "When did the last time you felt truly understood surprise you?",
+  "zh": "你最近一次真正被理解的时候什么时候让你感到意外？"
+ },
+ {
+  "id": "deep-028",
+  "en": "When did a memory you carry gently surprise you?",
+  "zh": "一段你轻轻珍藏的回忆什么时候让你感到意外？"
+ },
+ {
+  "id": "deep-029",
+  "en": "When did what rest means to you surprise you?",
+  "zh": "“休息”对你意味着什么什么时候让你感到意外？"
+ },
+ {
+  "id": "deep-030",
+  "en": "When did a hope you rarely say out loud surprise you?",
+  "zh": "一个你很少说出口的希望什么时候让你感到意外？"
+ },
+ {
+  "id": "deep-031",
+  "en": "What makes a choice you made this year difficult to talk about?",
+  "zh": "为什么你今年做过的一个选择不容易说出口？"
+ },
+ {
+  "id": "deep-032",
+  "en": "What makes the idea of home difficult to talk about?",
+  "zh": "为什么“家”这个想法不容易说出口？"
+ },
+ {
+  "id": "deep-033",
+  "en": "What makes what love looks like in ordinary life difficult to talk about?",
+  "zh": "为什么日常生活里的爱是什么样子不容易说出口？"
+ },
+ {
+  "id": "deep-034",
+  "en": "What makes a fear you are learning to face difficult to talk about?",
+  "zh": "为什么一个你正在学着面对的恐惧不容易说出口？"
+ },
+ {
+  "id": "deep-035",
+  "en": "What makes the person you are becoming difficult to talk about?",
+  "zh": "为什么你正在成为的那个人不容易说出口？"
+ },
+ {
+  "id": "deep-036",
+  "en": "What makes a belief you changed your mind about difficult to talk about?",
+  "zh": "为什么一个你改变过看法的信念不容易说出口？"
+ },
+ {
+  "id": "deep-037",
+  "en": "What makes the last time you felt truly understood difficult to talk about?",
+  "zh": "为什么你最近一次真正被理解的时候不容易说出口？"
+ },
+ {
+  "id": "deep-038",
+  "en": "What makes a memory you carry gently difficult to talk about?",
+  "zh": "为什么一段你轻轻珍藏的回忆不容易说出口？"
+ },
+ {
+  "id": "deep-039",
+  "en": "What makes what rest means to you difficult to talk about?",
+  "zh": "为什么“休息”对你意味着什么不容易说出口？"
+ },
+ {
+  "id": "deep-040",
+  "en": "What makes a hope you rarely say out loud difficult to talk about?",
+  "zh": "为什么一个你很少说出口的希望不容易说出口？"
+ },
+ {
+  "id": "deep-041",
+  "en": "What is one small step you could take toward peace with a choice you made this year?",
+  "zh": "关于你今年做过的一个选择，你可以为自己的平静迈出怎样的一小步？"
+ },
+ {
+  "id": "deep-042",
+  "en": "What is one small step you could take toward peace with the idea of home?",
+  "zh": "关于“家”这个想法，你可以为自己的平静迈出怎样的一小步？"
+ },
+ {
+  "id": "deep-043",
+  "en": "What is one small step you could take toward peace with what love looks like in ordinary life?",
+  "zh": "关于日常生活里的爱是什么样子，你可以为自己的平静迈出怎样的一小步？"
+ },
+ {
+  "id": "deep-044",
+  "en": "What is one small step you could take toward peace with a fear you are learning to face?",
+  "zh": "关于一个你正在学着面对的恐惧，你可以为自己的平静迈出怎样的一小步？"
+ },
+ {
+  "id": "deep-045",
+  "en": "What is one small step you could take toward peace with the person you are becoming?",
+  "zh": "关于你正在成为的那个人，你可以为自己的平静迈出怎样的一小步？"
+ },
+ {
+  "id": "deep-046",
+  "en": "What is one small step you could take toward peace with a belief you changed your mind about?",
+  "zh": "关于一个你改变过看法的信念，你可以为自己的平静迈出怎样的一小步？"
+ },
+ {
+  "id": "deep-047",
+  "en": "What is one small step you could take toward peace with the last time you felt truly understood?",
+  "zh": "关于你最近一次真正被理解的时候，你可以为自己的平静迈出怎样的一小步？"
+ },
+ {
+  "id": "deep-048",
+  "en": "What is one small step you could take toward peace with a memory you carry gently?",
+  "zh": "关于一段你轻轻珍藏的回忆，你可以为自己的平静迈出怎样的一小步？"
+ },
+ {
+  "id": "deep-049",
+  "en": "What is one small step you could take toward peace with what rest means to you?",
+  "zh": "关于“休息”对你意味着什么，你可以为自己的平静迈出怎样的一小步？"
+ },
+ {
+  "id": "deep-050",
+  "en": "What is one small step you could take toward peace with a hope you rarely say out loud?",
+  "zh": "关于一个你很少说出口的希望，你可以为自己的平静迈出怎样的一小步？"
+ },
+ {
+  "id": "deep-051",
+  "en": "How has a choice you made this year looked different at different ages?",
+  "zh": "在不同年纪回望，你今年做过的一个选择有什么不同？"
+ },
+ {
+  "id": "deep-052",
+  "en": "How has the idea of home looked different at different ages?",
+  "zh": "在不同年纪回望，“家”这个想法有什么不同？"
+ },
+ {
+  "id": "deep-053",
+  "en": "How has what love looks like in ordinary life looked different at different ages?",
+  "zh": "在不同年纪回望，日常生活里的爱是什么样子有什么不同？"
+ },
+ {
+  "id": "deep-054",
+  "en": "How has a fear you are learning to face looked different at different ages?",
+  "zh": "在不同年纪回望，一个你正在学着面对的恐惧有什么不同？"
+ },
+ {
+  "id": "deep-055",
+  "en": "How has the person you are becoming looked different at different ages?",
+  "zh": "在不同年纪回望，你正在成为的那个人有什么不同？"
+ },
+ {
+  "id": "deep-056",
+  "en": "How has a belief you changed your mind about looked different at different ages?",
+  "zh": "在不同年纪回望，一个你改变过看法的信念有什么不同？"
+ },
+ {
+  "id": "deep-057",
+  "en": "How has the last time you felt truly understood looked different at different ages?",
+  "zh": "在不同年纪回望，你最近一次真正被理解的时候有什么不同？"
+ },
+ {
+  "id": "deep-058",
+  "en": "How has a memory you carry gently looked different at different ages?",
+  "zh": "在不同年纪回望，一段你轻轻珍藏的回忆有什么不同？"
+ },
+ {
+  "id": "deep-059",
+  "en": "How has what rest means to you looked different at different ages?",
+  "zh": "在不同年纪回望，“休息”对你意味着什么有什么不同？"
+ },
+ {
+  "id": "deep-060",
+  "en": "How has a hope you rarely say out loud looked different at different ages?",
+  "zh": "在不同年纪回望，一个你很少说出口的希望有什么不同？"
+ },
+ {
+  "id": "deep-061",
+  "en": "What do you wish people understood about a choice you made this year?",
+  "zh": "关于你今年做过的一个选择，你希望大家明白什么？"
+ },
+ {
+  "id": "deep-062",
+  "en": "What do you wish people understood about the idea of home?",
+  "zh": "关于“家”这个想法，你希望大家明白什么？"
+ },
+ {
+  "id": "deep-063",
+  "en": "What do you wish people understood about what love looks like in ordinary life?",
+  "zh": "关于日常生活里的爱是什么样子，你希望大家明白什么？"
+ },
+ {
+  "id": "deep-064",
+  "en": "What do you wish people understood about a fear you are learning to face?",
+  "zh": "关于一个你正在学着面对的恐惧，你希望大家明白什么？"
+ },
+ {
+  "id": "deep-065",
+  "en": "What do you wish people understood about the person you are becoming?",
+  "zh": "关于你正在成为的那个人，你希望大家明白什么？"
+ },
+ {
+  "id": "deep-066",
+  "en": "What do you wish people understood about a belief you changed your mind about?",
+  "zh": "关于一个你改变过看法的信念，你希望大家明白什么？"
+ },
+ {
+  "id": "deep-067",
+  "en": "What do you wish people understood about the last time you felt truly understood?",
+  "zh": "关于你最近一次真正被理解的时候，你希望大家明白什么？"
+ },
+ {
+  "id": "deep-068",
+  "en": "What do you wish people understood about a memory you carry gently?",
+  "zh": "关于一段你轻轻珍藏的回忆，你希望大家明白什么？"
+ },
+ {
+  "id": "deep-069",
+  "en": "What do you wish people understood about what rest means to you?",
+  "zh": "关于“休息”对你意味着什么，你希望大家明白什么？"
+ },
+ {
+  "id": "deep-070",
+  "en": "What do you wish people understood about a hope you rarely say out loud?",
+  "zh": "关于一个你很少说出口的希望，你希望大家明白什么？"
+ },
+ {
+  "id": "deep-071",
+  "en": "What are you grateful for in a choice you made this year?",
+  "zh": "关于你今年做过的一个选择，你心里最感激的是什么？"
+ },
+ {
+  "id": "deep-072",
+  "en": "What are you grateful for in the idea of home?",
+  "zh": "关于“家”这个想法，你心里最感激的是什么？"
+ },
+ {
+  "id": "deep-073",
+  "en": "What are you grateful for in what love looks like in ordinary life?",
+  "zh": "关于日常生活里的爱是什么样子，你心里最感激的是什么？"
+ },
+ {
+  "id": "deep-074",
+  "en": "What are you grateful for in a fear you are learning to face?",
+  "zh": "关于一个你正在学着面对的恐惧，你心里最感激的是什么？"
+ },
+ {
+  "id": "deep-075",
+  "en": "What are you grateful for in the person you are becoming?",
+  "zh": "关于你正在成为的那个人，你心里最感激的是什么？"
+ },
+ {
+  "id": "deep-076",
+  "en": "What are you grateful for in a belief you changed your mind about?",
+  "zh": "关于一个你改变过看法的信念，你心里最感激的是什么？"
+ },
+ {
+  "id": "deep-077",
+  "en": "What are you grateful for in the last time you felt truly understood?",
+  "zh": "关于你最近一次真正被理解的时候，你心里最感激的是什么？"
+ },
+ {
+  "id": "deep-078",
+  "en": "What are you grateful for in a memory you carry gently?",
+  "zh": "关于一段你轻轻珍藏的回忆，你心里最感激的是什么？"
+ },
+ {
+  "id": "deep-079",
+  "en": "What are you grateful for in what rest means to you?",
+  "zh": "关于“休息”对你意味着什么，你心里最感激的是什么？"
+ },
+ {
+  "id": "deep-080",
+  "en": "What are you grateful for in a hope you rarely say out loud?",
+  "zh": "关于一个你很少说出口的希望，你心里最感激的是什么？"
+ },
+ {
+  "id": "deep-081",
+  "en": "What would change if you spoke about a choice you made this year more openly?",
+  "zh": "如果能更坦然地说起你今年做过的一个选择，会有什么不同？"
+ },
+ {
+  "id": "deep-082",
+  "en": "What would change if you spoke about the idea of home more openly?",
+  "zh": "如果能更坦然地说起“家”这个想法，会有什么不同？"
+ },
+ {
+  "id": "deep-083",
+  "en": "What would change if you spoke about what love looks like in ordinary life more openly?",
+  "zh": "如果能更坦然地说起日常生活里的爱是什么样子，会有什么不同？"
+ },
+ {
+  "id": "deep-084",
+  "en": "What would change if you spoke about a fear you are learning to face more openly?",
+  "zh": "如果能更坦然地说起一个你正在学着面对的恐惧，会有什么不同？"
+ },
+ {
+  "id": "deep-085",
+  "en": "What would change if you spoke about the person you are becoming more openly?",
+  "zh": "如果能更坦然地说起你正在成为的那个人，会有什么不同？"
+ },
+ {
+  "id": "deep-086",
+  "en": "What would change if you spoke about a belief you changed your mind about more openly?",
+  "zh": "如果能更坦然地说起一个你改变过看法的信念，会有什么不同？"
+ },
+ {
+  "id": "deep-087",
+  "en": "What would change if you spoke about the last time you felt truly understood more openly?",
+  "zh": "如果能更坦然地说起你最近一次真正被理解的时候，会有什么不同？"
+ },
+ {
+  "id": "deep-088",
+  "en": "What would change if you spoke about a memory you carry gently more openly?",
+  "zh": "如果能更坦然地说起一段你轻轻珍藏的回忆，会有什么不同？"
+ },
+ {
+  "id": "deep-089",
+  "en": "What would change if you spoke about what rest means to you more openly?",
+  "zh": "如果能更坦然地说起“休息”对你意味着什么，会有什么不同？"
+ },
+ {
+  "id": "deep-090",
+  "en": "What would change if you spoke about a hope you rarely say out loud more openly?",
+  "zh": "如果能更坦然地说起一个你很少说出口的希望，会有什么不同？"
+ },
+ {
+  "id": "deep-091",
+  "en": "What is a question about a choice you made this year you have not answered yet?",
+  "zh": "关于你今年做过的一个选择，有什么问题你还没有答案？"
+ },
+ {
+  "id": "deep-092",
+  "en": "What is a question about the idea of home you have not answered yet?",
+  "zh": "关于“家”这个想法，有什么问题你还没有答案？"
+ },
+ {
+  "id": "deep-093",
+  "en": "What is a question about what love looks like in ordinary life you have not answered yet?",
+  "zh": "关于日常生活里的爱是什么样子，有什么问题你还没有答案？"
+ },
+ {
+  "id": "deep-094",
+  "en": "What is a question about a fear you are learning to face you have not answered yet?",
+  "zh": "关于一个你正在学着面对的恐惧，有什么问题你还没有答案？"
+ },
+ {
+  "id": "deep-095",
+  "en": "What is a question about the person you are becoming you have not answered yet?",
+  "zh": "关于你正在成为的那个人，有什么问题你还没有答案？"
+ },
+ {
+  "id": "deep-096",
+  "en": "What is a question about a belief you changed your mind about you have not answered yet?",
+  "zh": "关于一个你改变过看法的信念，有什么问题你还没有答案？"
+ },
+ {
+  "id": "deep-097",
+  "en": "What is a question about the last time you felt truly understood you have not answered yet?",
+  "zh": "关于你最近一次真正被理解的时候，有什么问题你还没有答案？"
+ },
+ {
+  "id": "deep-098",
+  "en": "What is a question about a memory you carry gently you have not answered yet?",
+  "zh": "关于一段你轻轻珍藏的回忆，有什么问题你还没有答案？"
+ },
+ {
+  "id": "deep-099",
+  "en": "What is a question about what rest means to you you have not answered yet?",
+  "zh": "关于“休息”对你意味着什么，有什么问题你还没有答案？"
+ },
+ {
+  "id": "deep-100",
+  "en": "What is a question about a hope you rarely say out loud you have not answered yet?",
+  "zh": "关于一个你很少说出口的希望，有什么问题你还没有答案？"
+ },
+ {
+  "id": "deep-101",
+  "en": "How does a choice you made this year show up in your everyday choices?",
+  "zh": "你今年做过的一个选择怎样出现在你每天的选择里？"
+ },
+ {
+  "id": "deep-102",
+  "en": "How does the idea of home show up in your everyday choices?",
+  "zh": "“家”这个想法怎样出现在你每天的选择里？"
+ },
+ {
+  "id": "deep-103",
+  "en": "How does what love looks like in ordinary life show up in your everyday choices?",
+  "zh": "日常生活里的爱是什么样子怎样出现在你每天的选择里？"
+ },
+ {
+  "id": "deep-104",
+  "en": "How does a fear you are learning to face show up in your everyday choices?",
+  "zh": "一个你正在学着面对的恐惧怎样出现在你每天的选择里？"
+ },
+ {
+  "id": "deep-105",
+  "en": "How does the person you are becoming show up in your everyday choices?",
+  "zh": "你正在成为的那个人怎样出现在你每天的选择里？"
+ },
+ {
+  "id": "deep-106",
+  "en": "How does a belief you changed your mind about show up in your everyday choices?",
+  "zh": "一个你改变过看法的信念怎样出现在你每天的选择里？"
+ },
+ {
+  "id": "deep-107",
+  "en": "How does the last time you felt truly understood show up in your everyday choices?",
+  "zh": "你最近一次真正被理解的时候怎样出现在你每天的选择里？"
+ },
+ {
+  "id": "deep-108",
+  "en": "How does a memory you carry gently show up in your everyday choices?",
+  "zh": "一段你轻轻珍藏的回忆怎样出现在你每天的选择里？"
+ },
+ {
+  "id": "deep-109",
+  "en": "How does what rest means to you show up in your everyday choices?",
+  "zh": "“休息”对你意味着什么怎样出现在你每天的选择里？"
+ },
+ {
+  "id": "deep-110",
+  "en": "How does a hope you rarely say out loud show up in your everyday choices?",
+  "zh": "一个你很少说出口的希望怎样出现在你每天的选择里？"
+ },
+ {
+  "id": "deep-111",
+  "en": "What is a gentle truth in a choice you made this year you keep returning to?",
+  "zh": "关于你今年做过的一个选择，有什么温柔的事实，让你一再想起？"
+ },
+ {
+  "id": "deep-112",
+  "en": "What is a gentle truth in the idea of home you keep returning to?",
+  "zh": "关于“家”这个想法，有什么温柔的事实，让你一再想起？"
+ },
+ {
+  "id": "deep-113",
+  "en": "What is a gentle truth in what love looks like in ordinary life you keep returning to?",
+  "zh": "关于日常生活里的爱是什么样子，有什么温柔的事实，让你一再想起？"
+ },
+ {
+  "id": "deep-114",
+  "en": "What is a gentle truth in a fear you are learning to face you keep returning to?",
+  "zh": "关于一个你正在学着面对的恐惧，有什么温柔的事实，让你一再想起？"
+ },
+ {
+  "id": "deep-115",
+  "en": "What is a gentle truth in the person you are becoming you keep returning to?",
+  "zh": "关于你正在成为的那个人，有什么温柔的事实，让你一再想起？"
+ },
+ {
+  "id": "deep-116",
+  "en": "What is a gentle truth in a belief you changed your mind about you keep returning to?",
+  "zh": "关于一个你改变过看法的信念，有什么温柔的事实，让你一再想起？"
+ },
+ {
+  "id": "deep-117",
+  "en": "What is a gentle truth in the last time you felt truly understood you keep returning to?",
+  "zh": "关于你最近一次真正被理解的时候，有什么温柔的事实，让你一再想起？"
+ },
+ {
+  "id": "deep-118",
+  "en": "What is a gentle truth in a memory you carry gently you keep returning to?",
+  "zh": "关于一段你轻轻珍藏的回忆，有什么温柔的事实，让你一再想起？"
+ },
+ {
+  "id": "deep-119",
+  "en": "What is a gentle truth in what rest means to you you keep returning to?",
+  "zh": "关于“休息”对你意味着什么，有什么温柔的事实，让你一再想起？"
+ },
+ {
+  "id": "deep-120",
+  "en": "What is a gentle truth in a hope you rarely say out loud you keep returning to?",
+  "zh": "关于一个你很少说出口的希望，有什么温柔的事实，让你一再想起？"
+ },
+ {
+  "id": "deep-121",
+  "en": "Who is someone you would like to talk with about a choice you made this year?",
+  "zh": "关于你今年做过的一个选择，你想和谁坐下来聊聊？"
+ },
+ {
+  "id": "deep-122",
+  "en": "Who is someone you would like to talk with about the idea of home?",
+  "zh": "关于“家”这个想法，你想和谁坐下来聊聊？"
+ },
+ {
+  "id": "deep-123",
+  "en": "Who is someone you would like to talk with about what love looks like in ordinary life?",
+  "zh": "关于日常生活里的爱是什么样子，你想和谁坐下来聊聊？"
+ },
+ {
+  "id": "deep-124",
+  "en": "Who is someone you would like to talk with about a fear you are learning to face?",
+  "zh": "关于一个你正在学着面对的恐惧，你想和谁坐下来聊聊？"
+ },
+ {
+  "id": "deep-125",
+  "en": "Who is someone you would like to talk with about the person you are becoming?",
+  "zh": "关于你正在成为的那个人，你想和谁坐下来聊聊？"
+ },
+ {
+  "id": "deep-126",
+  "en": "Who is someone you would like to talk with about a belief you changed your mind about?",
+  "zh": "关于一个你改变过看法的信念，你想和谁坐下来聊聊？"
+ },
+ {
+  "id": "deep-127",
+  "en": "Who is someone you would like to talk with about the last time you felt truly understood?",
+  "zh": "关于你最近一次真正被理解的时候，你想和谁坐下来聊聊？"
+ },
+ {
+  "id": "deep-128",
+  "en": "Who is someone you would like to talk with about a memory you carry gently?",
+  "zh": "关于一段你轻轻珍藏的回忆，你想和谁坐下来聊聊？"
+ },
+ {
+  "id": "deep-129",
+  "en": "Who is someone you would like to talk with about what rest means to you?",
+  "zh": "关于“休息”对你意味着什么，你想和谁坐下来聊聊？"
+ },
+ {
+  "id": "deep-130",
+  "en": "Who is someone you would like to talk with about a hope you rarely say out loud?",
+  "zh": "关于一个你很少说出口的希望，你想和谁坐下来聊聊？"
+ },
+ {
+  "id": "deep-131",
+  "en": "What would you tell your younger self about a choice you made this year?",
+  "zh": "关于你今年做过的一个选择，你会对年轻的自己说什么？"
+ },
+ {
+  "id": "deep-132",
+  "en": "What would you tell your younger self about the idea of home?",
+  "zh": "关于“家”这个想法，你会对年轻的自己说什么？"
+ },
+ {
+  "id": "deep-133",
+  "en": "What would you tell your younger self about what love looks like in ordinary life?",
+  "zh": "关于日常生活里的爱是什么样子，你会对年轻的自己说什么？"
+ },
+ {
+  "id": "deep-134",
+  "en": "What would you tell your younger self about a fear you are learning to face?",
+  "zh": "关于一个你正在学着面对的恐惧，你会对年轻的自己说什么？"
+ },
+ {
+  "id": "deep-135",
+  "en": "What would you tell your younger self about the person you are becoming?",
+  "zh": "关于你正在成为的那个人，你会对年轻的自己说什么？"
+ },
+ {
+  "id": "deep-136",
+  "en": "What would you tell your younger self about a belief you changed your mind about?",
+  "zh": "关于一个你改变过看法的信念，你会对年轻的自己说什么？"
+ },
+ {
+  "id": "deep-137",
+  "en": "What would you tell your younger self about the last time you felt truly understood?",
+  "zh": "关于你最近一次真正被理解的时候，你会对年轻的自己说什么？"
+ },
+ {
+  "id": "deep-138",
+  "en": "What would you tell your younger self about a memory you carry gently?",
+  "zh": "关于一段你轻轻珍藏的回忆，你会对年轻的自己说什么？"
+ },
+ {
+  "id": "deep-139",
+  "en": "What would you tell your younger self about what rest means to you?",
+  "zh": "关于“休息”对你意味着什么，你会对年轻的自己说什么？"
+ },
+ {
+  "id": "deep-140",
+  "en": "What would you tell your younger self about a hope you rarely say out loud?",
+  "zh": "关于一个你很少说出口的希望，你会对年轻的自己说什么？"
+ },
+ {
+  "id": "deep-141",
+  "en": "What does a choice you made this year look like when you are at your best?",
+  "zh": "当你状态最好的时候，你今年做过的一个选择会是什么样子？"
+ },
+ {
+  "id": "deep-142",
+  "en": "What does the idea of home look like when you are at your best?",
+  "zh": "当你状态最好的时候，“家”这个想法会是什么样子？"
+ },
+ {
+  "id": "deep-143",
+  "en": "What does what love looks like in ordinary life look like when you are at your best?",
+  "zh": "当你状态最好的时候，日常生活里的爱是什么样子会是什么样子？"
+ },
+ {
+  "id": "deep-144",
+  "en": "What does a fear you are learning to face look like when you are at your best?",
+  "zh": "当你状态最好的时候，一个你正在学着面对的恐惧会是什么样子？"
+ },
+ {
+  "id": "deep-145",
+  "en": "What does the person you are becoming look like when you are at your best?",
+  "zh": "当你状态最好的时候，你正在成为的那个人会是什么样子？"
+ },
+ {
+  "id": "deep-146",
+  "en": "What does a belief you changed your mind about look like when you are at your best?",
+  "zh": "当你状态最好的时候，一个你改变过看法的信念会是什么样子？"
+ },
+ {
+  "id": "deep-147",
+  "en": "What does the last time you felt truly understood look like when you are at your best?",
+  "zh": "当你状态最好的时候，你最近一次真正被理解的时候会是什么样子？"
+ },
+ {
+  "id": "deep-148",
+  "en": "What does a memory you carry gently look like when you are at your best?",
+  "zh": "当你状态最好的时候，一段你轻轻珍藏的回忆会是什么样子？"
+ },
+ {
+  "id": "deep-149",
+  "en": "What does what rest means to you look like when you are at your best?",
+  "zh": "当你状态最好的时候，“休息”对你意味着什么会是什么样子？"
+ },
+ {
+  "id": "deep-150",
+  "en": "What does a hope you rarely say out loud look like when you are at your best?",
+  "zh": "当你状态最好的时候，一个你很少说出口的希望会是什么样子？"
+ }
+]

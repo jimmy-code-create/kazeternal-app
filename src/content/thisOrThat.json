@@ -1,0 +1,443 @@
+[
+ {
+  "id": "tot-001",
+  "enA": "Sunrise",
+  "enB": "Sunset",
+  "zhA": "日落",
+  "zhB": "Sunrise"
+ },
+ {
+  "id": "tot-002",
+  "enA": "Coffee",
+  "enB": "茶",
+  "zhA": "咖啡",
+  "zhB": "Tea"
+ },
+ {
+  "id": "tot-003",
+  "enA": "Mountains",
+  "enB": "海",
+  "zhA": "山",
+  "zhB": "Ocean"
+ },
+ {
+  "id": "tot-004",
+  "enA": "Books",
+  "enB": "电影",
+  "zhA": "纸质书",
+  "zhB": "Movies"
+ },
+ {
+  "id": "tot-005",
+  "enA": "Texting",
+  "enB": "打电话",
+  "zhA": "发消息",
+  "zhB": "Calling"
+ },
+ {
+  "id": "tot-006",
+  "enA": "City lights",
+  "enB": "满天繁星",
+  "zhA": "城市灯火",
+  "zhB": "Starry sky"
+ },
+ {
+  "id": "tot-007",
+  "enA": "Sweet",
+  "enB": "咸",
+  "zhA": "甜",
+  "zhB": "Savory"
+ },
+ {
+  "id": "tot-008",
+  "enA": "Cats",
+  "enB": "狗",
+  "zhA": "猫",
+  "zhB": "Dogs"
+ },
+ {
+  "id": "tot-009",
+  "enA": "Window seat",
+  "enB": "靠过道座位",
+  "zhA": "靠窗座位",
+  "zhB": "Aisle seat"
+ },
+ {
+  "id": "tot-010",
+  "enA": "Summer rain",
+  "enB": "冬雪",
+  "zhA": "夏雨",
+  "zhB": "Winter snow"
+ },
+ {
+  "id": "tot-011",
+  "enA": "Early bird",
+  "enB": "晚睡",
+  "zhA": "早起",
+  "zhB": "Night owl"
+ },
+ {
+  "id": "tot-012",
+  "enA": "Pancakes",
+  "enB": "面条",
+  "zhA": "松饼",
+  "zhB": "Noodles"
+ },
+ {
+  "id": "tot-013",
+  "enA": "Long walk",
+  "enB": "长时间聊天",
+  "zhA": "长时间散步",
+  "zhB": "Long talk"
+ },
+ {
+  "id": "tot-014",
+  "enA": "Beach day",
+  "enB": "森林的一天",
+  "zhA": "海边的一天",
+  "zhB": "Forest day"
+ },
+ {
+  "id": "tot-015",
+  "enA": "Handwritten letters",
+  "enB": "语音",
+  "zhA": "手写信",
+  "zhB": "Voice notes"
+ },
+ {
+  "id": "tot-016",
+  "enA": "Sunny morning",
+  "enB": "惬意的雨夜",
+  "zhA": "晴朗的早晨",
+  "zhB": "Cozy rainy evening"
+ },
+ {
+  "id": "tot-017",
+  "enA": "Piano",
+  "enB": "吉他",
+  "zhA": "钢琴",
+  "zhB": "Guitar"
+ },
+ {
+  "id": "tot-018",
+  "enA": "Museum",
+  "enB": "游乐园",
+  "zhA": "博物馆",
+  "zhB": "Amusement park"
+ },
+ {
+  "id": "tot-019",
+  "enA": "Camping under the stars",
+  "enB": "有客房服务的酒店",
+  "zhA": "星空下露营",
+  "zhB": "Hotel with room service"
+ },
+ {
+  "id": "tot-020",
+  "enA": "Spicy food",
+  "enB": "清淡的食物",
+  "zhA": "辣的食物",
+  "zhB": "Mild food"
+ },
+ {
+  "id": "tot-021",
+  "enA": "Spring blossoms",
+  "enB": "秋天的落叶",
+  "zhA": "春日的花",
+  "zhB": "Autumn leaves"
+ },
+ {
+  "id": "tot-022",
+  "enA": "A quiet dinner at home",
+  "enB": "出去热闹吃晚餐",
+  "zhA": "在家安静吃晚餐",
+  "zhB": "A lively dinner out"
+ },
+ {
+  "id": "tot-023",
+  "enA": "Map",
+  "enB": "不用地图，随便走走",
+  "zhA": "纸质地图",
+  "zhB": "No map, just wander"
+ },
+ {
+  "id": "tot-024",
+  "enA": "Comedy",
+  "enB": "悬疑",
+  "zhA": "喜剧",
+  "zhB": "Mystery"
+ },
+ {
+  "id": "tot-025",
+  "enA": "Sunrise run",
+  "enB": "月下散步",
+  "zhA": "晨跑",
+  "zhB": "Moonlight stroll"
+ },
+ {
+  "id": "tot-026",
+  "enA": "Ice cream",
+  "enB": "热蛋糕",
+  "zhA": "冰淇淋",
+  "zhB": "Warm cake"
+ },
+ {
+  "id": "tot-027",
+  "enA": "Pen and paper",
+  "enB": "备忘录",
+  "zhA": "纸笔",
+  "zhB": "Notes app"
+ },
+ {
+  "id": "tot-028",
+  "enA": "A lake",
+  "enB": "河流",
+  "zhA": "湖泊",
+  "zhB": "A river"
+ },
+ {
+  "id": "tot-029",
+  "enA": "Big group hangout",
+  "enB": "两个人单独见面",
+  "zhA": "一大群朋友聚会",
+  "zhB": "One-on-one hangout"
+ },
+ {
+  "id": "tot-030",
+  "enA": "Pineapple on pizza",
+  "enB": "绝对不要菠萝",
+  "zhA": "披萨上的菠萝",
+  "zhB": "No pineapple ever"
+ },
+ {
+  "id": "tot-031",
+  "enA": "Photographs",
+  "enB": "视频",
+  "zhA": "照片",
+  "zhB": "Videos"
+ },
+ {
+  "id": "tot-032",
+  "enA": "Tea house",
+  "enB": "咖啡馆",
+  "zhA": "茶馆",
+  "zhB": "Coffee shop"
+ },
+ {
+  "id": "tot-033",
+  "enA": "Singing",
+  "enB": "跳舞",
+  "zhA": "唱歌",
+  "zhB": "Dancing"
+ },
+ {
+  "id": "tot-034",
+  "enA": "First row",
+  "enB": "最后一排",
+  "zhA": "第一排",
+  "zhB": "Back row"
+ },
+ {
+  "id": "tot-035",
+  "enA": "Breakfast for dinner",
+  "enB": "晚餐当早餐",
+  "zhA": "早餐当晚餐",
+  "zhB": "Dinner for breakfast"
+ },
+ {
+  "id": "tot-036",
+  "enA": "Mint",
+  "enB": "薰衣草",
+  "zhA": "薄荷",
+  "zhB": "Lavender"
+ },
+ {
+  "id": "tot-037",
+  "enA": "Paper book",
+  "enB": "电子书",
+  "zhA": "纸质书",
+  "zhB": "E-book"
+ },
+ {
+  "id": "tot-038",
+  "enA": "Train journey",
+  "enB": "自驾旅行",
+  "zhA": "火车旅行",
+  "zhB": "Road trip"
+ },
+ {
+  "id": "tot-039",
+  "enA": "Snow day inside",
+  "enB": "下雪天出去玩",
+  "zhA": "下雪天待在家里",
+  "zhB": "Snow day outside"
+ },
+ {
+  "id": "tot-040",
+  "enA": "Cook together",
+  "enB": "一起点外卖",
+  "zhA": "一起做饭",
+  "zhB": "Order in together"
+ },
+ {
+  "id": "tot-041",
+  "enA": "Museum at opening time",
+  "enB": "闭馆前去博物馆",
+  "zhA": "开馆时去博物馆",
+  "zhB": "Museum at closing time"
+ },
+ {
+  "id": "tot-042",
+  "enA": "Slow morning",
+  "enB": "高效的早晨",
+  "zhA": "慢悠悠的早晨",
+  "zhB": "Productive morning"
+ },
+ {
+  "id": "tot-043",
+  "enA": "Doodling",
+  "enB": "填色",
+  "zhA": "涂鸦",
+  "zhB": "Coloring"
+ },
+ {
+  "id": "tot-044",
+  "enA": "A picnic",
+  "enB": "烧烤",
+  "zhA": "野餐",
+  "zhB": "A barbecue"
+ },
+ {
+  "id": "tot-045",
+  "enA": "Bubble bath",
+  "enB": "淋浴很久",
+  "zhA": "泡泡浴",
+  "zhB": "Long shower"
+ },
+ {
+  "id": "tot-046",
+  "enA": "Board game night",
+  "enB": "电影马拉松",
+  "zhA": "桌游之夜",
+  "zhB": "Movie marathon"
+ },
+ {
+  "id": "tot-047",
+  "enA": "Fresh air",
+  "enB": "刚换的床单",
+  "zhA": "新鲜空气",
+  "zhB": "Fresh sheets"
+ },
+ {
+  "id": "tot-048",
+  "enA": "The beginning of a book",
+  "enB": "一本书的结尾",
+  "zhA": "一本书的开头",
+  "zhB": "The ending of a book"
+ },
+ {
+  "id": "tot-049",
+  "enA": "Playing an instrument",
+  "enB": "听音乐",
+  "zhA": "演奏乐器",
+  "zhB": "Listening to music"
+ },
+ {
+  "id": "tot-050",
+  "enA": "Honey",
+  "enB": "枫糖浆",
+  "zhA": "蜂蜜",
+  "zhB": "Maple syrup"
+ },
+ {
+  "id": "tot-051",
+  "enA": "Rain boots",
+  "enB": "光脚淋雨",
+  "zhA": "雨靴",
+  "zhB": "Barefoot in the rain"
+ },
+ {
+  "id": "tot-052",
+  "enA": "A cozy cabin",
+  "enB": "玻璃房子",
+  "zhA": "温馨小木屋",
+  "zhB": "A glass house"
+ },
+ {
+  "id": "tot-053",
+  "enA": "Postcards",
+  "enB": "纪念品",
+  "zhA": "明信片",
+  "zhB": "Souvenirs"
+ },
+ {
+  "id": "tot-054",
+  "enA": "Reading in bed",
+  "enB": "在公园看书",
+  "zhA": "窝在床上看书",
+  "zhB": "Reading in a park"
+ },
+ {
+  "id": "tot-055",
+  "enA": "Fireplace",
+  "enB": "篝火",
+  "zhA": "壁炉",
+  "zhB": "Bonfire"
+ },
+ {
+  "id": "tot-056",
+  "enA": "Window shopping",
+  "enB": "买一件最合适的",
+  "zhA": "只逛不买",
+  "zhB": "One perfect purchase"
+ },
+ {
+  "id": "tot-057",
+  "enA": "Long lunch",
+  "enB": "深夜小零食",
+  "zhA": "长长的午餐",
+  "zhB": "Late-night snack"
+ },
+ {
+  "id": "tot-058",
+  "enA": "Painting",
+  "enB": "陶艺",
+  "zhA": "画画",
+  "zhB": "Pottery"
+ },
+ {
+  "id": "tot-059",
+  "enA": "A surprise trip",
+  "enB": "精心计划的旅行",
+  "zhA": "惊喜旅行",
+  "zhB": "A carefully planned trip"
+ },
+ {
+  "id": "tot-060",
+  "enA": "Lemonade",
+  "enB": "冰可可",
+  "zhA": "柠檬水",
+  "zhB": "Iced cocoa"
+ },
+ {
+  "id": "tot-061",
+  "enA": "Morning journal",
+  "enB": "睡前日记",
+  "zhA": "晨间日记",
+  "zhB": "Night journal"
+ },
+ {
+  "id": "tot-062",
+  "enA": "Cloud watching",
+  "enB": "看人来人往",
+  "zhA": "看云",
+  "zhB": "People watching"
+ },
+ {
+  "id": "tot-063",
+  "enA": "Staying in",
+  "enB": "出门去",
+  "zhA": "宅在家",
+  "zhB": "Going out"
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "id": "dare-001",
+  "en": "Send the group a voice note describing your morning routine like a nature documentary.",
+  "zh": "在群里发一条语音，用自然纪录片的口吻描述你的早晨日常。"
+ },
+ {
+  "id": "dare-002",
+  "en": "Send the group a voice note describing the last song you heard like a nature documentary.",
+  "zh": "在群里发一条语音，用自然纪录片的口吻描述你最后听到的一首歌。"
+ },
+ {
+  "id": "dare-003",
+  "en": "Send the group a voice note describing a rainy afternoon like a nature documentary.",
+  "zh": "在群里发一条语音，用自然纪录片的口吻描述一个下雨的午后。"
+ },
+ {
+  "id": "dare-004",
+  "en": "Send the group a voice note describing your favorite meal like a nature documentary.",
+  "zh": "在群里发一条语音，用自然纪录片的口吻描述你最喜欢的一顿饭。"
+ },
+ {
+  "id": "dare-005",
+  "en": "Send the group a voice note describing a pet doing something silly like a nature documentary.",
+  "zh": "在群里发一条语音，用自然纪录片的口吻描述一只宠物在做傻事。"
+ },
+ {
+  "id": "dare-006",
+  "en": "Send the group a voice note describing the view from your window like a nature documentary.",
+  "zh": "在群里发一条语音，用自然纪录片的口吻描述你窗外的风景。"
+ },
+ {
+  "id": "dare-007",
+  "en": "Send the group a voice note describing a movie you love like a nature documentary.",
+  "zh": "在群里发一条语音，用自然纪录片的口吻描述一部你喜欢的电影。"
+ },
+ {
+  "id": "dare-008",
+  "en": "Send the group a voice note describing your dream vacation like a nature documentary.",
+  "zh": "在群里发一条语音，用自然纪录片的口吻描述你梦想中的假期。"
+ },
+ {
+  "id": "dare-009",
+  "en": "Send the group a voice note describing a childhood toy like a nature documentary.",
+  "zh": "在群里发一条语音，用自然纪录片的口吻描述一件童年的玩具。"
+ },
+ {
+  "id": "dare-010",
+  "en": "Send the group a voice note describing the perfect cup of tea like a nature documentary.",
+  "zh": "在群里发一条语音，用自然纪录片的口吻描述一杯完美的茶。"
+ },
+ {
+  "id": "dare-011",
+  "en": "Write a four-line poem about your morning routine and share it.",
+  "zh": "写一首关于你的早晨日常的四行小诗并分享出来。"
+ },
+ {
+  "id": "dare-012",
+  "en": "Write a four-line poem about the last song you heard and share it.",
+  "zh": "写一首关于你最后听到的一首歌的四行小诗并分享出来。"
+ },
+ {
+  "id": "dare-013",
+  "en": "Write a four-line poem about a rainy afternoon and share it.",
+  "zh": "写一首关于一个下雨的午后的四行小诗并分享出来。"
+ },
+ {
+  "id": "dare-014",
+  "en": "Write a four-line poem about your favorite meal and share it.",
+  "zh": "写一首关于你最喜欢的一顿饭的四行小诗并分享出来。"
+ },
+ {
+  "id": "dare-015",
+  "en": "Write a four-line poem about a pet doing something silly and share it.",
+  "zh": "写一首关于一只宠物在做傻事的四行小诗并分享出来。"
+ },
+ {
+  "id": "dare-016",
+  "en": "Write a four-line poem about the view from your window and share it.",
+  "zh": "写一首关于你窗外的风景的四行小诗并分享出来。"
+ },
+ {
+  "id": "dare-017",
+  "en": "Write a four-line poem about a movie you love and share it.",
+  "zh": "写一首关于一部你喜欢的电影的四行小诗并分享出来。"
+ },
+ {
+  "id": "dare-018",
+  "en": "Write a four-line poem about your dream vacation and share it.",
+  "zh": "写一首关于你梦想中的假期的四行小诗并分享出来。"
+ },
+ {
+  "id": "dare-019",
+  "en": "Write a four-line poem about a childhood toy and share it.",
+  "zh": "写一首关于一件童年的玩具的四行小诗并分享出来。"
+ },
+ {
+  "id": "dare-020",
+  "en": "Write a four-line poem about the perfect cup of tea and share it.",
+  "zh": "写一首关于一杯完美的茶的四行小诗并分享出来。"
+ },
+ {
+  "id": "dare-021",
+  "en": "Give a 20-second speech accepting an award for your morning routine.",
+  "zh": "用 20 秒发表获奖感言，感谢你的早晨日常。"
+ },
+ {
+  "id": "dare-022",
+  "en": "Give a 20-second speech accepting an award for the last song you heard.",
+  "zh": "用 20 秒发表获奖感言，感谢你最后听到的一首歌。"
+ },
+ {
+  "id": "dare-023",
+  "en": "Give a 20-second speech accepting an award for a rainy afternoon.",
+  "zh": "用 20 秒发表获奖感言，感谢一个下雨的午后。"
+ },
+ {
+  "id": "dare-024",
+  "en": "Give a 20-second speech accepting an award for your favorite meal.",
+  "zh": "用 20 秒发表获奖感言，感谢你最喜欢的一顿饭。"
+ },
+ {
+  "id": "dare-025",
+  "en": "Give a 20-second speech accepting an award for a pet doing something silly.",
+  "zh": "用 20 秒发表获奖感言，感谢一只宠物在做傻事。"
+ },
+ {
+  "id": "dare-026",
+  "en": "Give a 20-second speech accepting an award for the view from your window.",
+  "zh": "用 20 秒发表获奖感言，感谢你窗外的风景。"
+ },
+ {
+  "id": "dare-027",
+  "en": "Give a 20-second speech accepting an award for a movie you love.",
+  "zh": "用 20 秒发表获奖感言，感谢一部你喜欢的电影。"
+ },
+ {
+  "id": "dare-028",
+  "en": "Give a 20-second speech accepting an award for your dream vacation.",
+  "zh": "用 20 秒发表获奖感言，感谢你梦想中的假期。"
+ },
+ {
+  "id": "dare-029",
+  "en": "Give a 20-second speech accepting an award for a childhood toy.",
+  "zh": "用 20 秒发表获奖感言，感谢一件童年的玩具。"
+ },
+ {
+  "id": "dare-030",
+  "en": "Give a 20-second speech accepting an award for the perfect cup of tea.",
+  "zh": "用 20 秒发表获奖感言，感谢一杯完美的茶。"
+ },
+ {
+  "id": "dare-031",
+  "en": "Draw your morning routine with your eyes closed and show the group.",
+  "zh": "闭上眼睛画出你的早晨日常，然后给群里看。"
+ },
+ {
+  "id": "dare-032",
+  "en": "Draw the last song you heard with your eyes closed and show the group.",
+  "zh": "闭上眼睛画出你最后听到的一首歌，然后给群里看。"
+ },
+ {
+  "id": "dare-033",
+  "en": "Draw a rainy afternoon with your eyes closed and show the group.",
+  "zh": "闭上眼睛画出一个下雨的午后，然后给群里看。"
+ },
+ {
+  "id": "dare-034",
+  "en": "Draw your favorite meal with your eyes closed and show the group.",
+  "zh": "闭上眼睛画出你最喜欢的一顿饭，然后给群里看。"
+ },
+ {
+  "id": "dare-035",
+  "en": "Draw a pet doing something silly with your eyes closed and show the group.",
+  "zh": "闭上眼睛画出一只宠物在做傻事，然后给群里看。"
+ },
+ {
+  "id": "dare-036",
+  "en": "Draw the view from your window with your eyes closed and show the group.",
+  "zh": "闭上眼睛画出你窗外的风景，然后给群里看。"
+ },
+ {
+  "id": "dare-037",
+  "en": "Draw a movie you love with your eyes closed and show the group.",
+  "zh": "闭上眼睛画出一部你喜欢的电影，然后给群里看。"
+ },
+ {
+  "id": "dare-038",
+  "en": "Draw your dream vacation with your eyes closed and show the group.",
+  "zh": "闭上眼睛画出你梦想中的假期，然后给群里看。"
+ },
+ {
+  "id": "dare-039",
+  "en": "Draw a childhood toy with your eyes closed and show the group.",
+  "zh": "闭上眼睛画出一件童年的玩具，然后给群里看。"
+ },
+ {
+  "id": "dare-040",
+  "en": "Draw the perfect cup of tea with your eyes closed and show the group.",
+  "zh": "闭上眼睛画出一杯完美的茶，然后给群里看。"
+ },
+ {
+  "id": "dare-041",
+  "en": "Describe your morning routine using only three words.",
+  "zh": "只用三个词描述你的早晨日常。"
+ },
+ {
+  "id": "dare-042",
+  "en": "Describe the last song you heard using only three words.",
+  "zh": "只用三个词描述你最后听到的一首歌。"
+ },
+ {
+  "id": "dare-043",
+  "en": "Describe a rainy afternoon using only three words.",
+  "zh": "只用三个词描述一个下雨的午后。"
+ },
+ {
+  "id": "dare-044",
+  "en": "Describe your favorite meal using only three words.",
+  "zh": "只用三个词描述你最喜欢的一顿饭。"
+ },
+ {
+  "id": "dare-045",
+  "en": "Describe a pet doing something silly using only three words.",
+  "zh": "只用三个词描述一只宠物在做傻事。"
+ },
+ {
+  "id": "dare-046",
+  "en": "Describe the view from your window using only three words.",
+  "zh": "只用三个词描述你窗外的风景。"
+ },
+ {
+  "id": "dare-047",
+  "en": "Describe a movie you love using only three words.",
+  "zh": "只用三个词描述一部你喜欢的电影。"
+ },
+ {
+  "id": "dare-048",
+  "en": "Describe your dream vacation using only three words.",
+  "zh": "只用三个词描述你梦想中的假期。"
+ },
+ {
+  "id": "dare-049",
+  "en": "Describe a childhood toy using only three words.",
+  "zh": "只用三个词描述一件童年的玩具。"
+ },
+ {
+  "id": "dare-050",
+  "en": "Describe the perfect cup of tea using only three words.",
+  "zh": "只用三个词描述一杯完美的茶。"
+ },
+ {
+  "id": "dare-051",
+  "en": "Sing the first line of a song that reminds you of your morning routine.",
+  "zh": "唱出让你想起你的早晨日常的那首歌的第一句。"
+ },
+ {
+  "id": "dare-052",
+  "en": "Sing the first line of a song that reminds you of the last song you heard.",
+  "zh": "唱出让你想起你最后听到的一首歌的那首歌的第一句。"
+ },
+ {
+  "id": "dare-053",
+  "en": "Sing the first line of a song that reminds you of a rainy afternoon.",
+  "zh": "唱出让你想起一个下雨的午后的那首歌的第一句。"
+ },
+ {
+  "id": "dare-054",
+  "en": "Sing the first line of a song that reminds you of your favorite meal.",
+  "zh": "唱出让你想起你最喜欢的一顿饭的那首歌的第一句。"
+ },
+ {
+  "id": "dare-055",
+  "en": "Sing the first line of a song that reminds you of a pet doing something silly.",
+  "zh": "唱出让你想起一只宠物在做傻事的那首歌的第一句。"
+ },
+ {
+  "id": "dare-056",
+  "en": "Sing the first line of a song that reminds you of the view from your window.",
+  "zh": "唱出让你想起你窗外的风景的那首歌的第一句。"
+ },
+ {
+  "id": "dare-057",
+  "en": "Sing the first line of a song that reminds you of a movie you love.",
+  "zh": "唱出让你想起一部你喜欢的电影的那首歌的第一句。"
+ },
+ {
+  "id": "dare-058",
+  "en": "Sing the first line of a song that reminds you of your dream vacation.",
+  "zh": "唱出让你想起你梦想中的假期的那首歌的第一句。"
+ },
+ {
+  "id": "dare-059",
+  "en": "Sing the first line of a song that reminds you of a childhood toy.",
+  "zh": "唱出让你想起一件童年的玩具的那首歌的第一句。"
+ },
+ {
+  "id": "dare-060",
+  "en": "Sing the first line of a song that reminds you of the perfect cup of tea.",
+  "zh": "唱出让你想起一杯完美的茶的那首歌的第一句。"
+ },
+ {
+  "id": "dare-061",
+  "en": "Act out your morning routine without using any words.",
+  "zh": "不用任何语言，表演出你的早晨日常。"
+ },
+ {
+  "id": "dare-062",
+  "en": "Act out the last song you heard without using any words.",
+  "zh": "不用任何语言，表演出你最后听到的一首歌。"
+ },
+ {
+  "id": "dare-063",
+  "en": "Act out a rainy afternoon without using any words.",
+  "zh": "不用任何语言，表演出一个下雨的午后。"
+ },
+ {
+  "id": "dare-064",
+  "en": "Act out your favorite meal without using any words.",
+  "zh": "不用任何语言，表演出你最喜欢的一顿饭。"
+ },
+ {
+  "id": "dare-065",
+  "en": "Act out a pet doing something silly without using any words.",
+  "zh": "不用任何语言，表演出一只宠物在做傻事。"
+ },
+ {
+  "id": "dare-066",
+  "en": "Act out the view from your window without using any words.",
+  "zh": "不用任何语言，表演出你窗外的风景。"
+ },
+ {
+  "id": "dare-067",
+  "en": "Act out a movie you love without using any words.",
+  "zh": "不用任何语言，表演出一部你喜欢的电影。"
+ },
+ {
+  "id": "dare-068",
+  "en": "Act out your dream vacation without using any words.",
+  "zh": "不用任何语言，表演出你梦想中的假期。"
+ },
+ {
+  "id": "dare-069",
+  "en": "Act out a childhood toy without using any words.",
+  "zh": "不用任何语言，表演出一件童年的玩具。"
+ },
+ {
+  "id": "dare-070",
+  "en": "Act out the perfect cup of tea without using any words.",
+  "zh": "不用任何语言，表演出一杯完美的茶。"
+ },
+ {
+  "id": "dare-071",
+  "en": "Make up a two-line advertisement for your morning routine.",
+  "zh": "为你的早晨日常编一则两行的广告。"
+ },
+ {
+  "id": "dare-072",
+  "en": "Make up a two-line advertisement for the last song you heard.",
+  "zh": "为你最后听到的一首歌编一则两行的广告。"
+ },
+ {
+  "id": "dare-073",
+  "en": "Make up a two-line advertisement for a rainy afternoon.",
+  "zh": "为一个下雨的午后编一则两行的广告。"
+ },
+ {
+  "id": "dare-074",
+  "en": "Make up a two-line advertisement for your favorite meal.",
+  "zh": "为你最喜欢的一顿饭编一则两行的广告。"
+ },
+ {
+  "id": "dare-075",
+  "en": "Make up a two-line advertisement for a pet doing something silly.",
+  "zh": "为一只宠物在做傻事编一则两行的广告。"
+ },
+ {
+  "id": "dare-076",
+  "en": "Make up a two-line advertisement for the view from your window.",
+  "zh": "为你窗外的风景编一则两行的广告。"
+ },
+ {
+  "id": "dare-077",
+  "en": "Make up a two-line advertisement for a movie you love.",
+  "zh": "为一部你喜欢的电影编一则两行的广告。"
+ },
+ {
+  "id": "dare-078",
+  "en": "Make up a two-line advertisement for your dream vacation.",
+  "zh": "为你梦想中的假期编一则两行的广告。"
+ },
+ {
+  "id": "dare-079",
+  "en": "Make up a two-line advertisement for a childhood toy.",
+  "zh": "为一件童年的玩具编一则两行的广告。"
+ },
+ {
+  "id": "dare-080",
+  "en": "Make up a two-line advertisement for the perfect cup of tea.",
+  "zh": "为一杯完美的茶编一则两行的广告。"
+ },
+ {
+  "id": "dare-081",
+  "en": "Tell the group one surprisingly specific fact about your morning routine.",
+  "zh": "告诉群里一个关于你的早晨日常、出人意料又很具体的事实。"
+ },
+ {
+  "id": "dare-082",
+  "en": "Tell the group one surprisingly specific fact about the last song you heard.",
+  "zh": "告诉群里一个关于你最后听到的一首歌、出人意料又很具体的事实。"
+ },
+ {
+  "id": "dare-083",
+  "en": "Tell the group one surprisingly specific fact about a rainy afternoon.",
+  "zh": "告诉群里一个关于一个下雨的午后、出人意料又很具体的事实。"
+ },
+ {
+  "id": "dare-084",
+  "en": "Tell the group one surprisingly specific fact about your favorite meal.",
+  "zh": "告诉群里一个关于你最喜欢的一顿饭、出人意料又很具体的事实。"
+ },
+ {
+  "id": "dare-085",
+  "en": "Tell the group one surprisingly specific fact about a pet doing something silly.",
+  "zh": "告诉群里一个关于一只宠物在做傻事、出人意料又很具体的事实。"
+ },
+ {
+  "id": "dare-086",
+  "en": "Tell the group one surprisingly specific fact about the view from your window.",
+  "zh": "告诉群里一个关于你窗外的风景、出人意料又很具体的事实。"
+ },
+ {
+  "id": "dare-087",
+  "en": "Tell the group one surprisingly specific fact about a movie you love.",
+  "zh": "告诉群里一个关于一部你喜欢的电影、出人意料又很具体的事实。"
+ },
+ {
+  "id": "dare-088",
+  "en": "Tell the group one surprisingly specific fact about your dream vacation.",
+  "zh": "告诉群里一个关于你梦想中的假期、出人意料又很具体的事实。"
+ },
+ {
+  "id": "dare-089",
+  "en": "Tell the group one surprisingly specific fact about a childhood toy.",
+  "zh": "告诉群里一个关于一件童年的玩具、出人意料又很具体的事实。"
+ },
+ {
+  "id": "dare-090",
+  "en": "Tell the group one surprisingly specific fact about the perfect cup of tea.",
+  "zh": "告诉群里一个关于一杯完美的茶、出人意料又很具体的事实。"
+ },
+ {
+  "id": "dare-091",
+  "en": "Give your morning routine a new, dramatic title like a movie.",
+  "zh": "像电影一样，为你的早晨日常起一个戏剧化的新名字。"
+ },
+ {
+  "id": "dare-092",
+  "en": "Give the last song you heard a new, dramatic title like a movie.",
+  "zh": "像电影一样，为你最后听到的一首歌起一个戏剧化的新名字。"
+ },
+ {
+  "id": "dare-093",
+  "en": "Give a rainy afternoon a new, dramatic title like a movie.",
+  "zh": "像电影一样，为一个下雨的午后起一个戏剧化的新名字。"
+ },
+ {
+  "id": "dare-094",
+  "en": "Give your favorite meal a new, dramatic title like a movie.",
+  "zh": "像电影一样，为你最喜欢的一顿饭起一个戏剧化的新名字。"
+ },
+ {
+  "id": "dare-095",
+  "en": "Give a pet doing something silly a new, dramatic title like a movie.",
+  "zh": "像电影一样，为一只宠物在做傻事起一个戏剧化的新名字。"
+ },
+ {
+  "id": "dare-096",
+  "en": "Give the view from your window a new, dramatic title like a movie.",
+  "zh": "像电影一样，为你窗外的风景起一个戏剧化的新名字。"
+ },
+ {
+  "id": "dare-097",
+  "en": "Give a movie you love a new, dramatic title like a movie.",
+  "zh": "像电影一样，为一部你喜欢的电影起一个戏剧化的新名字。"
+ },
+ {
+  "id": "dare-098",
+  "en": "Give your dream vacation a new, dramatic title like a movie.",
+  "zh": "像电影一样，为你梦想中的假期起一个戏剧化的新名字。"
+ },
+ {
+  "id": "dare-099",
+  "en": "Give a childhood toy a new, dramatic title like a movie.",
+  "zh": "像电影一样，为一件童年的玩具起一个戏剧化的新名字。"
+ },
+ {
+  "id": "dare-100",
+  "en": "Give the perfect cup of tea a new, dramatic title like a movie.",
+  "zh": "像电影一样，为一杯完美的茶起一个戏剧化的新名字。"
+ },
+ {
+  "id": "dare-101",
+  "en": "Do your best impression of someone experiencing your morning routine for the first time.",
+  "zh": "模仿一个人第一次经历你的早晨日常时的样子。"
+ },
+ {
+  "id": "dare-102",
+  "en": "Do your best impression of someone experiencing the last song you heard for the first time.",
+  "zh": "模仿一个人第一次经历你最后听到的一首歌时的样子。"
+ },
+ {
+  "id": "dare-103",
+  "en": "Do your best impression of someone experiencing a rainy afternoon for the first time.",
+  "zh": "模仿一个人第一次经历一个下雨的午后时的样子。"
+ },
+ {
+  "id": "dare-104",
+  "en": "Do your best impression of someone experiencing your favorite meal for the first time.",
+  "zh": "模仿一个人第一次经历你最喜欢的一顿饭时的样子。"
+ },
+ {
+  "id": "dare-105",
+  "en": "Do your best impression of someone experiencing a pet doing something silly for the first time.",
+  "zh": "模仿一个人第一次经历一只宠物在做傻事时的样子。"
+ },
+ {
+  "id": "dare-106",
+  "en": "Do your best impression of someone experiencing the view from your window for the first time.",
+  "zh": "模仿一个人第一次经历你窗外的风景时的样子。"
+ },
+ {
+  "id": "dare-107",
+  "en": "Do your best impression of someone experiencing a movie you love for the first time.",
+  "zh": "模仿一个人第一次经历一部你喜欢的电影时的样子。"
+ },
+ {
+  "id": "dare-108",
+  "en": "Do your best impression of someone experiencing your dream vacation for the first time.",
+  "zh": "模仿一个人第一次经历你梦想中的假期时的样子。"
+ },
+ {
+  "id": "dare-109",
+  "en": "Do your best impression of someone experiencing a childhood toy for the first time.",
+  "zh": "模仿一个人第一次经历一件童年的玩具时的样子。"
+ },
+ {
+  "id": "dare-110",
+  "en": "Do your best impression of someone experiencing the perfect cup of tea for the first time.",
+  "zh": "模仿一个人第一次经历一杯完美的茶时的样子。"
+ },
+ {
+  "id": "dare-111",
+  "en": "Share a compliment about your morning routine in the voice of a news anchor.",
+  "zh": "用新闻主播的语气夸一夸你的早晨日常。"
+ },
+ {
+  "id": "dare-112",
+  "en": "Share a compliment about the last song you heard in the voice of a news anchor.",
+  "zh": "用新闻主播的语气夸一夸你最后听到的一首歌。"
+ },
+ {
+  "id": "dare-113",
+  "en": "Share a compliment about a rainy afternoon in the voice of a news anchor.",
+  "zh": "用新闻主播的语气夸一夸一个下雨的午后。"
+ },
+ {
+  "id": "dare-114",
+  "en": "Share a compliment about your favorite meal in the voice of a news anchor.",
+  "zh": "用新闻主播的语气夸一夸你最喜欢的一顿饭。"
+ },
+ {
+  "id": "dare-115",
+  "en": "Share a compliment about a pet doing something silly in the voice of a news anchor.",
+  "zh": "用新闻主播的语气夸一夸一只宠物在做傻事。"
+ },
+ {
+  "id": "dare-116",
+  "en": "Share a compliment about the view from your window in the voice of a news anchor.",
+  "zh": "用新闻主播的语气夸一夸你窗外的风景。"
+ },
+ {
+  "id": "dare-117",
+  "en": "Share a compliment about a movie you love in the voice of a news anchor.",
+  "zh": "用新闻主播的语气夸一夸一部你喜欢的电影。"
+ },
+ {
+  "id": "dare-118",
+  "en": "Share a compliment about your dream vacation in the voice of a news anchor.",
+  "zh": "用新闻主播的语气夸一夸你梦想中的假期。"
+ },
+ {
+  "id": "dare-119",
+  "en": "Share a compliment about a childhood toy in the voice of a news anchor.",
+  "zh": "用新闻主播的语气夸一夸一件童年的玩具。"
+ },
+ {
+  "id": "dare-120",
+  "en": "Share a compliment about the perfect cup of tea in the voice of a news anchor.",
+  "zh": "用新闻主播的语气夸一夸一杯完美的茶。"
+ },
+ {
+  "id": "dare-121",
+  "en": "Create a short hand gesture for your morning routine and teach it to everyone.",
+  "zh": "为你的早晨日常设计一个手势，并教给大家。"
+ },
+ {
+  "id": "dare-122",
+  "en": "Create a short hand gesture for the last song you heard and teach it to everyone.",
+  "zh": "为你最后听到的一首歌设计一个手势，并教给大家。"
+ },
+ {
+  "id": "dare-123",
+  "en": "Create a short hand gesture for a rainy afternoon and teach it to everyone.",
+  "zh": "为一个下雨的午后设计一个手势，并教给大家。"
+ },
+ {
+  "id": "dare-124",
+  "en": "Create a short hand gesture for your favorite meal and teach it to everyone.",
+  "zh": "为你最喜欢的一顿饭设计一个手势，并教给大家。"
+ },
+ {
+  "id": "dare-125",
+  "en": "Create a short hand gesture for a pet doing something silly and teach it to everyone.",
+  "zh": "为一只宠物在做傻事设计一个手势，并教给大家。"
+ },
+ {
+  "id": "dare-126",
+  "en": "Create a short hand gesture for the view from your window and teach it to everyone.",
+  "zh": "为你窗外的风景设计一个手势，并教给大家。"
+ },
+ {
+  "id": "dare-127",
+  "en": "Create a short hand gesture for a movie you love and teach it to everyone.",
+  "zh": "为一部你喜欢的电影设计一个手势，并教给大家。"
+ },
+ {
+  "id": "dare-128",
+  "en": "Create a short hand gesture for your dream vacation and teach it to everyone.",
+  "zh": "为你梦想中的假期设计一个手势，并教给大家。"
+ },
+ {
+  "id": "dare-129",
+  "en": "Create a short hand gesture for a childhood toy and teach it to everyone.",
+  "zh": "为一件童年的玩具设计一个手势，并教给大家。"
+ },
+ {
+  "id": "dare-130",
+  "en": "Create a short hand gesture for the perfect cup of tea and teach it to everyone.",
+  "zh": "为一杯完美的茶设计一个手势，并教给大家。"
+ },
+ {
+  "id": "dare-131",
+  "en": "Describe your morning routine as if you are a very sleepy tour guide.",
+  "zh": "假装自己是一位很困的导游，介绍你的早晨日常。"
+ },
+ {
+  "id": "dare-132",
+  "en": "Describe the last song you heard as if you are a very sleepy tour guide.",
+  "zh": "假装自己是一位很困的导游，介绍你最后听到的一首歌。"
+ },
+ {
+  "id": "dare-133",
+  "en": "Describe a rainy afternoon as if you are a very sleepy tour guide.",
+  "zh": "假装自己是一位很困的导游，介绍一个下雨的午后。"
+ },
+ {
+  "id": "dare-134",
+  "en": "Describe your favorite meal as if you are a very sleepy tour guide.",
+  "zh": "假装自己是一位很困的导游，介绍你最喜欢的一顿饭。"
+ },
+ {
+  "id": "dare-135",
+  "en": "Describe a pet doing something silly as if you are a very sleepy tour guide.",
+  "zh": "假装自己是一位很困的导游，介绍一只宠物在做傻事。"
+ },
+ {
+  "id": "dare-136",
+  "en": "Describe the view from your window as if you are a very sleepy tour guide.",
+  "zh": "假装自己是一位很困的导游，介绍你窗外的风景。"
+ },
+ {
+  "id": "dare-137",
+  "en": "Describe a movie you love as if you are a very sleepy tour guide.",
+  "zh": "假装自己是一位很困的导游，介绍一部你喜欢的电影。"
+ },
+ {
+  "id": "dare-138",
+  "en": "Describe your dream vacation as if you are a very sleepy tour guide.",
+  "zh": "假装自己是一位很困的导游，介绍你梦想中的假期。"
+ },
+ {
+  "id": "dare-139",
+  "en": "Describe a childhood toy as if you are a very sleepy tour guide.",
+  "zh": "假装自己是一位很困的导游，介绍一件童年的玩具。"
+ },
+ {
+  "id": "dare-140",
+  "en": "Describe the perfect cup of tea as if you are a very sleepy tour guide.",
+  "zh": "假装自己是一位很困的导游，介绍一杯完美的茶。"
+ },
+ {
+  "id": "dare-141",
+  "en": "Send a text to a friend that says only: “Thinking of your morning routine.”",
+  "zh": "给朋友发一条消息，只说：“想起你的早晨日常了。”"
+ },
+ {
+  "id": "dare-142",
+  "en": "Send a text to a friend that says only: “Thinking of the last song you heard.”",
+  "zh": "给朋友发一条消息，只说：“想起你最后听到的一首歌了。”"
+ },
+ {
+  "id": "dare-143",
+  "en": "Send a text to a friend that says only: “Thinking of a rainy afternoon.”",
+  "zh": "给朋友发一条消息，只说：“想起一个下雨的午后了。”"
+ },
+ {
+  "id": "dare-144",
+  "en": "Send a text to a friend that says only: “Thinking of your favorite meal.”",
+  "zh": "给朋友发一条消息，只说：“想起你最喜欢的一顿饭了。”"
+ },
+ {
+  "id": "dare-145",
+  "en": "Send a text to a friend that says only: “Thinking of a pet doing something silly.”",
+  "zh": "给朋友发一条消息，只说：“想起一只宠物在做傻事了。”"
+ },
+ {
+  "id": "dare-146",
+  "en": "Send a text to a friend that says only: “Thinking of the view from your window.”",
+  "zh": "给朋友发一条消息，只说：“想起你窗外的风景了。”"
+ },
+ {
+  "id": "dare-147",
+  "en": "Send a text to a friend that says only: “Thinking of a movie you love.”",
+  "zh": "给朋友发一条消息，只说：“想起一部你喜欢的电影了。”"
+ },
+ {
+  "id": "dare-148",
+  "en": "Send a text to a friend that says only: “Thinking of your dream vacation.”",
+  "zh": "给朋友发一条消息，只说：“想起你梦想中的假期了。”"
+ },
+ {
+  "id": "dare-149",
+  "en": "Send a text to a friend that says only: “Thinking of a childhood toy.”",
+  "zh": "给朋友发一条消息，只说：“想起一件童年的玩具了。”"
+ },
+ {
+  "id": "dare-150",
+  "en": "Send a text to a friend that says only: “Thinking of the perfect cup of tea.”",
+  "zh": "给朋友发一条消息，只说：“想起一杯完美的茶了。”"
+ }
+]

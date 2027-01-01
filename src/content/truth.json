@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "truth-p-001",
+  "en": "What do you appreciate most about your closest friend?",
+  "zh": "你最感激你最好的朋友的哪一点？"
+ },
+ {
+  "id": "truth-p-002",
+  "en": "What do you appreciate most about your mother or father?",
+  "zh": "你最感激你的妈妈或爸爸的哪一点？"
+ },
+ {
+  "id": "truth-p-003",
+  "en": "What do you appreciate most about a childhood friend?",
+  "zh": "你最感激一位儿时的朋友的哪一点？"
+ },
+ {
+  "id": "truth-p-004",
+  "en": "What do you appreciate most about a teacher who changed something in you?",
+  "zh": "你最感激一位改变过你的老师的哪一点？"
+ },
+ {
+  "id": "truth-p-005",
+  "en": "What do you appreciate most about a sibling or cousin?",
+  "zh": "你最感激你的兄弟姐妹或表亲的哪一点？"
+ },
+ {
+  "id": "truth-p-006",
+  "en": "What do you appreciate most about a grandparent?",
+  "zh": "你最感激你的爷爷奶奶或外公外婆的哪一点？"
+ },
+ {
+  "id": "truth-p-007",
+  "en": "What do you appreciate most about your future self?",
+  "zh": "你最感激未来的自己的哪一点？"
+ },
+ {
+  "id": "truth-p-008",
+  "en": "What do you appreciate most about a stranger who once helped you?",
+  "zh": "你最感激一位曾帮过你的陌生人的哪一点？"
+ },
+ {
+  "id": "truth-p-009",
+  "en": "What do you appreciate most about a pet who loves you?",
+  "zh": "你最感激爱着你的宠物的哪一点？"
+ },
+ {
+  "id": "truth-p-010",
+  "en": "What do you appreciate most about a friend you have not seen in years?",
+  "zh": "你最感激多年未见的朋友的哪一点？"
+ },
+ {
+  "id": "truth-p-011",
+  "en": "What is one thing you wish you could say to your closest friend?",
+  "zh": "有什么话是你最想对你最好的朋友说的？"
+ },
+ {
+  "id": "truth-p-012",
+  "en": "What is one thing you wish you could say to your mother or father?",
+  "zh": "有什么话是你最想对你的妈妈或爸爸说的？"
+ },
+ {
+  "id": "truth-p-013",
+  "en": "What is one thing you wish you could say to a childhood friend?",
+  "zh": "有什么话是你最想对一位儿时的朋友说的？"
+ },
+ {
+  "id": "truth-p-014",
+  "en": "What is one thing you wish you could say to a teacher who changed something in you?",
+  "zh": "有什么话是你最想对一位改变过你的老师说的？"
+ },
+ {
+  "id": "truth-p-015",
+  "en": "What is one thing you wish you could say to a sibling or cousin?",
+  "zh": "有什么话是你最想对你的兄弟姐妹或表亲说的？"
+ },
+ {
+  "id": "truth-p-016",
+  "en": "What is one thing you wish you could say to a grandparent?",
+  "zh": "有什么话是你最想对你的爷爷奶奶或外公外婆说的？"
+ },
+ {
+  "id": "truth-p-017",
+  "en": "What is one thing you wish you could say to your future self?",
+  "zh": "有什么话是你最想对未来的自己说的？"
+ },
+ {
+  "id": "truth-p-018",
+  "en": "What is one thing you wish you could say to a stranger who once helped you?",
+  "zh": "有什么话是你最想对一位曾帮过你的陌生人说的？"
+ },
+ {
+  "id": "truth-p-019",
+  "en": "What is one thing you wish you could say to a pet who loves you?",
+  "zh": "有什么话是你最想对爱着你的宠物说的？"
+ },
+ {
+  "id": "truth-p-020",
+  "en": "What is one thing you wish you could say to a friend you have not seen in years?",
+  "zh": "有什么话是你最想对多年未见的朋友说的？"
+ },
+ {
+  "id": "truth-p-021",
+  "en": "What is a small habit of your closest friend that makes you smile?",
+  "zh": "你最好的朋友有什么小习惯会让你微笑？"
+ },
+ {
+  "id": "truth-p-022",
+  "en": "What is a small habit of your mother or father that makes you smile?",
+  "zh": "你的妈妈或爸爸有什么小习惯会让你微笑？"
+ },
+ {
+  "id": "truth-p-023",
+  "en": "What is a small habit of a childhood friend that makes you smile?",
+  "zh": "一位儿时的朋友有什么小习惯会让你微笑？"
+ },
+ {
+  "id": "truth-p-024",
+  "en": "What is a small habit of a teacher who changed something in you that makes you smile?",
+  "zh": "一位改变过你的老师有什么小习惯会让你微笑？"
+ },
+ {
+  "id": "truth-p-025",
+  "en": "What is a small habit of a sibling or cousin that makes you smile?",
+  "zh": "你的兄弟姐妹或表亲有什么小习惯会让你微笑？"
+ },
+ {
+  "id": "truth-p-026",
+  "en": "What is a small habit of a grandparent that makes you smile?",
+  "zh": "你的爷爷奶奶或外公外婆有什么小习惯会让你微笑？"
+ },
+ {
+  "id": "truth-p-027",
+  "en": "What is a small habit of your future self that makes you smile?",
+  "zh": "未来的自己有什么小习惯会让你微笑？"
+ },
+ {
+  "id": "truth-p-028",
+  "en": "What is a small habit of a stranger who once helped you that makes you smile?",
+  "zh": "一位曾帮过你的陌生人有什么小习惯会让你微笑？"
+ },
+ {
+  "id": "truth-p-029",
+  "en": "What is a small habit of a pet who loves you that makes you smile?",
+  "zh": "爱着你的宠物有什么小习惯会让你微笑？"
+ },
+ {
+  "id": "truth-p-030",
+  "en": "What is a small habit of a friend you have not seen in years that makes you smile?",
+  "zh": "多年未见的朋友有什么小习惯会让你微笑？"
+ },
+ {
+  "id": "truth-p-031",
+  "en": "What have you learned about yourself because of your closest friend?",
+  "zh": "因为你最好的朋友，你更了解了自己什么？"
+ },
+ {
+  "id": "truth-p-032",
+  "en": "What have you learned about yourself because of your mother or father?",
+  "zh": "因为你的妈妈或爸爸，你更了解了自己什么？"
+ },
+ {
+  "id": "truth-p-033",
+  "en": "What have you learned about yourself because of a childhood friend?",
+  "zh": "因为一位儿时的朋友，你更了解了自己什么？"
+ },
+ {
+  "id": "truth-p-034",
+  "en": "What have you learned about yourself because of a teacher who changed something in you?",
+  "zh": "因为一位改变过你的老师，你更了解了自己什么？"
+ },
+ {
+  "id": "truth-p-035",
+  "en": "What have you learned about yourself because of a sibling or cousin?",
+  "zh": "因为你的兄弟姐妹或表亲，你更了解了自己什么？"
+ },
+ {
+  "id": "truth-p-036",
+  "en": "What have you learned about yourself because of a grandparent?",
+  "zh": "因为你的爷爷奶奶或外公外婆，你更了解了自己什么？"
+ },
+ {
+  "id": "truth-p-037",
+  "en": "What have you learned about yourself because of your future self?",
+  "zh": "因为未来的自己，你更了解了自己什么？"
+ },
+ {
+  "id": "truth-p-038",
+  "en": "What have you learned about yourself because of a stranger who once helped you?",
+  "zh": "因为一位曾帮过你的陌生人，你更了解了自己什么？"
+ },
+ {
+  "id": "truth-p-039",
+  "en": "What have you learned about yourself because of a pet who loves you?",
+  "zh": "因为爱着你的宠物，你更了解了自己什么？"
+ },
+ {
+  "id": "truth-p-040",
+  "en": "What have you learned about yourself because of a friend you have not seen in years?",
+  "zh": "因为多年未见的朋友，你更了解了自己什么？"
+ },
+ {
+  "id": "truth-p-041",
+  "en": "When did your closest friend make you feel brave?",
+  "zh": "什么时候，你最好的朋友让你感到勇敢？"
+ },
+ {
+  "id": "truth-p-042",
+  "en": "When did your mother or father make you feel brave?",
+  "zh": "什么时候，你的妈妈或爸爸让你感到勇敢？"
+ },
+ {
+  "id": "truth-p-043",
+  "en": "When did a childhood friend make you feel brave?",
+  "zh": "什么时候，一位儿时的朋友让你感到勇敢？"
+ },
+ {
+  "id": "truth-p-044",
+  "en": "When did a teacher who changed something in you make you feel brave?",
+  "zh": "什么时候，一位改变过你的老师让你感到勇敢？"
+ },
+ {
+  "id": "truth-p-045",
+  "en": "When did a sibling or cousin make you feel brave?",
+  "zh": "什么时候，你的兄弟姐妹或表亲让你感到勇敢？"
+ },
+ {
+  "id": "truth-p-046",
+  "en": "When did a grandparent make you feel brave?",
+  "zh": "什么时候，你的爷爷奶奶或外公外婆让你感到勇敢？"
+ },
+ {
+  "id": "truth-p-047",
+  "en": "When did your future self make you feel brave?",
+  "zh": "什么时候，未来的自己让你感到勇敢？"
+ },
+ {
+  "id": "truth-p-048",
+  "en": "When did a stranger who once helped you make you feel brave?",
+  "zh": "什么时候，一位曾帮过你的陌生人让你感到勇敢？"
+ },
+ {
+  "id": "truth-p-049",
+  "en": "When did a pet who loves you make you feel brave?",
+  "zh": "什么时候，爱着你的宠物让你感到勇敢？"
+ },
+ {
+  "id": "truth-p-050",
+  "en": "When did a friend you have not seen in years make you feel brave?",
+  "zh": "什么时候，多年未见的朋友让你感到勇敢？"
+ },
+ {
+  "id": "truth-p-051",
+  "en": "What is a memory with your closest friend you never want to forget?",
+  "zh": "和你最好的朋友有关的什么回忆，是你永远不想忘记的？"
+ },
+ {
+  "id": "truth-p-052",
+  "en": "What is a memory with your mother or father you never want to forget?",
+  "zh": "和你的妈妈或爸爸有关的什么回忆，是你永远不想忘记的？"
+ },
+ {
+  "id": "truth-p-053",
+  "en": "What is a memory with a childhood friend you never want to forget?",
+  "zh": "和一位儿时的朋友有关的什么回忆，是你永远不想忘记的？"
+ },
+ {
+  "id": "truth-p-054",
+  "en": "What is a memory with a teacher who changed something in you you never want to forget?",
+  "zh": "和一位改变过你的老师有关的什么回忆，是你永远不想忘记的？"
+ },
+ {
+  "id": "truth-p-055",
+  "en": "What is a memory with a sibling or cousin you never want to forget?",
+  "zh": "和你的兄弟姐妹或表亲有关的什么回忆，是你永远不想忘记的？"
+ },
+ {
+  "id": "truth-p-056",
+  "en": "What is a memory with a grandparent you never want to forget?",
+  "zh": "和你的爷爷奶奶或外公外婆有关的什么回忆，是你永远不想忘记的？"
+ },
+ {
+  "id": "truth-p-057",
+  "en": "What is a memory with your future self you never want to forget?",
+  "zh": "和未来的自己有关的什么回忆，是你永远不想忘记的？"
+ },
+ {
+  "id": "truth-p-058",
+  "en": "What is a memory with a stranger who once helped you you never want to forget?",
+  "zh": "和一位曾帮过你的陌生人有关的什么回忆，是你永远不想忘记的？"
+ },
+ {
+  "id": "truth-p-059",
+  "en": "What is a memory with a pet who loves you you never want to forget?",
+  "zh": "和爱着你的宠物有关的什么回忆，是你永远不想忘记的？"
+ },
+ {
+  "id": "truth-p-060",
+  "en": "What is a memory with a friend you have not seen in years you never want to forget?",
+  "zh": "和多年未见的朋友有关的什么回忆，是你永远不想忘记的？"
+ },
+ {
+  "id": "truth-p-061",
+  "en": "What is something you find easy to forgive in your closest friend?",
+  "zh": "你最好的朋友的什么缺点，你很容易原谅？"
+ },
+ {
+  "id": "truth-p-062",
+  "en": "What is something you find easy to forgive in your mother or father?",
+  "zh": "你的妈妈或爸爸的什么缺点，你很容易原谅？"
+ },
+ {
+  "id": "truth-p-063",
+  "en": "What is something you find easy to forgive in a childhood friend?",
+  "zh": "一位儿时的朋友的什么缺点，你很容易原谅？"
+ },
+ {
+  "id": "truth-p-064",
+  "en": "What is something you find easy to forgive in a teacher who changed something in you?",
+  "zh": "一位改变过你的老师的什么缺点，你很容易原谅？"
+ },
+ {
+  "id": "truth-p-065",
+  "en": "What is something you find easy to forgive in a sibling or cousin?",
+  "zh": "你的兄弟姐妹或表亲的什么缺点，你很容易原谅？"
+ },
+ {
+  "id": "truth-p-066",
+  "en": "What is something you find easy to forgive in a grandparent?",
+  "zh": "你的爷爷奶奶或外公外婆的什么缺点，你很容易原谅？"
+ },
+ {
+  "id": "truth-p-067",
+  "en": "What is something you find easy to forgive in your future self?",
+  "zh": "未来的自己的什么缺点，你很容易原谅？"
+ },
+ {
+  "id": "truth-p-068",
+  "en": "What is something you find easy to forgive in a stranger who once helped you?",
+  "zh": "一位曾帮过你的陌生人的什么缺点，你很容易原谅？"
+ },
+ {
+  "id": "truth-p-069",
+  "en": "What is something you find easy to forgive in a pet who loves you?",
+  "zh": "爱着你的宠物的什么缺点，你很容易原谅？"
+ },
+ {
+  "id": "truth-p-070",
+  "en": "What is something you find easy to forgive in a friend you have not seen in years?",
+  "zh": "多年未见的朋友的什么缺点，你很容易原谅？"
+ },
+ {
+  "id": "truth-p-071",
+  "en": "How has your closest friend changed the way you see love?",
+  "zh": "你最好的朋友怎样改变了你对爱的看法？"
+ },
+ {
+  "id": "truth-p-072",
+  "en": "How has your mother or father changed the way you see love?",
+  "zh": "你的妈妈或爸爸怎样改变了你对爱的看法？"
+ },
+ {
+  "id": "truth-p-073",
+  "en": "How has a childhood friend changed the way you see love?",
+  "zh": "一位儿时的朋友怎样改变了你对爱的看法？"
+ },
+ {
+  "id": "truth-p-074",
+  "en": "How has a teacher who changed something in you changed the way you see love?",
+  "zh": "一位改变过你的老师怎样改变了你对爱的看法？"
+ },
+ {
+  "id": "truth-p-075",
+  "en": "How has a sibling or cousin changed the way you see love?",
+  "zh": "你的兄弟姐妹或表亲怎样改变了你对爱的看法？"
+ },
+ {
+  "id": "truth-p-076",
+  "en": "How has a grandparent changed the way you see love?",
+  "zh": "你的爷爷奶奶或外公外婆怎样改变了你对爱的看法？"
+ },
+ {
+  "id": "truth-p-077",
+  "en": "How has your future self changed the way you see love?",
+  "zh": "未来的自己怎样改变了你对爱的看法？"
+ },
+ {
+  "id": "truth-p-078",
+  "en": "How has a stranger who once helped you changed the way you see love?",
+  "zh": "一位曾帮过你的陌生人怎样改变了你对爱的看法？"
+ },
+ {
+  "id": "truth-p-079",
+  "en": "How has a pet who loves you changed the way you see love?",
+  "zh": "爱着你的宠物怎样改变了你对爱的看法？"
+ },
+ {
+  "id": "truth-p-080",
+  "en": "How has a friend you have not seen in years changed the way you see love?",
+  "zh": "多年未见的朋友怎样改变了你对爱的看法？"
+ },
+ {
+  "id": "truth-p-081",
+  "en": "If you could spend one ordinary day with your closest friend, what would you do?",
+  "zh": "如果能和你最好的朋友度过平凡的一天，你会做什么？"
+ },
+ {
+  "id": "truth-p-082",
+  "en": "If you could spend one ordinary day with your mother or father, what would you do?",
+  "zh": "如果能和你的妈妈或爸爸度过平凡的一天，你会做什么？"
+ },
+ {
+  "id": "truth-p-083",
+  "en": "If you could spend one ordinary day with a childhood friend, what would you do?",
+  "zh": "如果能和一位儿时的朋友度过平凡的一天，你会做什么？"
+ },
+ {
+  "id": "truth-p-084",
+  "en": "If you could spend one ordinary day with a teacher who changed something in you, what would you do?",
+  "zh": "如果能和一位改变过你的老师度过平凡的一天，你会做什么？"
+ },
+ {
+  "id": "truth-p-085",
+  "en": "If you could spend one ordinary day with a sibling or cousin, what would you do?",
+  "zh": "如果能和你的兄弟姐妹或表亲度过平凡的一天，你会做什么？"
+ },
+ {
+  "id": "truth-p-086",
+  "en": "If you could spend one ordinary day with a grandparent, what would you do?",
+  "zh": "如果能和你的爷爷奶奶或外公外婆度过平凡的一天，你会做什么？"
+ },
+ {
+  "id": "truth-p-087",
+  "en": "If you could spend one ordinary day with your future self, what would you do?",
+  "zh": "如果能和未来的自己度过平凡的一天，你会做什么？"
+ },
+ {
+  "id": "truth-p-088",
+  "en": "If you could spend one ordinary day with a stranger who once helped you, what would you do?",
+  "zh": "如果能和一位曾帮过你的陌生人度过平凡的一天，你会做什么？"
+ },
+ {
+  "id": "truth-p-089",
+  "en": "If you could spend one ordinary day with a pet who loves you, what would you do?",
+  "zh": "如果能和爱着你的宠物度过平凡的一天，你会做什么？"
+ },
+ {
+  "id": "truth-p-090",
+  "en": "If you could spend one ordinary day with a friend you have not seen in years, what would you do?",
+  "zh": "如果能和多年未见的朋友度过平凡的一天，你会做什么？"
+ },
+ {
+  "id": "truth-p-091",
+  "en": "What do you hope your closest friend knows without you having to say it?",
+  "zh": "你希望你最好的朋友不用你说也能明白什么？"
+ },
+ {
+  "id": "truth-p-092",
+  "en": "What do you hope your mother or father knows without you having to say it?",
+  "zh": "你希望你的妈妈或爸爸不用你说也能明白什么？"
+ },
+ {
+  "id": "truth-p-093",
+  "en": "What do you hope a childhood friend knows without you having to say it?",
+  "zh": "你希望一位儿时的朋友不用你说也能明白什么？"
+ },
+ {
+  "id": "truth-p-094",
+  "en": "What do you hope a teacher who changed something in you knows without you having to say it?",
+  "zh": "你希望一位改变过你的老师不用你说也能明白什么？"
+ },
+ {
+  "id": "truth-p-095",
+  "en": "What do you hope a sibling or cousin knows without you having to say it?",
+  "zh": "你希望你的兄弟姐妹或表亲不用你说也能明白什么？"
+ },
+ {
+  "id": "truth-p-096",
+  "en": "What do you hope a grandparent knows without you having to say it?",
+  "zh": "你希望你的爷爷奶奶或外公外婆不用你说也能明白什么？"
+ },
+ {
+  "id": "truth-p-097",
+  "en": "What do you hope your future self knows without you having to say it?",
+  "zh": "你希望未来的自己不用你说也能明白什么？"
+ },
+ {
+  "id": "truth-p-098",
+  "en": "What do you hope a stranger who once helped you knows without you having to say it?",
+  "zh": "你希望一位曾帮过你的陌生人不用你说也能明白什么？"
+ },
+ {
+  "id": "truth-p-099",
+  "en": "What do you hope a pet who loves you knows without you having to say it?",
+  "zh": "你希望爱着你的宠物不用你说也能明白什么？"
+ },
+ {
+  "id": "truth-p-100",
+  "en": "What do you hope a friend you have not seen in years knows without you having to say it?",
+  "zh": "你希望多年未见的朋友不用你说也能明白什么？"
+ },
+ {
+  "id": "truth-l-001",
+  "en": "What is a small detail about a childhood summer that you still remember?",
+  "zh": "关于童年的某个夏天，有什么小细节你到现在还记得？"
+ },
+ {
+  "id": "truth-l-002",
+  "en": "What is a small detail about your hometown that you still remember?",
+  "zh": "关于你的家乡，有什么小细节你到现在还记得？"
+ },
+ {
+  "id": "truth-l-003",
+  "en": "What is a small detail about a song you love that you still remember?",
+  "zh": "关于一首你喜欢的歌，有什么小细节你到现在还记得？"
+ },
+ {
+  "id": "truth-l-004",
+  "en": "What is a small detail about your first day somewhere new that you still remember?",
+  "zh": "关于到新地方的第一天，有什么小细节你到现在还记得？"
+ },
+ {
+  "id": "truth-l-005",
+  "en": "What is a small detail about a quiet morning that you still remember?",
+  "zh": "关于一个安静的早晨，有什么小细节你到现在还记得？"
+ },
+ {
+  "id": "truth-l-006",
+  "en": "What is a small detail about a long train ride that you still remember?",
+  "zh": "关于一次长长的火车旅行，有什么小细节你到现在还记得？"
+ },
+ {
+  "id": "truth-l-007",
+  "en": "What is a small detail about a favorite meal that you still remember?",
+  "zh": "关于一顿最喜欢的饭，有什么小细节你到现在还记得？"
+ },
+ {
+  "id": "truth-l-008",
+  "en": "What is a small detail about a place you feel safe that you still remember?",
+  "zh": "关于一个让你有安全感的地方，有什么小细节你到现在还记得？"
+ },
+ {
+  "id": "truth-l-009",
+  "en": "What is a small detail about a book that stayed with you that you still remember?",
+  "zh": "关于一本留在你心里的书，有什么小细节你到现在还记得？"
+ },
+ {
+  "id": "truth-l-010",
+  "en": "What is a small detail about a year that changed you that you still remember?",
+  "zh": "关于改变你的一年，有什么小细节你到现在还记得？"
+ },
+ {
+  "id": "truth-l-011",
+  "en": "What do you miss most about a childhood summer?",
+  "zh": "关于童年的某个夏天，你最怀念什么？"
+ },
+ {
+  "id": "truth-l-012",
+  "en": "What do you miss most about your hometown?",
+  "zh": "关于你的家乡，你最怀念什么？"
+ },
+ {
+  "id": "truth-l-013",
+  "en": "What do you miss most about a song you love?",
+  "zh": "关于一首你喜欢的歌，你最怀念什么？"
+ },
+ {
+  "id": "truth-l-014",
+  "en": "What do you miss most about your first day somewhere new?",
+  "zh": "关于到新地方的第一天，你最怀念什么？"
+ },
+ {
+  "id": "truth-l-015",
+  "en": "What do you miss most about a quiet morning?",
+  "zh": "关于一个安静的早晨，你最怀念什么？"
+ },
+ {
+  "id": "truth-l-016",
+  "en": "What do you miss most about a long train ride?",
+  "zh": "关于一次长长的火车旅行，你最怀念什么？"
+ },
+ {
+  "id": "truth-l-017",
+  "en": "What do you miss most about a favorite meal?",
+  "zh": "关于一顿最喜欢的饭，你最怀念什么？"
+ },
+ {
+  "id": "truth-l-018",
+  "en": "What do you miss most about a place you feel safe?",
+  "zh": "关于一个让你有安全感的地方，你最怀念什么？"
+ },
+ {
+  "id": "truth-l-019",
+  "en": "What do you miss most about a book that stayed with you?",
+  "zh": "关于一本留在你心里的书，你最怀念什么？"
+ },
+ {
+  "id": "truth-l-020",
+  "en": "What do you miss most about a year that changed you?",
+  "zh": "关于改变你的一年，你最怀念什么？"
+ },
+ {
+  "id": "truth-l-021",
+  "en": "What did a childhood summer teach you without trying to?",
+  "zh": "童年的某个夏天不经意间教会了你什么？"
+ },
+ {
+  "id": "truth-l-022",
+  "en": "What did your hometown teach you without trying to?",
+  "zh": "你的家乡不经意间教会了你什么？"
+ },
+ {
+  "id": "truth-l-023",
+  "en": "What did a song you love teach you without trying to?",
+  "zh": "一首你喜欢的歌不经意间教会了你什么？"
+ },
+ {
+  "id": "truth-l-024",
+  "en": "What did your first day somewhere new teach you without trying to?",
+  "zh": "到新地方的第一天不经意间教会了你什么？"
+ },
+ {
+  "id": "truth-l-025",
+  "en": "What did a quiet morning teach you without trying to?",
+  "zh": "一个安静的早晨不经意间教会了你什么？"
+ },
+ {
+  "id": "truth-l-026",
+  "en": "What did a long train ride teach you without trying to?",
+  "zh": "一次长长的火车旅行不经意间教会了你什么？"
+ },
+ {
+  "id": "truth-l-027",
+  "en": "What did a favorite meal teach you without trying to?",
+  "zh": "一顿最喜欢的饭不经意间教会了你什么？"
+ },
+ {
+  "id": "truth-l-028",
+  "en": "What did a place you feel safe teach you without trying to?",
+  "zh": "一个让你有安全感的地方不经意间教会了你什么？"
+ },
+ {
+  "id": "truth-l-029",
+  "en": "What did a book that stayed with you teach you without trying to?",
+  "zh": "一本留在你心里的书不经意间教会了你什么？"
+ },
+ {
+  "id": "truth-l-030",
+  "en": "What did a year that changed you teach you without trying to?",
+  "zh": "改变你的一年不经意间教会了你什么？"
+ },
+ {
+  "id": "truth-l-031",
+  "en": "If a childhood summer could talk, what would it say to you?",
+  "zh": "如果童年的某个夏天会说话，它会对你说什么？"
+ },
+ {
+  "id": "truth-l-032",
+  "en": "If your hometown could talk, what would it say to you?",
+  "zh": "如果你的家乡会说话，它会对你说什么？"
+ },
+ {
+  "id": "truth-l-033",
+  "en": "If a song you love could talk, what would it say to you?",
+  "zh": "如果一首你喜欢的歌会说话，它会对你说什么？"
+ },
+ {
+  "id": "truth-l-034",
+  "en": "If your first day somewhere new could talk, what would it say to you?",
+  "zh": "如果到新地方的第一天会说话，它会对你说什么？"
+ },
+ {
+  "id": "truth-l-035",
+  "en": "If a quiet morning could talk, what would it say to you?",
+  "zh": "如果一个安静的早晨会说话，它会对你说什么？"
+ },
+ {
+  "id": "truth-l-036",
+  "en": "If a long train ride could talk, what would it say to you?",
+  "zh": "如果一次长长的火车旅行会说话，它会对你说什么？"
+ },
+ {
+  "id": "truth-l-037",
+  "en": "If a favorite meal could talk, what would it say to you?",
+  "zh": "如果一顿最喜欢的饭会说话，它会对你说什么？"
+ },
+ {
+  "id": "truth-l-038",
+  "en": "If a place you feel safe could talk, what would it say to you?",
+  "zh": "如果一个让你有安全感的地方会说话，它会对你说什么？"
+ },
+ {
+  "id": "truth-l-039",
+  "en": "If a book that stayed with you could talk, what would it say to you?",
+  "zh": "如果一本留在你心里的书会说话，它会对你说什么？"
+ },
+ {
+  "id": "truth-l-040",
+  "en": "If a year that changed you could talk, what would it say to you?",
+  "zh": "如果改变你的一年会说话，它会对你说什么？"
+ },
+ {
+  "id": "truth-l-041",
+  "en": "What feeling does a childhood summer bring back?",
+  "zh": "童年的某个夏天会让你重新想起什么感觉？"
+ },
+ {
+  "id": "truth-l-042",
+  "en": "What feeling does your hometown bring back?",
+  "zh": "你的家乡会让你重新想起什么感觉？"
+ },
+ {
+  "id": "truth-l-043",
+  "en": "What feeling does a song you love bring back?",
+  "zh": "一首你喜欢的歌会让你重新想起什么感觉？"
+ },
+ {
+  "id": "truth-l-044",
+  "en": "What feeling does your first day somewhere new bring back?",
+  "zh": "到新地方的第一天会让你重新想起什么感觉？"
+ },
+ {
+  "id": "truth-l-045",
+  "en": "What feeling does a quiet morning bring back?",
+  "zh": "一个安静的早晨会让你重新想起什么感觉？"
+ },
+ {
+  "id": "truth-l-046",
+  "en": "What feeling does a long train ride bring back?",
+  "zh": "一次长长的火车旅行会让你重新想起什么感觉？"
+ },
+ {
+  "id": "truth-l-047",
+  "en": "What feeling does a favorite meal bring back?",
+  "zh": "一顿最喜欢的饭会让你重新想起什么感觉？"
+ },
+ {
+  "id": "truth-l-048",
+  "en": "What feeling does a place you feel safe bring back?",
+  "zh": "一个让你有安全感的地方会让你重新想起什么感觉？"
+ },
+ {
+  "id": "truth-l-049",
+  "en": "What feeling does a book that stayed with you bring back?",
+  "zh": "一本留在你心里的书会让你重新想起什么感觉？"
+ },
+ {
+  "id": "truth-l-050",
+  "en": "What feeling does a year that changed you bring back?",
+  "zh": "改变你的一年会让你重新想起什么感觉？"
+ },
+ {
+  "id": "truth-l-051",
+  "en": "What would you relive from a childhood summer if you could?",
+  "zh": "如果能重来一次，你想重新经历童年的某个夏天里的哪一刻？"
+ },
+ {
+  "id": "truth-l-052",
+  "en": "What would you relive from your hometown if you could?",
+  "zh": "如果能重来一次，你想重新经历你的家乡里的哪一刻？"
+ },
+ {
+  "id": "truth-l-053",
+  "en": "What would you relive from a song you love if you could?",
+  "zh": "如果能重来一次，你想重新经历一首你喜欢的歌里的哪一刻？"
+ },
+ {
+  "id": "truth-l-054",
+  "en": "What would you relive from your first day somewhere new if you could?",
+  "zh": "如果能重来一次，你想重新经历到新地方的第一天里的哪一刻？"
+ },
+ {
+  "id": "truth-l-055",
+  "en": "What would you relive from a quiet morning if you could?",
+  "zh": "如果能重来一次，你想重新经历一个安静的早晨里的哪一刻？"
+ },
+ {
+  "id": "truth-l-056",
+  "en": "What would you relive from a long train ride if you could?",
+  "zh": "如果能重来一次，你想重新经历一次长长的火车旅行里的哪一刻？"
+ },
+ {
+  "id": "truth-l-057",
+  "en": "What would you relive from a favorite meal if you could?",
+  "zh": "如果能重来一次，你想重新经历一顿最喜欢的饭里的哪一刻？"
+ },
+ {
+  "id": "truth-l-058",
+  "en": "What would you relive from a place you feel safe if you could?",
+  "zh": "如果能重来一次，你想重新经历一个让你有安全感的地方里的哪一刻？"
+ },
+ {
+  "id": "truth-l-059",
+  "en": "What would you relive from a book that stayed with you if you could?",
+  "zh": "如果能重来一次，你想重新经历一本留在你心里的书里的哪一刻？"
+ },
+ {
+  "id": "truth-l-060",
+  "en": "What would you relive from a year that changed you if you could?",
+  "zh": "如果能重来一次，你想重新经历改变你的一年里的哪一刻？"
+ },
+ {
+  "id": "truth-l-061",
+  "en": "What is one thing you would change about a childhood summer?",
+  "zh": "关于童年的某个夏天，你最想改变什么？"
+ },
+ {
+  "id": "truth-l-062",
+  "en": "What is one thing you would change about your hometown?",
+  "zh": "关于你的家乡，你最想改变什么？"
+ },
+ {
+  "id": "truth-l-063",
+  "en": "What is one thing you would change about a song you love?",
+  "zh": "关于一首你喜欢的歌，你最想改变什么？"
+ },
+ {
+  "id": "truth-l-064",
+  "en": "What is one thing you would change about your first day somewhere new?",
+  "zh": "关于到新地方的第一天，你最想改变什么？"
+ },
+ {
+  "id": "truth-l-065",
+  "en": "What is one thing you would change about a quiet morning?",
+  "zh": "关于一个安静的早晨，你最想改变什么？"
+ },
+ {
+  "id": "truth-l-066",
+  "en": "What is one thing you would change about a long train ride?",
+  "zh": "关于一次长长的火车旅行，你最想改变什么？"
+ },
+ {
+  "id": "truth-l-067",
+  "en": "What is one thing you would change about a favorite meal?",
+  "zh": "关于一顿最喜欢的饭，你最想改变什么？"
+ },
+ {
+  "id": "truth-l-068",
+  "en": "What is one thing you would change about a place you feel safe?",
+  "zh": "关于一个让你有安全感的地方，你最想改变什么？"
+ },
+ {
+  "id": "truth-l-069",
+  "en": "What is one thing you would change about a book that stayed with you?",
+  "zh": "关于一本留在你心里的书，你最想改变什么？"
+ },
+ {
+  "id": "truth-l-070",
+  "en": "What is one thing you would change about a year that changed you?",
+  "zh": "关于改变你的一年，你最想改变什么？"
+ },
+ {
+  "id": "truth-l-071",
+  "en": "What does a childhood summer remind you of that you had forgotten?",
+  "zh": "童年的某个夏天让你想起了什么早已忘记的事？"
+ },
+ {
+  "id": "truth-l-072",
+  "en": "What does your hometown remind you of that you had forgotten?",
+  "zh": "你的家乡让你想起了什么早已忘记的事？"
+ },
+ {
+  "id": "truth-l-073",
+  "en": "What does a song you love remind you of that you had forgotten?",
+  "zh": "一首你喜欢的歌让你想起了什么早已忘记的事？"
+ },
+ {
+  "id": "truth-l-074",
+  "en": "What does your first day somewhere new remind you of that you had forgotten?",
+  "zh": "到新地方的第一天让你想起了什么早已忘记的事？"
+ },
+ {
+  "id": "truth-l-075",
+  "en": "What does a quiet morning remind you of that you had forgotten?",
+  "zh": "一个安静的早晨让你想起了什么早已忘记的事？"
+ },
+ {
+  "id": "truth-l-076",
+  "en": "What does a long train ride remind you of that you had forgotten?",
+  "zh": "一次长长的火车旅行让你想起了什么早已忘记的事？"
+ },
+ {
+  "id": "truth-l-077",
+  "en": "What does a favorite meal remind you of that you had forgotten?",
+  "zh": "一顿最喜欢的饭让你想起了什么早已忘记的事？"
+ },
+ {
+  "id": "truth-l-078",
+  "en": "What does a place you feel safe remind you of that you had forgotten?",
+  "zh": "一个让你有安全感的地方让你想起了什么早已忘记的事？"
+ },
+ {
+  "id": "truth-l-079",
+  "en": "What does a book that stayed with you remind you of that you had forgotten?",
+  "zh": "一本留在你心里的书让你想起了什么早已忘记的事？"
+ },
+ {
+  "id": "truth-l-080",
+  "en": "What does a year that changed you remind you of that you had forgotten?",
+  "zh": "改变你的一年让你想起了什么早已忘记的事？"
+ },
+ {
+  "id": "truth-l-081",
+  "en": "How would you describe a childhood summer to someone who has never known it?",
+  "zh": "你会怎样向一个从没经历过的人描述童年的某个夏天？"
+ },
+ {
+  "id": "truth-l-082",
+  "en": "How would you describe your hometown to someone who has never known it?",
+  "zh": "你会怎样向一个从没经历过的人描述你的家乡？"
+ },
+ {
+  "id": "truth-l-083",
+  "en": "How would you describe a song you love to someone who has never known it?",
+  "zh": "你会怎样向一个从没经历过的人描述一首你喜欢的歌？"
+ },
+ {
+  "id": "truth-l-084",
+  "en": "How would you describe your first day somewhere new to someone who has never known it?",
+  "zh": "你会怎样向一个从没经历过的人描述到新地方的第一天？"
+ },
+ {
+  "id": "truth-l-085",
+  "en": "How would you describe a quiet morning to someone who has never known it?",
+  "zh": "你会怎样向一个从没经历过的人描述一个安静的早晨？"
+ },
+ {
+  "id": "truth-l-086",
+  "en": "How would you describe a long train ride to someone who has never known it?",
+  "zh": "你会怎样向一个从没经历过的人描述一次长长的火车旅行？"
+ },
+ {
+  "id": "truth-l-087",
+  "en": "How would you describe a favorite meal to someone who has never known it?",
+  "zh": "你会怎样向一个从没经历过的人描述一顿最喜欢的饭？"
+ },
+ {
+  "id": "truth-l-088",
+  "en": "How would you describe a place you feel safe to someone who has never known it?",
+  "zh": "你会怎样向一个从没经历过的人描述一个让你有安全感的地方？"
+ },
+ {
+  "id": "truth-l-089",
+  "en": "How would you describe a book that stayed with you to someone who has never known it?",
+  "zh": "你会怎样向一个从没经历过的人描述一本留在你心里的书？"
+ },
+ {
+  "id": "truth-l-090",
+  "en": "How would you describe a year that changed you to someone who has never known it?",
+  "zh": "你会怎样向一个从没经历过的人描述改变你的一年？"
+ },
+ {
+  "id": "truth-l-091",
+  "en": "What are you most grateful for when you think of a childhood summer?",
+  "zh": "想起童年的某个夏天时，你最感恩的是什么？"
+ },
+ {
+  "id": "truth-l-092",
+  "en": "What are you most grateful for when you think of your hometown?",
+  "zh": "想起你的家乡时，你最感恩的是什么？"
+ },
+ {
+  "id": "truth-l-093",
+  "en": "What are you most grateful for when you think of a song you love?",
+  "zh": "想起一首你喜欢的歌时，你最感恩的是什么？"
+ },
+ {
+  "id": "truth-l-094",
+  "en": "What are you most grateful for when you think of your first day somewhere new?",
+  "zh": "想起到新地方的第一天时，你最感恩的是什么？"
+ },
+ {
+  "id": "truth-l-095",
+  "en": "What are you most grateful for when you think of a quiet morning?",
+  "zh": "想起一个安静的早晨时，你最感恩的是什么？"
+ },
+ {
+  "id": "truth-l-096",
+  "en": "What are you most grateful for when you think of a long train ride?",
+  "zh": "想起一次长长的火车旅行时，你最感恩的是什么？"
+ },
+ {
+  "id": "truth-l-097",
+  "en": "What are you most grateful for when you think of a favorite meal?",
+  "zh": "想起一顿最喜欢的饭时，你最感恩的是什么？"
+ },
+ {
+  "id": "truth-l-098",
+  "en": "What are you most grateful for when you think of a place you feel safe?",
+  "zh": "想起一个让你有安全感的地方时，你最感恩的是什么？"
+ },
+ {
+  "id": "truth-l-099",
+  "en": "What are you most grateful for when you think of a book that stayed with you?",
+  "zh": "想起一本留在你心里的书时，你最感恩的是什么？"
+ },
+ {
+  "id": "truth-l-100",
+  "en": "What are you most grateful for when you think of a year that changed you?",
+  "zh": "想起改变你的一年时，你最感恩的是什么？"
+ }
+]

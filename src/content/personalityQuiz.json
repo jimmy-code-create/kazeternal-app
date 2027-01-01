@@ -1,0 +1,166 @@
+{
+ "questions": [
+  {
+   "id": "q1",
+   "en": "A free afternoon appears. What do you do?",
+   "zh": "突然空出一个下午，你会做什么？",
+   "options": [
+    {
+     "en": "Follow wherever the breeze takes me",
+     "zh": "跟着风走，去哪儿都行",
+     "type": "wind"
+    },
+    {
+     "en": "Call someone I love and just talk",
+     "zh": "打电话给爱的人，慢慢聊",
+     "type": "ember"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "en": "Which sound feels most like home?",
+   "zh": "哪种声音最像“家”？",
+   "options": [
+    {
+     "en": "Rain on a window at night",
+     "zh": "夜里雨点落在窗上",
+     "type": "tide"
+    },
+    {
+     "en": "Laughter from the next room",
+     "zh": "隔壁房间传来的笑声",
+     "type": "ember"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "en": "You are given one small gift. What is it?",
+   "zh": "有人送你一件小礼物，会是什么？",
+   "options": [
+    {
+     "en": "A map with no destination marked",
+     "zh": "一张没标目的地的地图",
+     "type": "wind"
+    },
+    {
+     "en": "A jar of sea glass",
+     "zh": "一罐海玻璃",
+     "type": "tide"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "en": "How do you usually say “I care”?",
+   "zh": "你通常怎样表达“我在乎”？",
+   "options": [
+    {
+     "en": "By making sure they are okay",
+     "zh": "确认对方一切都好",
+     "type": "ember"
+    },
+    {
+     "en": "By giving them space to breathe",
+     "zh": "给对方一点呼吸的空间",
+     "type": "moon"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "en": "Which sky would you choose to sit under?",
+   "zh": "你想坐在哪片天空下？",
+   "options": [
+    {
+     "en": "A wide blue sky with moving clouds",
+     "zh": "有流云飘过的辽阔蓝天",
+     "type": "wind"
+    },
+    {
+     "en": "A deep night sky full of stars",
+     "zh": "布满繁星的深邃夜空",
+     "type": "moon"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "en": "When life feels heavy, what helps most?",
+   "zh": "生活有点沉重时，什么最有用？",
+   "options": [
+    {
+     "en": "A long walk with no plan",
+     "zh": "漫无目的地走很久",
+     "type": "wind"
+    },
+    {
+     "en": "Sitting quietly with someone I trust",
+     "zh": "和信任的人安静坐一会儿",
+     "type": "moon"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "en": "Which little ritual would you keep forever?",
+   "zh": "你想永远保留哪个小仪式？",
+   "options": [
+    {
+     "en": "Watching the tide come in",
+     "zh": "看潮水慢慢涌上来",
+     "type": "tide"
+    },
+    {
+     "en": "Lighting a candle at dusk",
+     "zh": "黄昏时点一支蜡烛",
+     "type": "ember"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "en": "What do your friends come to you for?",
+   "zh": "朋友最常来找你做什么？",
+   "options": [
+    {
+     "en": "A fresh perspective",
+     "zh": "换一个角度看问题",
+     "type": "wind"
+    },
+    {
+     "en": "A calm place to land",
+     "zh": "一个可以安心停靠的地方",
+     "type": "tide"
+    }
+   ]
+  }
+ ],
+ "results": {
+  "wind": {
+   "en": "You are the Wind",
+   "zh": "你是「风」",
+   "descEn": "Free, curious, and quietly brave. You bring movement into every room and help people see a little farther.",
+   "descZh": "自由、好奇，安静而勇敢。你为每个空间带来流动，也让人看见更远的地方。"
+  },
+  "tide": {
+   "en": "You are the Tide",
+   "zh": "你是「潮汐」",
+   "descEn": "Deep and steady. You feel everything, and your care moves in gentle, dependable waves.",
+   "descZh": "深沉而坚定。你感受得到一切，你的关心像潮水一样温柔、可靠。"
+  },
+  "ember": {
+   "en": "You are the Ember",
+   "zh": "你是「余烬」",
+   "descEn": "Warm and loyal. You keep small lights alive for the people you love, and they always know where home is.",
+   "descZh": "温暖而忠诚。你为爱的人守着小小的光，让他们永远知道家在哪里。"
+  },
+  "moon": {
+   "en": "You are the Moon",
+   "zh": "你是「月亮」",
+   "descEn": "Reflective and gentle. You notice what others miss, and your calm presence makes people feel safe.",
+   "descZh": "安静而温柔。你能看见别人忽略的细节，你的陪伴让人感到安全。"
+  }
+ }
+}

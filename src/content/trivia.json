@@ -1,0 +1,3517 @@
+[
+ {
+  "id": "trivia-001",
+  "category": "science",
+  "en": "Which element has the chemical symbol “H”?",
+  "zh": "哪种元素的化学符号是“H”？",
+  "optionsEn": [
+   "Helium",
+   "Hydrogen",
+   "Calcium",
+   "Chlorine"
+  ],
+  "optionsZh": [
+   "氦",
+   "氢",
+   "钙",
+   "氯"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-002",
+  "category": "science",
+  "en": "Which element has the chemical symbol “He”?",
+  "zh": "哪种元素的化学符号是“He”？",
+  "optionsEn": [
+   "Helium",
+   "Hydrogen",
+   "Aluminium",
+   "Lithium"
+  ],
+  "optionsZh": [
+   "氦",
+   "氢",
+   "铝",
+   "锂"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-003",
+  "category": "science",
+  "en": "Which element has the chemical symbol “Li”?",
+  "zh": "哪种元素的化学符号是“Li”？",
+  "optionsEn": [
+   "Nitrogen",
+   "Chlorine",
+   "Lithium",
+   "Fluorine"
+  ],
+  "optionsZh": [
+   "氮",
+   "氯",
+   "锂",
+   "氟"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-004",
+  "category": "science",
+  "en": "Which element has the chemical symbol “Be”?",
+  "zh": "哪种元素的化学符号是“Be”？",
+  "optionsEn": [
+   "Oxygen",
+   "Beryllium",
+   "Lithium",
+   "Carbon"
+  ],
+  "optionsZh": [
+   "氧",
+   "铍",
+   "锂",
+   "碳"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-005",
+  "category": "science",
+  "en": "Which element has the chemical symbol “B”?",
+  "zh": "哪种元素的化学符号是“B”？",
+  "optionsEn": [
+   "Boron",
+   "Beryllium",
+   "Chlorine",
+   "Iron"
+  ],
+  "optionsZh": [
+   "硼",
+   "铍",
+   "氯",
+   "铁"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-006",
+  "category": "science",
+  "en": "Which element has the chemical symbol “C”?",
+  "zh": "哪种元素的化学符号是“C”？",
+  "optionsEn": [
+   "Carbon",
+   "Hydrogen",
+   "Silicon",
+   "Beryllium"
+  ],
+  "optionsZh": [
+   "碳",
+   "氢",
+   "硅",
+   "铍"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-007",
+  "category": "science",
+  "en": "Which element has the chemical symbol “N”?",
+  "zh": "哪种元素的化学符号是“N”？",
+  "optionsEn": [
+   "Lithium",
+   "Phosphorus",
+   "Nitrogen",
+   "Helium"
+  ],
+  "optionsZh": [
+   "锂",
+   "磷",
+   "氮",
+   "氦"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-008",
+  "category": "science",
+  "en": "Which element has the chemical symbol “O”?",
+  "zh": "哪种元素的化学符号是“O”？",
+  "optionsEn": [
+   "Aluminium",
+   "Helium",
+   "Oxygen",
+   "Sulfur"
+  ],
+  "optionsZh": [
+   "铝",
+   "氦",
+   "氧",
+   "硫"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-009",
+  "category": "science",
+  "en": "Which element has the chemical symbol “F”?",
+  "zh": "哪种元素的化学符号是“F”？",
+  "optionsEn": [
+   "Calcium",
+   "Fluorine",
+   "Sulfur",
+   "Magnesium"
+  ],
+  "optionsZh": [
+   "钙",
+   "氟",
+   "硫",
+   "镁"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-010",
+  "category": "science",
+  "en": "Which element has the chemical symbol “Ne”?",
+  "zh": "哪种元素的化学符号是“Ne”？",
+  "optionsEn": [
+   "Sodium",
+   "Potassium",
+   "Fluorine",
+   "Neon"
+  ],
+  "optionsZh": [
+   "钠",
+   "钾",
+   "氟",
+   "氖"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-011",
+  "category": "science",
+  "en": "Which element has the chemical symbol “Na”?",
+  "zh": "哪种元素的化学符号是“Na”？",
+  "optionsEn": [
+   "Hydrogen",
+   "Sodium",
+   "Carbon",
+   "Potassium"
+  ],
+  "optionsZh": [
+   "氢",
+   "钠",
+   "碳",
+   "钾"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-012",
+  "category": "science",
+  "en": "Which element has the chemical symbol “Mg”?",
+  "zh": "哪种元素的化学符号是“Mg”？",
+  "optionsEn": [
+   "Magnesium",
+   "Sodium",
+   "Sulfur",
+   "Silicon"
+  ],
+  "optionsZh": [
+   "镁",
+   "钠",
+   "硫",
+   "硅"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-013",
+  "category": "science",
+  "en": "Which element has the chemical symbol “Al”?",
+  "zh": "哪种元素的化学符号是“Al”？",
+  "optionsEn": [
+   "Calcium",
+   "Beryllium",
+   "Aluminium",
+   "Iron"
+  ],
+  "optionsZh": [
+   "钙",
+   "铍",
+   "铝",
+   "铁"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-014",
+  "category": "science",
+  "en": "Which element has the chemical symbol “Si”?",
+  "zh": "哪种元素的化学符号是“Si”？",
+  "optionsEn": [
+   "Neon",
+   "Nitrogen",
+   "Potassium",
+   "Silicon"
+  ],
+  "optionsZh": [
+   "氖",
+   "氮",
+   "钾",
+   "硅"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-015",
+  "category": "science",
+  "en": "Which element has the chemical symbol “P”?",
+  "zh": "哪种元素的化学符号是“P”？",
+  "optionsEn": [
+   "Aluminium",
+   "Sodium",
+   "Phosphorus",
+   "Oxygen"
+  ],
+  "optionsZh": [
+   "铝",
+   "钠",
+   "磷",
+   "氧"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-016",
+  "category": "science",
+  "en": "Which element has the chemical symbol “S”?",
+  "zh": "哪种元素的化学符号是“S”？",
+  "optionsEn": [
+   "Chlorine",
+   "Sulfur",
+   "Aluminium",
+   "Carbon"
+  ],
+  "optionsZh": [
+   "氯",
+   "硫",
+   "铝",
+   "碳"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-017",
+  "category": "science",
+  "en": "Which element has the chemical symbol “Cl”?",
+  "zh": "哪种元素的化学符号是“Cl”？",
+  "optionsEn": [
+   "Hydrogen",
+   "Boron",
+   "Sulfur",
+   "Chlorine"
+  ],
+  "optionsZh": [
+   "氢",
+   "硼",
+   "硫",
+   "氯"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-018",
+  "category": "science",
+  "en": "Which element has the chemical symbol “K”?",
+  "zh": "哪种元素的化学符号是“K”？",
+  "optionsEn": [
+   "Sulfur",
+   "Silicon",
+   "Potassium",
+   "Hydrogen"
+  ],
+  "optionsZh": [
+   "硫",
+   "硅",
+   "钾",
+   "氢"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-019",
+  "category": "science",
+  "en": "Which element has the chemical symbol “Ca”?",
+  "zh": "哪种元素的化学符号是“Ca”？",
+  "optionsEn": [
+   "Neon",
+   "Beryllium",
+   "Lithium",
+   "Calcium"
+  ],
+  "optionsZh": [
+   "氖",
+   "铍",
+   "锂",
+   "钙"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-020",
+  "category": "science",
+  "en": "Which element has the chemical symbol “Fe”?",
+  "zh": "哪种元素的化学符号是“Fe”？",
+  "optionsEn": [
+   "Hydrogen",
+   "Neon",
+   "Iron",
+   "Sulfur"
+  ],
+  "optionsZh": [
+   "氢",
+   "氖",
+   "铁",
+   "硫"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-021",
+  "category": "geography",
+  "en": "What is the capital of China?",
+  "zh": "中国的首都是哪里？",
+  "optionsEn": [
+   "Amsterdam",
+   "Tokyo",
+   "Copenhagen",
+   "Beijing"
+  ],
+  "optionsZh": [
+   "阿姆斯特丹",
+   "东京",
+   "哥本哈根",
+   "北京"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-022",
+  "category": "geography",
+  "en": "What is the capital of Japan?",
+  "zh": "日本的首都是哪里？",
+  "optionsEn": [
+   "Tokyo",
+   "Lima",
+   "Beijing",
+   "Paris"
+  ],
+  "optionsZh": [
+   "东京",
+   "利马",
+   "北京",
+   "巴黎"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-023",
+  "category": "geography",
+  "en": "What is the capital of South Korea?",
+  "zh": "韩国的首都是哪里？",
+  "optionsEn": [
+   "Prague",
+   "Seoul",
+   "Ankara",
+   "Kuala Lumpur"
+  ],
+  "optionsZh": [
+   "布拉格",
+   "首尔",
+   "安卡拉",
+   "吉隆坡"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-024",
+  "category": "geography",
+  "en": "What is the capital of India?",
+  "zh": "印度的首都是哪里？",
+  "optionsEn": [
+   "Abuja",
+   "Rome",
+   "Pretoria",
+   "New Delhi"
+  ],
+  "optionsZh": [
+   "阿布贾",
+   "罗马",
+   "比勒陀利亚",
+   "新德里"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-025",
+  "category": "geography",
+  "en": "What is the capital of Thailand?",
+  "zh": "泰国的首都是哪里？",
+  "optionsEn": [
+   "Rabat",
+   "Bangkok",
+   "Rome",
+   "Helsinki"
+  ],
+  "optionsZh": [
+   "拉巴特",
+   "曼谷",
+   "罗马",
+   "赫尔辛基"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-026",
+  "category": "geography",
+  "en": "What is the capital of Vietnam?",
+  "zh": "越南的首都是哪里？",
+  "optionsEn": [
+   "Lisbon",
+   "Budapest",
+   "Hanoi",
+   "Abu Dhabi"
+  ],
+  "optionsZh": [
+   "里斯本",
+   "布达佩斯",
+   "河内",
+   "阿布扎比"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-027",
+  "category": "geography",
+  "en": "What is the capital of Indonesia?",
+  "zh": "印度尼西亚的首都是哪里？",
+  "optionsEn": [
+   "Hanoi",
+   "Amsterdam",
+   "Jakarta",
+   "Oslo"
+  ],
+  "optionsZh": [
+   "河内",
+   "阿姆斯特丹",
+   "雅加达",
+   "奥斯陆"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-028",
+  "category": "geography",
+  "en": "What is the capital of Malaysia?",
+  "zh": "马来西亚的首都是哪里？",
+  "optionsEn": [
+   "Abuja",
+   "Stockholm",
+   "Kuala Lumpur",
+   "London"
+  ],
+  "optionsZh": [
+   "阿布贾",
+   "斯德哥尔摩",
+   "吉隆坡",
+   "伦敦"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-029",
+  "category": "geography",
+  "en": "What is the capital of Singapore?",
+  "zh": "新加坡的首都是哪里？",
+  "optionsEn": [
+   "Hanoi",
+   "Beijing",
+   "Singapore",
+   "Manila"
+  ],
+  "optionsZh": [
+   "河内",
+   "北京",
+   "新加坡",
+   "马尼拉"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-030",
+  "category": "geography",
+  "en": "What is the capital of Philippines?",
+  "zh": "菲律宾的首都是哪里？",
+  "optionsEn": [
+   "Kuala Lumpur",
+   "Beijing",
+   "Manila",
+   "Mexico City"
+  ],
+  "optionsZh": [
+   "吉隆坡",
+   "北京",
+   "马尼拉",
+   "墨西哥城"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-031",
+  "category": "geography",
+  "en": "What is the capital of France?",
+  "zh": "法国的首都是哪里？",
+  "optionsEn": [
+   "Beijing",
+   "Kuala Lumpur",
+   "Rabat",
+   "Paris"
+  ],
+  "optionsZh": [
+   "北京",
+   "吉隆坡",
+   "拉巴特",
+   "巴黎"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-032",
+  "category": "geography",
+  "en": "What is the capital of Germany?",
+  "zh": "德国的首都是哪里？",
+  "optionsEn": [
+   "Prague",
+   "Berlin",
+   "Santiago",
+   "Abuja"
+  ],
+  "optionsZh": [
+   "布拉格",
+   "柏林",
+   "圣地亚哥",
+   "阿布贾"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-033",
+  "category": "geography",
+  "en": "What is the capital of Italy?",
+  "zh": "意大利的首都是哪里？",
+  "optionsEn": [
+   "Lima",
+   "Abuja",
+   "Rome",
+   "Rabat"
+  ],
+  "optionsZh": [
+   "利马",
+   "阿布贾",
+   "罗马",
+   "拉巴特"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-034",
+  "category": "geography",
+  "en": "What is the capital of Spain?",
+  "zh": "西班牙的首都是哪里？",
+  "optionsEn": [
+   "Dublin",
+   "Kuala Lumpur",
+   "Wellington",
+   "Madrid"
+  ],
+  "optionsZh": [
+   "都柏林",
+   "吉隆坡",
+   "惠灵顿",
+   "马德里"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-035",
+  "category": "geography",
+  "en": "What is the capital of Portugal?",
+  "zh": "葡萄牙的首都是哪里？",
+  "optionsEn": [
+   "Bangkok",
+   "Prague",
+   "Lisbon",
+   "New Delhi"
+  ],
+  "optionsZh": [
+   "曼谷",
+   "布拉格",
+   "里斯本",
+   "新德里"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-036",
+  "category": "geography",
+  "en": "What is the capital of United Kingdom?",
+  "zh": "英国的首都是哪里？",
+  "optionsEn": [
+   "Rabat",
+   "London",
+   "Rome",
+   "Copenhagen"
+  ],
+  "optionsZh": [
+   "拉巴特",
+   "伦敦",
+   "罗马",
+   "哥本哈根"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-037",
+  "category": "geography",
+  "en": "What is the capital of Ireland?",
+  "zh": "爱尔兰的首都是哪里？",
+  "optionsEn": [
+   "Dublin",
+   "Rome",
+   "Oslo",
+   "Cairo"
+  ],
+  "optionsZh": [
+   "都柏林",
+   "罗马",
+   "奥斯陆",
+   "开罗"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-038",
+  "category": "geography",
+  "en": "What is the capital of Netherlands?",
+  "zh": "荷兰的首都是哪里？",
+  "optionsEn": [
+   "Tokyo",
+   "Dublin",
+   "Amsterdam",
+   "Vienna"
+  ],
+  "optionsZh": [
+   "东京",
+   "都柏林",
+   "阿姆斯特丹",
+   "维也纳"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-039",
+  "category": "geography",
+  "en": "What is the capital of Sweden?",
+  "zh": "瑞典的首都是哪里？",
+  "optionsEn": [
+   "Budapest",
+   "Madrid",
+   "Santiago",
+   "Stockholm"
+  ],
+  "optionsZh": [
+   "布达佩斯",
+   "马德里",
+   "圣地亚哥",
+   "斯德哥尔摩"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-040",
+  "category": "geography",
+  "en": "What is the capital of Norway?",
+  "zh": "挪威的首都是哪里？",
+  "optionsEn": [
+   "Abu Dhabi",
+   "Jakarta",
+   "Oslo",
+   "Abuja"
+  ],
+  "optionsZh": [
+   "阿布扎比",
+   "雅加达",
+   "奥斯陆",
+   "阿布贾"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-041",
+  "category": "geography",
+  "en": "What is the capital of Denmark?",
+  "zh": "丹麦的首都是哪里？",
+  "optionsEn": [
+   "Madrid",
+   "Copenhagen",
+   "Pretoria",
+   "Jakarta"
+  ],
+  "optionsZh": [
+   "马德里",
+   "哥本哈根",
+   "比勒陀利亚",
+   "雅加达"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-042",
+  "category": "geography",
+  "en": "What is the capital of Finland?",
+  "zh": "芬兰的首都是哪里？",
+  "optionsEn": [
+   "Bern",
+   "Wellington",
+   "Helsinki",
+   "Singapore"
+  ],
+  "optionsZh": [
+   "伯尔尼",
+   "惠灵顿",
+   "赫尔辛基",
+   "新加坡"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-043",
+  "category": "geography",
+  "en": "What is the capital of Greece?",
+  "zh": "希腊的首都是哪里？",
+  "optionsEn": [
+   "Mexico City",
+   "Athens",
+   "Abuja",
+   "Prague"
+  ],
+  "optionsZh": [
+   "墨西哥城",
+   "雅典",
+   "阿布贾",
+   "布拉格"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-044",
+  "category": "geography",
+  "en": "What is the capital of Switzerland?",
+  "zh": "瑞士的首都是哪里？",
+  "optionsEn": [
+   "Prague",
+   "London",
+   "Athens",
+   "Bern"
+  ],
+  "optionsZh": [
+   "布拉格",
+   "伦敦",
+   "雅典",
+   "伯尔尼"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-045",
+  "category": "geography",
+  "en": "What is the capital of Austria?",
+  "zh": "奥地利的首都是哪里？",
+  "optionsEn": [
+   "Seoul",
+   "Vienna",
+   "Copenhagen",
+   "Kuala Lumpur"
+  ],
+  "optionsZh": [
+   "首尔",
+   "维也纳",
+   "哥本哈根",
+   "吉隆坡"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-046",
+  "category": "geography",
+  "en": "What is the capital of Poland?",
+  "zh": "波兰的首都是哪里？",
+  "optionsEn": [
+   "Warsaw",
+   "Bern",
+   "Bangkok",
+   "London"
+  ],
+  "optionsZh": [
+   "华沙",
+   "伯尔尼",
+   "曼谷",
+   "伦敦"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-047",
+  "category": "geography",
+  "en": "What is the capital of Czechia?",
+  "zh": "捷克的首都是哪里？",
+  "optionsEn": [
+   "Athens",
+   "Prague",
+   "Cairo",
+   "Rabat"
+  ],
+  "optionsZh": [
+   "雅典",
+   "布拉格",
+   "开罗",
+   "拉巴特"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-048",
+  "category": "geography",
+  "en": "What is the capital of Hungary?",
+  "zh": "匈牙利的首都是哪里？",
+  "optionsEn": [
+   "New Delhi",
+   "Budapest",
+   "Dublin",
+   "Lima"
+  ],
+  "optionsZh": [
+   "新德里",
+   "布达佩斯",
+   "都柏林",
+   "利马"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-049",
+  "category": "geography",
+  "en": "What is the capital of Turkey?",
+  "zh": "土耳其的首都是哪里？",
+  "optionsEn": [
+   "Abuja",
+   "Riyadh",
+   "Amsterdam",
+   "Ankara"
+  ],
+  "optionsZh": [
+   "阿布贾",
+   "利雅得",
+   "阿姆斯特丹",
+   "安卡拉"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-050",
+  "category": "geography",
+  "en": "What is the capital of Egypt?",
+  "zh": "埃及的首都是哪里？",
+  "optionsEn": [
+   "Kuala Lumpur",
+   "Cairo",
+   "Rome",
+   "Abuja"
+  ],
+  "optionsZh": [
+   "吉隆坡",
+   "开罗",
+   "罗马",
+   "阿布贾"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-051",
+  "category": "geography",
+  "en": "What is the capital of Kenya?",
+  "zh": "肯尼亚的首都是哪里？",
+  "optionsEn": [
+   "Mexico City",
+   "Singapore",
+   "Hanoi",
+   "Nairobi"
+  ],
+  "optionsZh": [
+   "墨西哥城",
+   "新加坡",
+   "河内",
+   "内罗毕"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-052",
+  "category": "geography",
+  "en": "What is the capital of Morocco?",
+  "zh": "摩洛哥的首都是哪里？",
+  "optionsEn": [
+   "Budapest",
+   "Hanoi",
+   "Rabat",
+   "Warsaw"
+  ],
+  "optionsZh": [
+   "布达佩斯",
+   "河内",
+   "拉巴特",
+   "华沙"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-053",
+  "category": "geography",
+  "en": "What is the capital of Nigeria?",
+  "zh": "尼日利亚的首都是哪里？",
+  "optionsEn": [
+   "Oslo",
+   "Abu Dhabi",
+   "Abuja",
+   "Hanoi"
+  ],
+  "optionsZh": [
+   "奥斯陆",
+   "阿布扎比",
+   "阿布贾",
+   "河内"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-054",
+  "category": "geography",
+  "en": "What is the capital of South Africa?",
+  "zh": "南非的首都是哪里？",
+  "optionsEn": [
+   "Pretoria",
+   "Berlin",
+   "Seoul",
+   "Manila"
+  ],
+  "optionsZh": [
+   "比勒陀利亚",
+   "柏林",
+   "首尔",
+   "马尼拉"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-055",
+  "category": "geography",
+  "en": "What is the capital of Canada?",
+  "zh": "加拿大的首都是哪里？",
+  "optionsEn": [
+   "Ottawa",
+   "Vienna",
+   "Athens",
+   "Singapore"
+  ],
+  "optionsZh": [
+   "渥太华",
+   "维也纳",
+   "雅典",
+   "新加坡"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-056",
+  "category": "geography",
+  "en": "What is the capital of United States?",
+  "zh": "美国的首都是哪里？",
+  "optionsEn": [
+   "Washington, D.C.",
+   "Beijing",
+   "Kuala Lumpur",
+   "Oslo"
+  ],
+  "optionsZh": [
+   "华盛顿",
+   "北京",
+   "吉隆坡",
+   "奥斯陆"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-057",
+  "category": "geography",
+  "en": "What is the capital of Mexico?",
+  "zh": "墨西哥的首都是哪里？",
+  "optionsEn": [
+   "Mexico City",
+   "Brasília",
+   "Oslo",
+   "Stockholm"
+  ],
+  "optionsZh": [
+   "墨西哥城",
+   "巴西利亚",
+   "奥斯陆",
+   "斯德哥尔摩"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-058",
+  "category": "geography",
+  "en": "What is the capital of Brazil?",
+  "zh": "巴西的首都是哪里？",
+  "optionsEn": [
+   "Cairo",
+   "Copenhagen",
+   "Brasília",
+   "Seoul"
+  ],
+  "optionsZh": [
+   "开罗",
+   "哥本哈根",
+   "巴西利亚",
+   "首尔"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-059",
+  "category": "geography",
+  "en": "What is the capital of Argentina?",
+  "zh": "阿根廷的首都是哪里？",
+  "optionsEn": [
+   "Santiago",
+   "Buenos Aires",
+   "Rome",
+   "Oslo"
+  ],
+  "optionsZh": [
+   "圣地亚哥",
+   "布宜诺斯艾利斯",
+   "罗马",
+   "奥斯陆"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-060",
+  "category": "geography",
+  "en": "What is the capital of Chile?",
+  "zh": "智利的首都是哪里？",
+  "optionsEn": [
+   "Santiago",
+   "Wellington",
+   "Stockholm",
+   "New Delhi"
+  ],
+  "optionsZh": [
+   "圣地亚哥",
+   "惠灵顿",
+   "斯德哥尔摩",
+   "新德里"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-061",
+  "category": "geography",
+  "en": "What is the capital of Peru?",
+  "zh": "秘鲁的首都是哪里？",
+  "optionsEn": [
+   "Bern",
+   "Rabat",
+   "Paris",
+   "Lima"
+  ],
+  "optionsZh": [
+   "伯尔尼",
+   "拉巴特",
+   "巴黎",
+   "利马"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-062",
+  "category": "geography",
+  "en": "What is the capital of Australia?",
+  "zh": "澳大利亚的首都是哪里？",
+  "optionsEn": [
+   "Rabat",
+   "Canberra",
+   "Lima",
+   "Amsterdam"
+  ],
+  "optionsZh": [
+   "拉巴特",
+   "堪培拉",
+   "利马",
+   "阿姆斯特丹"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-063",
+  "category": "geography",
+  "en": "What is the capital of New Zealand?",
+  "zh": "新西兰的首都是哪里？",
+  "optionsEn": [
+   "Warsaw",
+   "Wellington",
+   "Pretoria",
+   "Manila"
+  ],
+  "optionsZh": [
+   "华沙",
+   "惠灵顿",
+   "比勒陀利亚",
+   "马尼拉"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-064",
+  "category": "geography",
+  "en": "What is the capital of Saudi Arabia?",
+  "zh": "沙特阿拉伯的首都是哪里？",
+  "optionsEn": [
+   "Seoul",
+   "Riyadh",
+   "Tokyo",
+   "Budapest"
+  ],
+  "optionsZh": [
+   "首尔",
+   "利雅得",
+   "东京",
+   "布达佩斯"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-065",
+  "category": "geography",
+  "en": "What is the capital of United Arab Emirates?",
+  "zh": "阿联酋的首都是哪里？",
+  "optionsEn": [
+   "Copenhagen",
+   "Rome",
+   "Abu Dhabi",
+   "Madrid"
+  ],
+  "optionsZh": [
+   "哥本哈根",
+   "罗马",
+   "阿布扎比",
+   "马德里"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-066",
+  "category": "china",
+  "en": "Which city is the capital of Guangdong province?",
+  "zh": "广东省的省会是哪座城市？",
+  "optionsEn": [
+   "Guiyang",
+   "Wuhan",
+   "Jinan",
+   "Guangzhou"
+  ],
+  "optionsZh": [
+   "贵阳",
+   "武汉",
+   "济南",
+   "广州"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-067",
+  "category": "china",
+  "en": "Which city is the capital of Sichuan province?",
+  "zh": "四川省的省会是哪座城市？",
+  "optionsEn": [
+   "Nanjing",
+   "Jinan",
+   "Guangzhou",
+   "Chengdu"
+  ],
+  "optionsZh": [
+   "南京",
+   "济南",
+   "广州",
+   "成都"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-068",
+  "category": "china",
+  "en": "Which city is the capital of Zhejiang province?",
+  "zh": "浙江省的省会是哪座城市？",
+  "optionsEn": [
+   "Hangzhou",
+   "Shenyang",
+   "Guangzhou",
+   "Nanjing"
+  ],
+  "optionsZh": [
+   "杭州",
+   "沈阳",
+   "广州",
+   "南京"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-069",
+  "category": "china",
+  "en": "Which city is the capital of Jiangsu province?",
+  "zh": "江苏省的省会是哪座城市？",
+  "optionsEn": [
+   "Fuzhou",
+   "Wuhan",
+   "Nanjing",
+   "Kunming"
+  ],
+  "optionsZh": [
+   "福州",
+   "武汉",
+   "南京",
+   "昆明"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-070",
+  "category": "china",
+  "en": "Which city is the capital of Fujian province?",
+  "zh": "福建省的省会是哪座城市？",
+  "optionsEn": [
+   "Fuzhou",
+   "Kunming",
+   "Harbin",
+   "Changsha"
+  ],
+  "optionsZh": [
+   "福州",
+   "昆明",
+   "哈尔滨",
+   "长沙"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-071",
+  "category": "china",
+  "en": "Which city is the capital of Shandong province?",
+  "zh": "山东省的省会是哪座城市？",
+  "optionsEn": [
+   "Lanzhou",
+   "Chengdu",
+   "Kunming",
+   "Jinan"
+  ],
+  "optionsZh": [
+   "兰州",
+   "成都",
+   "昆明",
+   "济南"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-072",
+  "category": "china",
+  "en": "Which city is the capital of Hubei province?",
+  "zh": "湖北省的省会是哪座城市？",
+  "optionsEn": [
+   "Kunming",
+   "Lanzhou",
+   "Wuhan",
+   "Hangzhou"
+  ],
+  "optionsZh": [
+   "昆明",
+   "兰州",
+   "武汉",
+   "杭州"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-073",
+  "category": "china",
+  "en": "Which city is the capital of Hunan province?",
+  "zh": "湖南省的省会是哪座城市？",
+  "optionsEn": [
+   "Jinan",
+   "Guangzhou",
+   "Changsha",
+   "Lanzhou"
+  ],
+  "optionsZh": [
+   "济南",
+   "广州",
+   "长沙",
+   "兰州"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-074",
+  "category": "china",
+  "en": "Which city is the capital of Shaanxi province?",
+  "zh": "陕西省的省会是哪座城市？",
+  "optionsEn": [
+   "Guiyang",
+   "Shenyang",
+   "Xi’an",
+   "Fuzhou"
+  ],
+  "optionsZh": [
+   "贵阳",
+   "沈阳",
+   "西安",
+   "福州"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-075",
+  "category": "china",
+  "en": "Which city is the capital of Yunnan province?",
+  "zh": "云南省的省会是哪座城市？",
+  "optionsEn": [
+   "Kunming",
+   "Lanzhou",
+   "Haikou",
+   "Xi’an"
+  ],
+  "optionsZh": [
+   "昆明",
+   "兰州",
+   "海口",
+   "西安"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-076",
+  "category": "china",
+  "en": "Which city is the capital of Hainan province?",
+  "zh": "海南省的省会是哪座城市？",
+  "optionsEn": [
+   "Fuzhou",
+   "Nanjing",
+   "Guiyang",
+   "Haikou"
+  ],
+  "optionsZh": [
+   "福州",
+   "南京",
+   "贵阳",
+   "海口"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-077",
+  "category": "china",
+  "en": "Which city is the capital of Liaoning province?",
+  "zh": "辽宁省的省会是哪座城市？",
+  "optionsEn": [
+   "Shenyang",
+   "Hangzhou",
+   "Xi’an",
+   "Wuhan"
+  ],
+  "optionsZh": [
+   "沈阳",
+   "杭州",
+   "西安",
+   "武汉"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-078",
+  "category": "china",
+  "en": "Which city is the capital of Heilongjiang province?",
+  "zh": "黑龙江省的省会是哪座城市？",
+  "optionsEn": [
+   "Changsha",
+   "Harbin",
+   "Xi’an",
+   "Fuzhou"
+  ],
+  "optionsZh": [
+   "长沙",
+   "哈尔滨",
+   "西安",
+   "福州"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-079",
+  "category": "china",
+  "en": "Which city is the capital of Gansu province?",
+  "zh": "甘肃省的省会是哪座城市？",
+  "optionsEn": [
+   "Lanzhou",
+   "Chengdu",
+   "Changsha",
+   "Jinan"
+  ],
+  "optionsZh": [
+   "兰州",
+   "成都",
+   "长沙",
+   "济南"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-080",
+  "category": "china",
+  "en": "Which city is the capital of Guizhou province?",
+  "zh": "贵州省的省会是哪座城市？",
+  "optionsEn": [
+   "Guiyang",
+   "Kunming",
+   "Jinan",
+   "Lanzhou"
+  ],
+  "optionsZh": [
+   "贵阳",
+   "昆明",
+   "济南",
+   "兰州"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-081",
+  "category": "geography",
+  "en": "On which continent is China?",
+  "zh": "中国位于哪个大洲？",
+  "optionsEn": [
+   "Africa",
+   "Asia",
+   "North America",
+   "Europe"
+  ],
+  "optionsZh": [
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "欧洲"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-082",
+  "category": "geography",
+  "en": "On which continent is Japan?",
+  "zh": "日本位于哪个大洲？",
+  "optionsEn": [
+   "South America",
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "optionsZh": [
+   "南美洲",
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-083",
+  "category": "geography",
+  "en": "On which continent is India?",
+  "zh": "印度位于哪个大洲？",
+  "optionsEn": [
+   "South America",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "optionsZh": [
+   "南美洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-084",
+  "category": "geography",
+  "en": "On which continent is Thailand?",
+  "zh": "泰国位于哪个大洲？",
+  "optionsEn": [
+   "South America",
+   "Oceania",
+   "Asia",
+   "Europe"
+  ],
+  "optionsZh": [
+   "南美洲",
+   "大洋洲",
+   "亚洲",
+   "欧洲"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-085",
+  "category": "geography",
+  "en": "On which continent is Saudi Arabia?",
+  "zh": "沙特阿拉伯位于哪个大洲？",
+  "optionsEn": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "optionsZh": [
+   "非洲",
+   "亚洲",
+   "欧洲",
+   "南美洲"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-086",
+  "category": "geography",
+  "en": "On which continent is France?",
+  "zh": "法国位于哪个大洲？",
+  "optionsEn": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "Oceania"
+  ],
+  "optionsZh": [
+   "非洲",
+   "亚洲",
+   "欧洲",
+   "大洋洲"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-087",
+  "category": "geography",
+  "en": "On which continent is Germany?",
+  "zh": "德国位于哪个大洲？",
+  "optionsEn": [
+   "South America",
+   "Europe",
+   "Oceania",
+   "Africa"
+  ],
+  "optionsZh": [
+   "南美洲",
+   "欧洲",
+   "大洋洲",
+   "非洲"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-088",
+  "category": "geography",
+  "en": "On which continent is Italy?",
+  "zh": "意大利位于哪个大洲？",
+  "optionsEn": [
+   "Europe",
+   "Oceania",
+   "Africa",
+   "Asia"
+  ],
+  "optionsZh": [
+   "欧洲",
+   "大洋洲",
+   "非洲",
+   "亚洲"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-089",
+  "category": "geography",
+  "en": "On which continent is Spain?",
+  "zh": "西班牙位于哪个大洲？",
+  "optionsEn": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "North America"
+  ],
+  "optionsZh": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-090",
+  "category": "geography",
+  "en": "On which continent is Norway?",
+  "zh": "挪威位于哪个大洲？",
+  "optionsEn": [
+   "Africa",
+   "South America",
+   "North America",
+   "Europe"
+  ],
+  "optionsZh": [
+   "非洲",
+   "南美洲",
+   "北美洲",
+   "欧洲"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-091",
+  "category": "geography",
+  "en": "On which continent is Egypt?",
+  "zh": "埃及位于哪个大洲？",
+  "optionsEn": [
+   "Asia",
+   "Oceania",
+   "North America",
+   "Africa"
+  ],
+  "optionsZh": [
+   "亚洲",
+   "大洋洲",
+   "北美洲",
+   "非洲"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-092",
+  "category": "geography",
+  "en": "On which continent is Kenya?",
+  "zh": "肯尼亚位于哪个大洲？",
+  "optionsEn": [
+   "Africa",
+   "South America",
+   "North America",
+   "Oceania"
+  ],
+  "optionsZh": [
+   "非洲",
+   "南美洲",
+   "北美洲",
+   "大洋洲"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-093",
+  "category": "geography",
+  "en": "On which continent is Morocco?",
+  "zh": "摩洛哥位于哪个大洲？",
+  "optionsEn": [
+   "South America",
+   "Asia",
+   "North America",
+   "Africa"
+  ],
+  "optionsZh": [
+   "南美洲",
+   "亚洲",
+   "北美洲",
+   "非洲"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-094",
+  "category": "geography",
+  "en": "On which continent is Nigeria?",
+  "zh": "尼日利亚位于哪个大洲？",
+  "optionsEn": [
+   "South America",
+   "Asia",
+   "Africa",
+   "North America"
+  ],
+  "optionsZh": [
+   "南美洲",
+   "亚洲",
+   "非洲",
+   "北美洲"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-095",
+  "category": "geography",
+  "en": "On which continent is Canada?",
+  "zh": "加拿大位于哪个大洲？",
+  "optionsEn": [
+   "Oceania",
+   "South America",
+   "North America",
+   "Europe"
+  ],
+  "optionsZh": [
+   "大洋洲",
+   "南美洲",
+   "北美洲",
+   "欧洲"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-096",
+  "category": "geography",
+  "en": "On which continent is Mexico?",
+  "zh": "墨西哥位于哪个大洲？",
+  "optionsEn": [
+   "North America",
+   "Africa",
+   "Oceania",
+   "Asia"
+  ],
+  "optionsZh": [
+   "北美洲",
+   "非洲",
+   "大洋洲",
+   "亚洲"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-097",
+  "category": "geography",
+  "en": "On which continent is Brazil?",
+  "zh": "巴西位于哪个大洲？",
+  "optionsEn": [
+   "South America",
+   "Oceania",
+   "Africa",
+   "Asia"
+  ],
+  "optionsZh": [
+   "南美洲",
+   "大洋洲",
+   "非洲",
+   "亚洲"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-098",
+  "category": "geography",
+  "en": "On which continent is Peru?",
+  "zh": "秘鲁位于哪个大洲？",
+  "optionsEn": [
+   "North America",
+   "Africa",
+   "Asia",
+   "South America"
+  ],
+  "optionsZh": [
+   "北美洲",
+   "非洲",
+   "亚洲",
+   "南美洲"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-099",
+  "category": "geography",
+  "en": "On which continent is Australia?",
+  "zh": "澳大利亚位于哪个大洲？",
+  "optionsEn": [
+   "South America",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "optionsZh": [
+   "南美洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-100",
+  "category": "geography",
+  "en": "On which continent is New Zealand?",
+  "zh": "新西兰位于哪个大洲？",
+  "optionsEn": [
+   "Europe",
+   "Oceania",
+   "Africa",
+   "Asia"
+  ],
+  "optionsZh": [
+   "欧洲",
+   "大洋洲",
+   "非洲",
+   "亚洲"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-101",
+  "category": "space",
+  "en": "Which planet is the first from the Sun?",
+  "zh": "从太阳往外数，第一颗行星是哪一颗？",
+  "optionsEn": [
+   "Saturn",
+   "Neptune",
+   "Venus",
+   "Mercury"
+  ],
+  "optionsZh": [
+   "土星",
+   "海王星",
+   "金星",
+   "水星"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-102",
+  "category": "space",
+  "en": "Which planet is the second from the Sun?",
+  "zh": "从太阳往外数，第二颗行星是哪一颗？",
+  "optionsEn": [
+   "Saturn",
+   "Venus",
+   "Uranus",
+   "Neptune"
+  ],
+  "optionsZh": [
+   "土星",
+   "金星",
+   "天王星",
+   "海王星"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-103",
+  "category": "space",
+  "en": "Which planet is the third from the Sun?",
+  "zh": "从太阳往外数，第三颗行星是哪一颗？",
+  "optionsEn": [
+   "Mercury",
+   "Earth",
+   "Neptune",
+   "Uranus"
+  ],
+  "optionsZh": [
+   "水星",
+   "地球",
+   "海王星",
+   "天王星"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-104",
+  "category": "space",
+  "en": "Which planet is the fourth from the Sun?",
+  "zh": "从太阳往外数，第四颗行星是哪一颗？",
+  "optionsEn": [
+   "Venus",
+   "Neptune",
+   "Mercury",
+   "Mars"
+  ],
+  "optionsZh": [
+   "金星",
+   "海王星",
+   "水星",
+   "火星"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-105",
+  "category": "space",
+  "en": "Which planet is the fifth from the Sun?",
+  "zh": "从太阳往外数，第五颗行星是哪一颗？",
+  "optionsEn": [
+   "Neptune",
+   "Mercury",
+   "Jupiter",
+   "Mars"
+  ],
+  "optionsZh": [
+   "海王星",
+   "水星",
+   "木星",
+   "火星"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-106",
+  "category": "space",
+  "en": "Which planet is the sixth from the Sun?",
+  "zh": "从太阳往外数，第六颗行星是哪一颗？",
+  "optionsEn": [
+   "Mars",
+   "Neptune",
+   "Earth",
+   "Saturn"
+  ],
+  "optionsZh": [
+   "火星",
+   "海王星",
+   "地球",
+   "土星"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-107",
+  "category": "space",
+  "en": "Which planet is the seventh from the Sun?",
+  "zh": "从太阳往外数，第七颗行星是哪一颗？",
+  "optionsEn": [
+   "Mercury",
+   "Jupiter",
+   "Uranus",
+   "Neptune"
+  ],
+  "optionsZh": [
+   "水星",
+   "木星",
+   "天王星",
+   "海王星"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-108",
+  "category": "space",
+  "en": "Which planet is the eighth from the Sun?",
+  "zh": "从太阳往外数，第八颗行星是哪一颗？",
+  "optionsEn": [
+   "Uranus",
+   "Mars",
+   "Neptune",
+   "Earth"
+  ],
+  "optionsZh": [
+   "天王星",
+   "火星",
+   "海王星",
+   "地球"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-109",
+  "category": "space",
+  "en": "Which planet is known as the Red Planet?",
+  "zh": "哪颗行星被称为“红色星球”？",
+  "optionsEn": [
+   "Jupiter",
+   "Venus",
+   "Mercury",
+   "Mars"
+  ],
+  "optionsZh": [
+   "木星",
+   "金星",
+   "水星",
+   "火星"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-110",
+  "category": "space",
+  "en": "What is the closest star to Earth?",
+  "zh": "离地球最近的恒星是哪一颗？",
+  "optionsEn": [
+   "Alpha Centauri",
+   "Sirius",
+   "The Sun",
+   "Polaris"
+  ],
+  "optionsZh": [
+   "半人马座α星",
+   "天狼星",
+   "太阳",
+   "北极星"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-111",
+  "category": "math",
+  "en": "What is 6 × 7?",
+  "zh": "6 × 7 等于多少？",
+  "optionsEn": [
+   "56",
+   "48",
+   "42",
+   "35"
+  ],
+  "optionsZh": [
+   "56",
+   "48",
+   "42",
+   "35"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-112",
+  "category": "math",
+  "en": "What is 9 × 12?",
+  "zh": "9 × 12 等于多少？",
+  "optionsEn": [
+   "132",
+   "108",
+   "96",
+   "117"
+  ],
+  "optionsZh": [
+   "132",
+   "108",
+   "96",
+   "117"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-113",
+  "category": "math",
+  "en": "What is 12 × 9?",
+  "zh": "12 × 9 等于多少？",
+  "optionsEn": [
+   "120",
+   "126",
+   "108",
+   "99"
+  ],
+  "optionsZh": [
+   "120",
+   "126",
+   "108",
+   "99"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-114",
+  "category": "math",
+  "en": "What is 7 × 6?",
+  "zh": "7 × 6 等于多少？",
+  "optionsEn": [
+   "54",
+   "49",
+   "42",
+   "36"
+  ],
+  "optionsZh": [
+   "54",
+   "49",
+   "42",
+   "36"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-115",
+  "category": "math",
+  "en": "What is 10 × 11?",
+  "zh": "10 × 11 等于多少？",
+  "optionsEn": [
+   "132",
+   "110",
+   "120",
+   "99"
+  ],
+  "optionsZh": [
+   "132",
+   "110",
+   "120",
+   "99"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-116",
+  "category": "math",
+  "en": "What is 13 × 8?",
+  "zh": "13 × 8 等于多少？",
+  "optionsEn": [
+   "96",
+   "104",
+   "120",
+   "117"
+  ],
+  "optionsZh": [
+   "96",
+   "104",
+   "120",
+   "117"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-117",
+  "category": "math",
+  "en": "What is 8 × 13?",
+  "zh": "8 × 13 等于多少？",
+  "optionsEn": [
+   "91",
+   "112",
+   "130",
+   "104"
+  ],
+  "optionsZh": [
+   "91",
+   "112",
+   "130",
+   "104"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-118",
+  "category": "math",
+  "en": "What is 11 × 10?",
+  "zh": "11 × 10 等于多少？",
+  "optionsEn": [
+   "100",
+   "110",
+   "130",
+   "121"
+  ],
+  "optionsZh": [
+   "100",
+   "110",
+   "130",
+   "121"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-119",
+  "category": "math",
+  "en": "What is 6 × 7?",
+  "zh": "6 × 7 等于多少？",
+  "optionsEn": [
+   "48",
+   "35",
+   "56",
+   "42"
+  ],
+  "optionsZh": [
+   "48",
+   "35",
+   "56",
+   "42"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-120",
+  "category": "math",
+  "en": "What is 9 × 12?",
+  "zh": "9 × 12 等于多少？",
+  "optionsEn": [
+   "132",
+   "96",
+   "108",
+   "117"
+  ],
+  "optionsZh": [
+   "132",
+   "96",
+   "108",
+   "117"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-121",
+  "category": "math",
+  "en": "What is 12 × 9?",
+  "zh": "12 × 9 等于多少？",
+  "optionsEn": [
+   "120",
+   "108",
+   "126",
+   "99"
+  ],
+  "optionsZh": [
+   "120",
+   "108",
+   "126",
+   "99"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-122",
+  "category": "math",
+  "en": "What is 7 × 6?",
+  "zh": "7 × 6 等于多少？",
+  "optionsEn": [
+   "36",
+   "54",
+   "49",
+   "42"
+  ],
+  "optionsZh": [
+   "36",
+   "54",
+   "49",
+   "42"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-123",
+  "category": "math",
+  "en": "What is 10 × 11?",
+  "zh": "10 × 11 等于多少？",
+  "optionsEn": [
+   "132",
+   "110",
+   "99",
+   "120"
+  ],
+  "optionsZh": [
+   "132",
+   "110",
+   "99",
+   "120"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-124",
+  "category": "math",
+  "en": "What is 13 × 8?",
+  "zh": "13 × 8 等于多少？",
+  "optionsEn": [
+   "104",
+   "120",
+   "96",
+   "117"
+  ],
+  "optionsZh": [
+   "104",
+   "120",
+   "96",
+   "117"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-125",
+  "category": "math",
+  "en": "What is 8 × 13?",
+  "zh": "8 × 13 等于多少？",
+  "optionsEn": [
+   "112",
+   "130",
+   "91",
+   "104"
+  ],
+  "optionsZh": [
+   "112",
+   "130",
+   "91",
+   "104"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-126",
+  "category": "math",
+  "en": "What is 11 × 10?",
+  "zh": "11 × 10 等于多少？",
+  "optionsEn": [
+   "130",
+   "100",
+   "121",
+   "110"
+  ],
+  "optionsZh": [
+   "130",
+   "100",
+   "121",
+   "110"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-127",
+  "category": "math",
+  "en": "What is 6 × 7?",
+  "zh": "6 × 7 等于多少？",
+  "optionsEn": [
+   "48",
+   "56",
+   "42",
+   "35"
+  ],
+  "optionsZh": [
+   "48",
+   "56",
+   "42",
+   "35"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-128",
+  "category": "math",
+  "en": "What is 9 × 12?",
+  "zh": "9 × 12 等于多少？",
+  "optionsEn": [
+   "96",
+   "108",
+   "117",
+   "132"
+  ],
+  "optionsZh": [
+   "96",
+   "108",
+   "117",
+   "132"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-129",
+  "category": "math",
+  "en": "What is 12 × 9?",
+  "zh": "12 × 9 等于多少？",
+  "optionsEn": [
+   "108",
+   "126",
+   "120",
+   "99"
+  ],
+  "optionsZh": [
+   "108",
+   "126",
+   "120",
+   "99"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-130",
+  "category": "math",
+  "en": "What is 7 × 6?",
+  "zh": "7 × 6 等于多少？",
+  "optionsEn": [
+   "49",
+   "54",
+   "36",
+   "42"
+  ],
+  "optionsZh": [
+   "49",
+   "54",
+   "36",
+   "42"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-131",
+  "category": "math",
+  "en": "What is 10 × 11?",
+  "zh": "10 × 11 等于多少？",
+  "optionsEn": [
+   "120",
+   "132",
+   "99",
+   "110"
+  ],
+  "optionsZh": [
+   "120",
+   "132",
+   "99",
+   "110"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-132",
+  "category": "math",
+  "en": "What is 13 × 8?",
+  "zh": "13 × 8 等于多少？",
+  "optionsEn": [
+   "96",
+   "117",
+   "104",
+   "120"
+  ],
+  "optionsZh": [
+   "96",
+   "117",
+   "104",
+   "120"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-133",
+  "category": "math",
+  "en": "What is 8 × 13?",
+  "zh": "8 × 13 等于多少？",
+  "optionsEn": [
+   "112",
+   "130",
+   "104",
+   "91"
+  ],
+  "optionsZh": [
+   "112",
+   "130",
+   "104",
+   "91"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-134",
+  "category": "math",
+  "en": "What is 11 × 10?",
+  "zh": "11 × 10 等于多少？",
+  "optionsEn": [
+   "130",
+   "100",
+   "121",
+   "110"
+  ],
+  "optionsZh": [
+   "130",
+   "100",
+   "121",
+   "110"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-135",
+  "category": "math",
+  "en": "What is 6 × 7?",
+  "zh": "6 × 7 等于多少？",
+  "optionsEn": [
+   "56",
+   "35",
+   "42",
+   "48"
+  ],
+  "optionsZh": [
+   "56",
+   "35",
+   "42",
+   "48"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-136",
+  "category": "math",
+  "en": "What is 9 × 12?",
+  "zh": "9 × 12 等于多少？",
+  "optionsEn": [
+   "96",
+   "108",
+   "132",
+   "117"
+  ],
+  "optionsZh": [
+   "96",
+   "108",
+   "132",
+   "117"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-137",
+  "category": "math",
+  "en": "What is 12 × 9?",
+  "zh": "12 × 9 等于多少？",
+  "optionsEn": [
+   "108",
+   "99",
+   "120",
+   "126"
+  ],
+  "optionsZh": [
+   "108",
+   "99",
+   "120",
+   "126"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-138",
+  "category": "math",
+  "en": "What is 7 × 6?",
+  "zh": "7 × 6 等于多少？",
+  "optionsEn": [
+   "36",
+   "42",
+   "54",
+   "49"
+  ],
+  "optionsZh": [
+   "36",
+   "42",
+   "54",
+   "49"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-139",
+  "category": "math",
+  "en": "What is 10 × 11?",
+  "zh": "10 × 11 等于多少？",
+  "optionsEn": [
+   "120",
+   "110",
+   "132",
+   "99"
+  ],
+  "optionsZh": [
+   "120",
+   "110",
+   "132",
+   "99"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-140",
+  "category": "math",
+  "en": "What is 13 × 8?",
+  "zh": "13 × 8 等于多少？",
+  "optionsEn": [
+   "104",
+   "117",
+   "120",
+   "96"
+  ],
+  "optionsZh": [
+   "104",
+   "117",
+   "120",
+   "96"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-141",
+  "category": "math",
+  "en": "What is 8 × 13?",
+  "zh": "8 × 13 等于多少？",
+  "optionsEn": [
+   "91",
+   "130",
+   "104",
+   "112"
+  ],
+  "optionsZh": [
+   "91",
+   "130",
+   "104",
+   "112"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-142",
+  "category": "math",
+  "en": "What is 11 × 10?",
+  "zh": "11 × 10 等于多少？",
+  "optionsEn": [
+   "100",
+   "130",
+   "110",
+   "121"
+  ],
+  "optionsZh": [
+   "100",
+   "130",
+   "110",
+   "121"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-143",
+  "category": "math",
+  "en": "What is 6 × 7?",
+  "zh": "6 × 7 等于多少？",
+  "optionsEn": [
+   "35",
+   "48",
+   "42",
+   "56"
+  ],
+  "optionsZh": [
+   "35",
+   "48",
+   "42",
+   "56"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-144",
+  "category": "math",
+  "en": "What is 9 × 12?",
+  "zh": "9 × 12 等于多少？",
+  "optionsEn": [
+   "108",
+   "117",
+   "132",
+   "96"
+  ],
+  "optionsZh": [
+   "108",
+   "117",
+   "132",
+   "96"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-145",
+  "category": "math",
+  "en": "What is 12 × 9?",
+  "zh": "12 × 9 等于多少？",
+  "optionsEn": [
+   "120",
+   "126",
+   "108",
+   "99"
+  ],
+  "optionsZh": [
+   "120",
+   "126",
+   "108",
+   "99"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-146",
+  "category": "math",
+  "en": "What is 7 × 6?",
+  "zh": "7 × 6 等于多少？",
+  "optionsEn": [
+   "36",
+   "42",
+   "54",
+   "49"
+  ],
+  "optionsZh": [
+   "36",
+   "42",
+   "54",
+   "49"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-147",
+  "category": "math",
+  "en": "What is 10 × 11?",
+  "zh": "10 × 11 等于多少？",
+  "optionsEn": [
+   "110",
+   "120",
+   "99",
+   "132"
+  ],
+  "optionsZh": [
+   "110",
+   "120",
+   "99",
+   "132"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-148",
+  "category": "math",
+  "en": "What is 13 × 8?",
+  "zh": "13 × 8 等于多少？",
+  "optionsEn": [
+   "96",
+   "104",
+   "120",
+   "117"
+  ],
+  "optionsZh": [
+   "96",
+   "104",
+   "120",
+   "117"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-149",
+  "category": "math",
+  "en": "What is 8 × 13?",
+  "zh": "8 × 13 等于多少？",
+  "optionsEn": [
+   "130",
+   "104",
+   "112",
+   "91"
+  ],
+  "optionsZh": [
+   "130",
+   "104",
+   "112",
+   "91"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-150",
+  "category": "math",
+  "en": "What is 11 × 10?",
+  "zh": "11 × 10 等于多少？",
+  "optionsEn": [
+   "110",
+   "100",
+   "121",
+   "130"
+  ],
+  "optionsZh": [
+   "110",
+   "100",
+   "121",
+   "130"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-151",
+  "category": "science",
+  "en": "Which gas do plants mainly absorb from the air for photosynthesis?",
+  "zh": "植物进行光合作用时，主要从空气中吸收哪种气体？",
+  "optionsEn": [
+   "Oxygen",
+   "Helium",
+   "Nitrogen",
+   "Carbon dioxide"
+  ],
+  "optionsZh": [
+   "氧气",
+   "氦气",
+   "氮气",
+   "二氧化碳"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-152",
+  "category": "science",
+  "en": "What is the chemical formula for water?",
+  "zh": "水的化学式是什么？",
+  "optionsEn": [
+   "O₂",
+   "NaCl",
+   "CO₂",
+   "H₂O"
+  ],
+  "optionsZh": [
+   "O₂",
+   "NaCl",
+   "CO₂",
+   "H₂O"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-153",
+  "category": "science",
+  "en": "How many bones are in the adult human body?",
+  "zh": "成年人体内有多少块骨头？",
+  "optionsEn": [
+   "256",
+   "186",
+   "206",
+   "226"
+  ],
+  "optionsZh": [
+   "256 块",
+   "186 块",
+   "206 块",
+   "226 块"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-154",
+  "category": "science",
+  "en": "Which organ pumps blood around the body?",
+  "zh": "哪个器官负责把血液泵送到全身？",
+  "optionsEn": [
+   "Kidney",
+   "Lungs",
+   "Liver",
+   "Heart"
+  ],
+  "optionsZh": [
+   "肾脏",
+   "肺",
+   "肝脏",
+   "心脏"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-155",
+  "category": "science",
+  "en": "What is the largest ocean on Earth?",
+  "zh": "地球上最大的海洋是哪一个？",
+  "optionsEn": [
+   "Arctic Ocean",
+   "Pacific Ocean",
+   "Atlantic Ocean",
+   "Indian Ocean"
+  ],
+  "optionsZh": [
+   "北冰洋",
+   "太平洋",
+   "大西洋",
+   "印度洋"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-156",
+  "category": "science",
+  "en": "What is the hardest natural substance on Earth?",
+  "zh": "地球上最硬的天然物质是什么？",
+  "optionsEn": [
+   "Diamond",
+   "Iron",
+   "Quartz",
+   "Gold"
+  ],
+  "optionsZh": [
+   "钻石",
+   "铁",
+   "石英",
+   "黄金"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-157",
+  "category": "science",
+  "en": "Which animal is known as the “ship of the desert”?",
+  "zh": "哪种动物被称为“沙漠之舟”？",
+  "optionsEn": [
+   "Llama",
+   "Camel",
+   "Elephant",
+   "Horse"
+  ],
+  "optionsZh": [
+   "羊驼",
+   "骆驼",
+   "大象",
+   "马"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-158",
+  "category": "science",
+  "en": "How many hearts does an octopus have?",
+  "zh": "章鱼有几颗心脏？",
+  "optionsEn": [
+   "Three",
+   "One",
+   "Four",
+   "Two"
+  ],
+  "optionsZh": [
+   "三颗",
+   "一颗",
+   "四颗",
+   "两颗"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-159",
+  "category": "science",
+  "en": "What force keeps planets in orbit around the Sun?",
+  "zh": "是什么力让行星围绕太阳运行？",
+  "optionsEn": [
+   "Gravity",
+   "Magnetism",
+   "Electricity",
+   "Friction"
+  ],
+  "optionsZh": [
+   "引力",
+   "磁力",
+   "电力",
+   "摩擦力"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-160",
+  "category": "science",
+  "en": "Which vitamin do we get mainly from sunlight?",
+  "zh": "我们主要通过阳光合成哪种维生素？",
+  "optionsEn": [
+   "Vitamin B12",
+   "Vitamin A",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "optionsZh": [
+   "维生素 B12",
+   "维生素 A",
+   "维生素 C",
+   "维生素 D"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-161",
+  "category": "science",
+  "en": "What is the fastest land animal?",
+  "zh": "陆地上跑得最快的动物是什么？",
+  "optionsEn": [
+   "Cheetah",
+   "Gazelle",
+   "Lion",
+   "Horse"
+  ],
+  "optionsZh": [
+   "猎豹",
+   "瞪羚",
+   "狮子",
+   "马"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-162",
+  "category": "science",
+  "en": "What process do plants use to make food from sunlight?",
+  "zh": "植物利用阳光制造养分的过程叫什么？",
+  "optionsEn": [
+   "Digestion",
+   "Photosynthesis",
+   "Evaporation",
+   "Respiration"
+  ],
+  "optionsZh": [
+   "消化作用",
+   "光合作用",
+   "蒸发",
+   "呼吸作用"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-163",
+  "category": "science",
+  "en": "Which blood cells help fight infection?",
+  "zh": "哪种血细胞帮助抵抗感染？",
+  "optionsEn": [
+   "Red blood cells",
+   "White blood cells",
+   "Plasma",
+   "Platelets"
+  ],
+  "optionsZh": [
+   "红细胞",
+   "白细胞",
+   "血浆",
+   "血小板"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-164",
+  "category": "science",
+  "en": "At what temperature does water boil at sea level?",
+  "zh": "在标准海平面气压下，水在多少度沸腾？",
+  "optionsEn": [
+   "90 °C",
+   "100 °C",
+   "110 °C",
+   "120 °C"
+  ],
+  "optionsZh": [
+   "90 °C",
+   "100 °C",
+   "110 °C",
+   "120 °C"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-165",
+  "category": "science",
+  "en": "What is the largest mammal on Earth?",
+  "zh": "地球上最大的哺乳动物是什么？",
+  "optionsEn": [
+   "Elephant",
+   "Blue whale",
+   "Orca",
+   "Giraffe"
+  ],
+  "optionsZh": [
+   "大象",
+   "蓝鲸",
+   "虎鲸",
+   "长颈鹿"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-166",
+  "category": "science",
+  "en": "Which layer of the atmosphere protects us from most UV rays?",
+  "zh": "大气中的哪一层为我们阻挡了大部分紫外线？",
+  "optionsEn": [
+   "Cloud layer",
+   "Troposphere",
+   "Ionosphere",
+   "Ozone layer"
+  ],
+  "optionsZh": [
+   "云层",
+   "对流层",
+   "电离层",
+   "臭氧层"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-167",
+  "category": "science",
+  "en": "What is the main source of energy for most life on Earth?",
+  "zh": "地球上大多数生命的主要能量来源是什么？",
+  "optionsEn": [
+   "Wind",
+   "The Moon",
+   "The Sun",
+   "Volcanoes"
+  ],
+  "optionsZh": [
+   "风",
+   "月亮",
+   "太阳",
+   "火山"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-168",
+  "category": "science",
+  "en": "Which part of a plant absorbs most water?",
+  "zh": "植物主要靠哪个部分吸收水分？",
+  "optionsEn": [
+   "Stem",
+   "Leaves",
+   "Petals",
+   "Roots"
+  ],
+  "optionsZh": [
+   "茎",
+   "叶",
+   "花瓣",
+   "根"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-169",
+  "category": "science",
+  "en": "What is H₂O more commonly known as?",
+  "zh": "H₂O 更常见的名字是什么？",
+  "optionsEn": [
+   "Sugar",
+   "Oxygen",
+   "Salt",
+   "Water"
+  ],
+  "optionsZh": [
+   "糖",
+   "氧气",
+   "盐",
+   "水"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-170",
+  "category": "science",
+  "en": "How many colors are in a rainbow traditionally said to have?",
+  "zh": "传统上认为彩虹有几种颜色？",
+  "optionsEn": [
+   "Eight",
+   "Five",
+   "Six",
+   "Seven"
+  ],
+  "optionsZh": [
+   "八种",
+   "五种",
+   "六种",
+   "七种"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-171",
+  "category": "culture",
+  "en": "Who wrote the play “Romeo and Juliet”?",
+  "zh": "《罗密欧与朱丽叶》是谁写的？",
+  "optionsEn": [
+   "Jane Austen",
+   "Leo Tolstoy",
+   "Charles Dickens",
+   "William Shakespeare"
+  ],
+  "optionsZh": [
+   "简·奥斯汀",
+   "列夫·托尔斯泰",
+   "查尔斯·狄更斯",
+   "威廉·莎士比亚"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-172",
+  "category": "culture",
+  "en": "Which instrument has 88 keys?",
+  "zh": "哪种乐器有 88 个键？",
+  "optionsEn": [
+   "Violin",
+   "Piano",
+   "Flute",
+   "Guitar"
+  ],
+  "optionsZh": [
+   "小提琴",
+   "钢琴",
+   "长笛",
+   "吉他"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-173",
+  "category": "culture",
+  "en": "How many strings does a standard guitar have?",
+  "zh": "一把标准吉他有多少根弦？",
+  "optionsEn": [
+   "Six",
+   "Five",
+   "Four",
+   "Seven"
+  ],
+  "optionsZh": [
+   "六根",
+   "五根",
+   "四根",
+   "七根"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-174",
+  "category": "culture",
+  "en": "Which country invented paper?",
+  "zh": "哪个国家发明了造纸术？",
+  "optionsEn": [
+   "Greece",
+   "China",
+   "Egypt",
+   "India"
+  ],
+  "optionsZh": [
+   "希腊",
+   "中国",
+   "埃及",
+   "印度"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-175",
+  "category": "culture",
+  "en": "Which festival is known as the Spring Festival?",
+  "zh": "哪个节日被称为春节？",
+  "optionsEn": [
+   "Mid-Autumn Festival",
+   "Chinese New Year",
+   "Lantern Festival",
+   "Dragon Boat Festival"
+  ],
+  "optionsZh": [
+   "中秋节",
+   "中国农历新年",
+   "元宵节",
+   "端午节"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-176",
+  "category": "culture",
+  "en": "Which sport uses a shuttlecock?",
+  "zh": "哪项运动使用羽毛球？",
+  "optionsEn": [
+   "Table tennis",
+   "Squash",
+   "Badminton",
+   "Tennis"
+  ],
+  "optionsZh": [
+   "乒乓球",
+   "壁球",
+   "羽毛球",
+   "网球"
+  ],
+  "answer": 2
+ },
+ {
+  "id": "trivia-177",
+  "category": "culture",
+  "en": "How many players are on a soccer team on the field?",
+  "zh": "足球比赛中每队有多少名场上球员？",
+  "optionsEn": [
+   "Ten",
+   "Twelve",
+   "Nine",
+   "Eleven"
+  ],
+  "optionsZh": [
+   "10 人",
+   "12 人",
+   "9 人",
+   "11 人"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-178",
+  "category": "culture",
+  "en": "What is the currency of Japan?",
+  "zh": "日本的货币是什么？",
+  "optionsEn": [
+   "Yen",
+   "Baht",
+   "Won",
+   "Yuan"
+  ],
+  "optionsZh": [
+   "日元",
+   "泰铢",
+   "韩元",
+   "人民币"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-179",
+  "category": "culture",
+  "en": "Who painted the “Mona Lisa”?",
+  "zh": "《蒙娜丽莎》是谁画的？",
+  "optionsEn": [
+   "Vincent van Gogh",
+   "Pablo Picasso",
+   "Claude Monet",
+   "Leonardo da Vinci"
+  ],
+  "optionsZh": [
+   "文森特·梵高",
+   "巴勃罗·毕加索",
+   "克劳德·莫奈",
+   "列奥纳多·达·芬奇"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-180",
+  "category": "culture",
+  "en": "Which language has the most native speakers in the world?",
+  "zh": "按母语人数计算，世界上使用人数最多的语言是什么？",
+  "optionsEn": [
+   "Mandarin Chinese",
+   "Hindi",
+   "English",
+   "Spanish"
+  ],
+  "optionsZh": [
+   "普通话",
+   "印地语",
+   "英语",
+   "西班牙语"
+  ],
+  "answer": 0
+ },
+ {
+  "id": "trivia-181",
+  "category": "culture",
+  "en": "What is the traditional Chinese philosophical concept of harmony called?",
+  "zh": "中国传统文化中代表和谐的理念叫什么？",
+  "optionsEn": [
+   "Speed (sù)",
+   "Strength (lì)",
+   "Silence (jìng)",
+   "Harmony (hé)"
+  ],
+  "optionsZh": [
+   "速",
+   "力",
+   "静",
+   "和"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-182",
+  "category": "culture",
+  "en": "How many days are there in a leap year?",
+  "zh": "闰年有多少天？",
+  "optionsEn": [
+   "364",
+   "366",
+   "365",
+   "367"
+  ],
+  "optionsZh": [
+   "364 天",
+   "366 天",
+   "365 天",
+   "367 天"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-183",
+  "category": "culture",
+  "en": "What do bees make?",
+  "zh": "蜜蜂制造什么？",
+  "optionsEn": [
+   "Silk",
+   "Honey",
+   "Wax only",
+   "Milk"
+  ],
+  "optionsZh": [
+   "丝",
+   "蜂蜜",
+   "只有蜂蜡",
+   "奶"
+  ],
+  "answer": 1
+ },
+ {
+  "id": "trivia-184",
+  "category": "culture",
+  "en": "Which is the largest continent by area?",
+  "zh": "按面积计算，最大的大洲是哪一个？",
+  "optionsEn": [
+   "Europe",
+   "Africa",
+   "North America",
+   "Asia"
+  ],
+  "optionsZh": [
+   "欧洲",
+   "非洲",
+   "北美洲",
+   "亚洲"
+  ],
+  "answer": 3
+ },
+ {
+  "id": "trivia-185",
+  "category": "culture",
+  "en": "What is the tallest mountain above sea level?",
+  "zh": "海拔最高的山峰是哪一座？",
+  "optionsEn": [
+   "Kilimanjaro",
+   "K2",
+   "Mont Blanc",
+   "Mount Everest"
+  ],
+  "optionsZh": [
+   "乞力马扎罗山",
+   "乔戈里峰",
+   "勃朗峰",
+   "珠穆朗玛峰"
+  ],
+  "answer": 3
+ }
+]
