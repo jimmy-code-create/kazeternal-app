@@ -58,30 +58,30 @@ jobs:
       - name: Collect APK
         run: |
           mkdir -p release
-          cp android/app/build/outputs/apk/debug/app-debug.apk release/Kazeternal-v1.0.1.apk
-          ls -lh release/Kazeternal-v1.0.1.apk
+          cp android/app/build/outputs/apk/debug/app-debug.apk release/Kazeternal-v1.0.2.apk
+          ls -lh release/Kazeternal-v1.0.2.apk
 
       - name: Upload workflow artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Kazeternal-v1.0.1-debug-apk
-          path: release/Kazeternal-v1.0.1.apk
+          name: Kazeternal-v1.0.2-debug-apk
+          path: release/Kazeternal-v1.0.2.apk
           if-no-files-found: error
           retention-days: 90
 
-      - name: Attach APK to release v1.0.1
+      - name: Attach APK to release v1.0.2
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.1
-          name: Kazeternal v1.0.1
+          tag_name: v1.0.2
+          name: Kazeternal v1.0.2
           body: |
-            Kazeternal v1.0.1 debug APK, built automatically by GitHub Actions.
+            Kazeternal v1.0.2 debug APK, built automatically by GitHub Actions.
 
-            **Download:** `Kazeternal-v1.0.1.apk` under Assets below.
+            **Download:** `Kazeternal-v1.0.2.apk` under Assets below.
 
             **Install on Android:** open the APK on your phone, allow "Install unknown apps" for your browser or file manager if asked, then tap Install. Android 6.0 or newer is required.
 
             This is a debug-signed build of the Capacitor WebView app. It needs an internet connection to reach Supabase.
-          files: release/Kazeternal-v1.0.1.apk
+          files: release/Kazeternal-v1.0.2.apk
           fail_on_unmatched_files: true
           make_latest: true
