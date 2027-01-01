@@ -1,4 +1,5 @@
 import { supabase } from '../lib/supabase';
+import { visibleMessages } from '../lib/chatHelpers';
 import type {
   Conversation, ConversationMember, ConversationMemberWithProfile, ConversationPin, ConversationSummary,
   Message, MessageReaction, Poll, PollOption, PollVote, Profile,
@@ -23,12 +24,16 @@ export async function fetchConversationSummaries(userId: string): Promise<Conver
   if (memberships.length === 0) return [];
   const ids = memberships.map((m) => m.conversation_id);
 
-  const [{ data: convData, error: cErr }, { data: memberData, error: cmErr }] = await Promise.all([
+  const [{ data: convData, error: cErr }, { data: memberData, error: cmErr }, { data: hiddenData, error: hiddenErr }] = await Promise.all([
     supabase.from('conversations').select('*').in('id', ids).order('updated_at', { ascending: false }),
     supabase.from('conversation_members').select('*, profile:profiles(*)').in('conversation_id', ids),
+    supabase.from('message_deletions').select('message_id').eq('user_id', userId),
   ]);
   if (cErr) throw cErr;
   if (cmErr) throw cmErr;
+  if (hiddenErr) throw hiddenErr;
+  const hiddenIds = new Set((hiddenData ?? []).map((row) => String(row.message_id)));
+  const hiddenList = Array.from(hiddenIds);
   const conversations = (convData ?? []) as Conversation[];
   const members = (memberData ?? []) as unknown as ConversationMemberWithProfile[];
   const memberByConv = new Map<string, ConversationMemberWithProfile[]>();
@@ -42,10 +47,17 @@ export async function fetchConversationSummaries(userId: string): Promise<Conver
   const summaries = await Promise.all(conversations.map(async (conv) => {
     const myMembership = myByConv.get(conv.id) as ConversationMember;
     const convMembers = memberByConv.get(conv.id) ?? [];
+    let lastQuery = supabase.from('messages').select('*').eq('conversation_id', conv.id);
+    let unreadQuery = supabase.from('messages').select('id', { count: 'exact', head: true })
+      .eq('conversation_id', conv.id).neq('sender_id', userId).is('deleted_at', null).gt('created_at', myMembership.last_read_at);
+    if (hiddenList.length > 0) {
+      const notIn = `(${hiddenList.join(',')})`;
+      lastQuery = lastQuery.not('id', 'in', notIn);
+      unreadQuery = unreadQuery.not('id', 'in', notIn);
+    }
     const [{ data: lastData }, { count }] = await Promise.all([
-      supabase.from('messages').select('*').eq('conversation_id', conv.id).order('created_at', { ascending: false }).limit(1),
-      supabase.from('messages').select('id', { count: 'exact', head: true })
-        .eq('conversation_id', conv.id).neq('sender_id', userId).is('deleted_at', null).gt('created_at', myMembership.last_read_at),
+      lastQuery.order('created_at', { ascending: false }).limit(1),
+      unreadQuery,
     ]);
     const lastMessage = ((lastData ?? [])[0] as Message | undefined) ?? null;
     const otherMember = conv.kind === 'direct' ? convMembers.find((m) => m.user_id !== userId) : undefined;
@@ -72,15 +84,18 @@ export async function fetchChatRoom(conversationId: string, userId: string): Pro
   if (cErr) throw cErr;
   if (!conv) throw new Error('Conversation not found');
 
-  const [{ data: members, error: mErr }, { data: msgData, error: msgErr }, { data: pins }, { data: polls }] = await Promise.all([
+  const [{ data: members, error: mErr }, { data: msgData, error: msgErr }, { data: pins }, { data: polls }, { data: hiddenData, error: hiddenErr }] = await Promise.all([
     supabase.from('conversation_members').select('*, profile:profiles(*)').eq('conversation_id', conversationId),
     supabase.from('messages').select('*').eq('conversation_id', conversationId).order('created_at', { ascending: false }).limit(200),
     supabase.from('conversation_pins').select('*').eq('conversation_id', conversationId).order('created_at', { ascending: false }),
     supabase.from('polls').select('*').eq('conversation_id', conversationId).order('created_at', { ascending: true }),
+    supabase.from('message_deletions').select('message_id').eq('user_id', userId),
   ]);
   if (mErr) throw mErr;
   if (msgErr) throw msgErr;
-  const messages = ((msgData ?? []) as Message[]).slice().reverse();
+  if (hiddenErr) throw hiddenErr;
+  const hiddenIds = new Set((hiddenData ?? []).map((row) => String(row.message_id)));
+  const messages = visibleMessages(((msgData ?? []) as Message[]).slice().reverse(), hiddenIds);
   const messageIds = messages.map((m) => m.id);
   const pollIds = ((polls ?? []) as Poll[]).map((p) => p.id);
   let reactions: MessageReaction[] = [];
@@ -106,7 +121,7 @@ export async function fetchChatRoom(conversationId: string, userId: string): Pro
     members: memberList,
     messages,
     reactions,
-    pins: (pins ?? []) as ConversationPin[],
+    pins: ((pins ?? []) as ConversationPin[]).filter((pin) => !hiddenIds.has(pin.message_id)),
     polls: (polls ?? []) as Poll[],
     pollOptions,
     pollVotes,
@@ -150,6 +165,11 @@ export async function updateMessageBody(messageId: string, body: string): Promis
 export async function softDeleteMessage(messageId: string): Promise<void> {
   const { error } = await supabase.from('messages').update({ deleted_at: new Date().toISOString(), body: '', attachment_url: null, metadata: {} }).eq('id', messageId);
   if (error) throw error;
+}
+
+export async function deleteMessageForMe(messageId: string, userId: string): Promise<void> {
+  const { error } = await supabase.from('message_deletions').insert({ message_id: messageId, user_id: userId });
+  if (error && error.code !== '23505') throw error;
 }
 
 export async function toggleReaction(messageId: string, userId: string, emoji: string, has: boolean): Promise<void> {

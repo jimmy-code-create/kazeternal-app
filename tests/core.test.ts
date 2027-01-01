@@ -5,13 +5,49 @@ import { isAnniversaryDateValid, needsOnboarding } from '../src/lib/onboarding.t
 import { CATALOG, GAMES, gameTitle, gameTagline } from '../src/features/games/catalog.ts';
 import { avatarTone, clamp, getErrorMessage, graphemeCount, initials } from '../src/lib/utils.ts';
 import { MIN_PASSWORD_LENGTH, authCopy, classifyAuthError, resolveAuthError } from '../src/lib/authErrors.ts';
+import { imageBox, scaledDimensions } from '../src/lib/image.ts';
+import { canDeleteForEveryone, copyTextForMessage, visibleMessages } from '../src/lib/chatHelpers.ts';
 
-test('app version is bumped to 1.0.1 with versionCode 2', () => {
+test('app version is bumped to 1.0.2 with versionCode 3', () => {
   const pkg = JSON.parse(readFileSync('package.json', 'utf8')) as { version: string };
-  assert.equal(pkg.version, '1.0.1');
+  assert.equal(pkg.version, '1.0.2');
   const gradle = readFileSync('android/app/build.gradle', 'utf8');
-  assert.match(gradle, /versionCode\s+2\b/);
-  assert.match(gradle, /versionName\s+"1\.0\.1"/);
+  assert.match(gradle, /versionCode\s+3\b/);
+  assert.match(gradle, /versionName\s+"1\.0\.2"/);
+});
+
+test('photo helpers downscale large images and size placeholders without layout jump', () => {
+  assert.deepEqual(scaledDimensions(4000, 3000), { width: 1600, height: 1200 });
+  assert.deepEqual(scaledDimensions(3000, 4000), { width: 1200, height: 1600 });
+  assert.deepEqual(scaledDimensions(1200, 900), { width: 1200, height: 900 });
+  assert.deepEqual(scaledDimensions(0, 0), { width: 1, height: 1 });
+
+  const landscape = imageBox(1600, 1200);
+  assert.equal(landscape.width, 280);
+  assert.equal(landscape.height, 210);
+  assert.equal(landscape.aspectRatio, '280 / 210');
+
+  const portrait = imageBox(1200, 1600);
+  assert.equal(portrait.width, 255);
+  assert.equal(portrait.height, 340);
+
+  const fallback = imageBox(0, 0);
+  assert.equal(fallback.aspectRatio, '280 / 210');
+});
+
+test('message actions only show delete for everyone to the sender and copy useful text', () => {
+  assert.equal(canDeleteForEveryone({ sender_id: 'me', deleted_at: null }, 'me'), true);
+  assert.equal(canDeleteForEveryone({ sender_id: 'other', deleted_at: null }, 'me'), false);
+  assert.equal(canDeleteForEveryone({ sender_id: 'me', deleted_at: '2027-01-01' }, 'me'), false);
+  assert.equal(canDeleteForEveryone({ sender_id: 'me', deleted_at: null }, null), false);
+
+  assert.equal(copyTextForMessage({ kind: 'text', body: 'hello', attachment_url: null, deleted_at: null }), 'hello');
+  assert.equal(copyTextForMessage({ kind: 'image', body: '', attachment_url: 'https://example.test/photo.jpg', deleted_at: null }), 'https://example.test/photo.jpg');
+  assert.equal(copyTextForMessage({ kind: 'text', body: '', attachment_url: null, deleted_at: null }), '');
+  assert.equal(copyTextForMessage({ kind: 'text', body: 'gone', attachment_url: null, deleted_at: '2027-01-01' }), '');
+
+  assert.deepEqual(visibleMessages([{ id: 'a' }, { id: 'b' }], new Set(['b'])), [{ id: 'a' }]);
+  assert.deepEqual(visibleMessages([{ id: 'a' }], new Set()), [{ id: 'a' }]);
 });
 
 test('onboarding is gated on a missing anniversary date and validates dates', () => {

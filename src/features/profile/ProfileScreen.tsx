@@ -152,7 +152,7 @@ export function ProfileScreen() {
         <Button variant="ghost" icon={<LogOut size={17} />} onClick={() => setConfirmSignOut(true)} className="signout-btn">{t('auth.signOut')}</Button>
         <div className="profile-brand-foot">
           <Brand size="sm" tagline />
-          <span className="small faint">Kazeternal · v1.0.1</span>
+          <span className="small faint">Kazeternal · v1.0.2</span>
         </div>
       </div>
 

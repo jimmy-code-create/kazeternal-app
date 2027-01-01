@@ -124,7 +124,7 @@ export function AppShell() {
             <NavLink key={to} to={to} end={end} className={({ isActive }) => cn('side-link', isActive && 'is-active')}>
               <Icon size={19} strokeWidth={1.9} />
               <span>{label}</span>
-              {count > 0 && <span className="nav-count">{count > 99 ? '99+' : count}</span>}
+              {to === '/chats' ? (unread > 0 && <span className="nav-unread-dot" aria-hidden="true" />) : count > 0 && <span className="nav-count">{count > 99 ? '99+' : count}</span>}
             </NavLink>
           ))}
         </nav>
@@ -170,7 +170,7 @@ export function AppShell() {
           <NavLink key={to} to={to} end={end} className={({ isActive }) => cn('bottom-link', isActive && 'is-active')}>
             <Icon size={21} strokeWidth={1.9} />
             <span>{label}</span>
-            {count > 0 && <span className="nav-count">{count > 99 ? '99+' : count}</span>}
+            {to === '/chats' ? (unread > 0 && <span className="nav-unread-dot" aria-hidden="true" />) : count > 0 && <span className="nav-count">{count > 99 ? '99+' : count}</span>}
           </NavLink>
         ))}
       </nav>

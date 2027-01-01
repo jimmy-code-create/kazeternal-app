@@ -1,17 +1,18 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import {
-  Archive, ArchiveRestore, BarChart3, BellOff, BellRing, Check, CheckCheck, ChevronDown, Clapperboard, Copy, Download,
+  Archive, ArchiveRestore, BarChart3, BellOff, BellRing, Camera as CameraIcon, Check, CheckCheck, ChevronDown, Clapperboard, Copy, Download,
   FileText, Film, Flag, Image as ImageIcon, Info, Megaphone, MessageCircle, Mic, MoreHorizontal, Paperclip, Pencil,
   Pin, Plus, Reply, Search, Send, Settings, Smile, Sparkles, Sticker, Trash2, Users, X,
 } from 'lucide-react';
+import { Camera as CapacitorCamera, CameraResultType, CameraSource } from '@capacitor/camera';
 import {
   Avatar, Badge, Button, ConfirmDialog, EmptyState, ErrorState, IconButton, Input, Lightbox, Modal, PageLoader, Spinner,
 } from '../../components/ui';
 import CircleSettingsModal, { PinListModal, PollModal } from './ChatModals';
 import { ReportModal } from '../moderation/ReportModal';
-import { supabase, uniqueChannel } from '../../lib/supabase';
+import { isNative, supabase, uniqueChannel } from '../../lib/supabase';
 import { useAuthStore } from '../../stores/auth';
 import { usePresenceMap } from '../../hooks/useChat';
 import { useT, LANGUAGES } from '../../i18n';
@@ -20,11 +21,13 @@ import {
   clockTime, cn, copyToClipboard, dayLabel, getErrorMessage, isOnline,
 } from '../../lib/utils';
 import { formatBytes, uploadMedia } from '../../lib/upload';
+import { imageBox, prepareImage } from '../../lib/image';
+import { canDeleteForEveryone, copyTextForMessage } from '../../lib/chatHelpers';
 import {
-  fetchChatRoom, markConversationRead, pinMessage, saveDraft, searchProfiles, sendMessageRecord, softDeleteMessage,
+  deleteMessageForMe, fetchChatRoom, markConversationRead, pinMessage, saveDraft, searchProfiles, sendMessageRecord, softDeleteMessage,
   toggleReaction, unpinMessage, updateMessageBody, type ChatRoomData,
 } from '../../services/chat';
-import type { ConversationMember, Message, MessageReaction, Poll, PollOption } from '../../types';
+import type { ConversationMember, ConversationSummary, Message, MessageReaction, Poll, PollOption } from '../../types';
 
 const REACTION_SET = ['❤️', '😂', '🥹', '👍', '✨', '🔥'];
 const EMOJIS = ['😀', '😂', '🥹', '😊', '😍', '😘', '🤗', '🤔', '😅', '😭', '😴', '🥳', '😎', '🫶', '👏', '🙏', '💪', '✨', '🌙', '🌊', '🍃', '🌸', '☕', '🍜', '🎵', '❤️', '💜', '🔥', '🎉', '🌧️', '☀️', '🌷', '🫧', '🐱', '🐶', '📚', '✈️', '🏡', '💌', '⭐'];
@@ -66,6 +69,34 @@ async function functionError(error: unknown): Promise<string> {
 
 function formatRec(sec: number): string {
   return `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
+}
+
+function ChatImage({ src, alt, width, height, onOpen }: {
+  src: string; alt: string; width: number; height: number; onOpen: () => void;
+}) {
+  const [loaded, setLoaded] = useState(false);
+  useEffect(() => { setLoaded(false); }, [src]);
+  const box = imageBox(width, height);
+  return (
+    <button
+      type="button"
+      className={cn('media-button', loaded && 'is-loaded')}
+      style={{ width: box.width, maxWidth: '100%', aspectRatio: box.aspectRatio }}
+      aria-label={alt}
+      onClick={(e) => { e.stopPropagation(); onOpen(); }}
+    >
+      {!loaded && <span className="media-placeholder" aria-hidden="true" />}
+      <img
+        src={src}
+        alt={alt}
+        loading="lazy"
+        draggable={false}
+        onLoad={() => setLoaded(true)}
+        onError={() => setLoaded(true)}
+        onDragStart={(e) => e.preventDefault()}
+      />
+    </button>
+  );
 }
 
 export function ChatRoomPage() {
@@ -113,7 +144,7 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
   const [circleOpen, setCircleOpen] = useState(false);
   const [pollOpen, setPollOpen] = useState(false);
   const [reportMsg, setReportMsg] = useState<Message | null>(null);
-  const [lightbox, setLightbox] = useState<string | null>(null);
+  const [lightbox, setLightbox] = useState<{ url: string; width?: number; height?: number; alt?: string } | null>(null);
   const [highlightId, setHighlightId] = useState<string | null>(null);
   const [translations, setTranslations] = useState<Record<string, { text: string; target: string; same?: boolean }>>({});
   const [showOriginal, setShowOriginal] = useState<Record<string, boolean>>({});
@@ -133,7 +164,11 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
   const lastTypingSent = useRef(0);
   const draftLoaded = useRef(false);
   const imageInput = useRef<HTMLInputElement>(null);
+  const cameraInput = useRef<HTMLInputElement>(null);
   const videoInput = useRef<HTMLInputElement>(null);
+  const pressTimer = useRef<number | null>(null);
+  const pressStart = useRef<{ x: number; y: number } | null>(null);
+  const suppressClick = useRef(false);
   const fileInput = useRef<HTMLInputElement>(null);
   const recorderRef = useRef<MediaRecorder | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
@@ -164,8 +199,16 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
         ...prev,
         members: prev.members.map((m) => m.user_id === uid ? { ...m, last_read_at: now, receipt_at: showReceipt ? now : m.receipt_at } : m),
       } : prev);
+      qc.setQueryData<ConversationSummary[]>(['conversations', uid], (list) => list?.map((c) => (
+        c.id === conversationId ? {
+          ...c,
+          unread: 0,
+          myMembership: { ...c.myMembership, last_read_at: now, ...(showReceipt ? { receipt_at: now } : {}) },
+        } : c
+      )));
+      void qc.invalidateQueries({ queryKey: ['conversations', uid] });
     } catch { /* offline: read marker will catch up next time */ }
-  }, [conversationId, uid, showReceipt]);
+  }, [conversationId, uid, showReceipt, qc]);
 
   // Initial read marker + read on visibility
   useEffect(() => {
@@ -391,7 +434,69 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
     if (ok) setText('');
   };
 
-  const pickFile = async (kind: 'image' | 'video' | 'file', file: File | undefined) => {
+  const uploadPhotoBlob = async (blob: Blob, originalName: string) => {
+    if (!uid) return;
+    setAttachOpen(false); setUploading(true); setSendError('');
+    try {
+      const prepared = await prepareImage(blob);
+      const ext = prepared.mime === 'image/png' ? 'png' : prepared.mime === 'image/webp' ? 'webp' : 'jpg';
+      const filename = `photo-${Date.now()}.${ext}`;
+      const url = await uploadMedia(prepared.blob, uid, 'photos', filename);
+      const ok = await sendContent({
+        kind: 'image', body: '', attachment_url: url,
+        metadata: {
+          name: filename, originalName, size: prepared.blob.size, mime: prepared.mime,
+          width: prepared.width, height: prepared.height,
+        },
+      });
+      if (!ok) setSendError(t('errors.message'));
+    } catch (err) {
+      const msg = getErrorMessage(err, t('errors.upload'));
+      toast(msg, 'error');
+      setSendError(msg);
+    } finally { setUploading(false); }
+  };
+
+  const pickPhotoFile = async (file: File | undefined) => {
+    if (!file || !uid) return;
+    if (!file.type.startsWith('image/')) { toast(t('chats.photoUnreadable'), 'error'); return; }
+    await uploadPhotoBlob(file, file.name);
+  };
+
+  const pickNativePhoto = async (source: 'camera' | 'gallery') => {
+    if (!uid) return;
+    try {
+      const photo = await CapacitorCamera.getPhoto({
+        source: source === 'camera' ? CameraSource.Camera : CameraSource.Photos,
+        resultType: CameraResultType.Uri,
+        quality: 90,
+        allowEditing: false,
+        correctOrientation: true,
+      });
+      if (!photo.webPath) return;
+      const res = await fetch(photo.webPath);
+      const blob = await res.blob();
+      await uploadPhotoBlob(blob, photo.format ? `photo.${photo.format}` : 'photo.jpg');
+    } catch (err) {
+      const detail = String((err as Error)?.message || err || '');
+      if (/cancel/i.test(detail)) return;
+      toast(source === 'camera' ? t('chats.cameraDenied') : getErrorMessage(err, t('errors.upload')), 'error');
+    }
+  };
+
+  const openCamera = () => {
+    setPanel(null); setAttachOpen(false);
+    if (isNative) void pickNativePhoto('camera');
+    else cameraInput.current?.click();
+  };
+
+  const openGallery = () => {
+    setPanel(null); setAttachOpen(false);
+    if (isNative) void pickNativePhoto('gallery');
+    else imageInput.current?.click();
+  };
+
+  const pickFile = async (kind: 'video' | 'file', file: File | undefined) => {
     if (!file || !uid) return;
     setAttachOpen(false); setUploading(true); setSendError('');
     try {
@@ -493,6 +598,76 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
     } catch (err) { toast(getErrorMessage(err, t('errors.generic')), 'error'); }
     finally { setDeleting(false); }
   };
+
+  const copyMessage = async (m: Message) => {
+    const value = copyTextForMessage(m);
+    if (!value) return;
+    const ok = await copyToClipboard(value);
+    toast(ok ? t('toast.copied') : t('errors.generic'), ok ? 'success' : 'error');
+    setMenuMsg(null);
+  };
+
+  const beginReply = (m: Message) => {
+    setReplyTo(m); setEditing(null); setMenuMsg(null); setPanel(null);
+    window.setTimeout(() => inputRef.current?.focus(), 50);
+  };
+
+  const deleteForMe = async (m: Message) => {
+    setMenuMsg(null);
+    try {
+      await deleteMessageForMe(m.id, uid);
+      setRoom((prev) => prev ? {
+        ...prev,
+        messages: prev.messages.filter((x) => x.id !== m.id),
+        reactions: prev.reactions.filter((r) => r.message_id !== m.id),
+        pins: prev.pins.filter((p) => p.message_id !== m.id),
+      } : prev);
+      if (replyTo?.id === m.id) setReplyTo(null);
+      toast(t('toast.messageHidden'));
+      void qc.invalidateQueries({ queryKey: ['conversations', uid] });
+    } catch (err) { toast(getErrorMessage(err, t('errors.generic')), 'error'); }
+  };
+
+  const clearPress = () => {
+    if (pressTimer.current) { window.clearTimeout(pressTimer.current); pressTimer.current = null; }
+    pressStart.current = null;
+  };
+
+  const startPress = (m: Message, e: ReactPointerEvent<HTMLDivElement>) => {
+    if (m.deleted_at) return;
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    const target = e.target as HTMLElement;
+    if (target.closest('button.msg-more, button.reply-preview, .reaction-chip, .reaction-add, audio, video, a')) return;
+    clearPress();
+    pressStart.current = { x: e.clientX, y: e.clientY };
+    pressTimer.current = window.setTimeout(() => {
+      pressTimer.current = null;
+      pressStart.current = null;
+      suppressClick.current = true;
+      setMenuMsg(m);
+      window.setTimeout(() => { suppressClick.current = false; }, 600);
+    }, 480);
+  };
+
+  const movePress = (e: ReactPointerEvent<HTMLDivElement>) => {
+    if (!pressStart.current) return;
+    if (Math.hypot(e.clientX - pressStart.current.x, e.clientY - pressStart.current.y) > 10) clearPress();
+  };
+
+  const bindPress = (m: Message) => ({
+    onPointerDown: (e: ReactPointerEvent<HTMLDivElement>) => startPress(m, e),
+    onPointerMove: movePress,
+    onPointerUp: clearPress,
+    onPointerCancel: clearPress,
+    onPointerLeave: clearPress,
+    onContextMenu: (e: ReactMouseEvent<HTMLDivElement>) => {
+      if (m.deleted_at) return;
+      const target = e.target as HTMLElement;
+      if (target.closest('button.msg-more, button.reply-preview, .reaction-chip, .reaction-add, audio, video, a')) return;
+      e.preventDefault();
+      setMenuMsg(m);
+    },
+  });
 
   const startEdit = (m: Message) => {
     setEditing(m); setText(m.body); setReplyTo(null); setMenuMsg(null); setPanel(null);
@@ -697,7 +872,7 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
               return (
                 <div key={m.id}>
                   {showDay && <div className="day-divider"><span>{dayLabel(m.created_at, lang)}</span></div>}
-                  <div id={`msg-${m.id}`} className={cn('msg-row', isMe ? 'me' : 'them', highlightId === m.id && 'is-highlighted')}>
+                  <div id={`msg-${m.id}`} className={cn('msg-row', isMe ? 'me' : 'them', highlightId === m.id && 'is-highlighted')} {...bindPress(m)}>
                     {!isMe && isGroup && <span className="msg-avatar-slot">{showAuthor && sender ? <Avatar name={sender.display_name} src={sender.avatar_url} size={28} /> : null}</span>}
                     <div className="msg-col poll-col">
                       {showAuthor && <span className="msg-author">{sender?.display_name}</span>}
@@ -737,7 +912,7 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
                 {m.deleted_at ? (
                   <div id={`msg-${m.id}`} className="msg-deleted"><Trash2 size={12} /> {t('chats.deleted')}</div>
                 ) : (
-                  <div id={`msg-${m.id}`} className={cn('msg-row', isMe ? 'me' : 'them', highlightId === m.id && 'is-highlighted')}>
+                  <div id={`msg-${m.id}`} className={cn('msg-row', isMe ? 'me' : 'them', highlightId === m.id && 'is-highlighted')} {...bindPress(m)}>
                     {!isMe && isGroup && <span className="msg-avatar-slot">{showAuthor && sender ? <Avatar name={sender.display_name} src={sender.avatar_url} size={28} /> : null}</span>}
                     <div className="msg-col">
                       {showAuthor && <span className="msg-author">{sender?.display_name}</span>}
@@ -765,7 +940,21 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
                         })()}
                         {m.kind === 'image' && m.attachment_url && (
                           <>
-                            <button type="button" className="media-button" onClick={() => setLightbox(m.attachment_url)}><img src={m.attachment_url} alt={String(m.metadata?.name || t('chats.photo'))} loading="lazy" /></button>
+                            <ChatImage
+                              src={m.attachment_url}
+                              alt={String(m.metadata?.name || t('chats.photo'))}
+                              width={Number(m.metadata?.width) || 0}
+                              height={Number(m.metadata?.height) || 0}
+                              onOpen={() => {
+                                if (suppressClick.current) return;
+                                setLightbox({
+                                  url: m.attachment_url as string,
+                                  width: Number(m.metadata?.width) || undefined,
+                                  height: Number(m.metadata?.height) || undefined,
+                                  alt: String(m.metadata?.name || t('chats.photo')),
+                                });
+                              }}
+                            />
                             {m.body && <p className="msg-text">{m.body}</p>}
                           </>
                         )}
@@ -844,7 +1033,7 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
           )}
           {attachOpen && (
             <div className="attach-row">
-              <button type="button" onClick={() => imageInput.current?.click()}><span className="attach-ic attach-lavender"><ImageIcon size={18} /></span><span>{t('chats.photo')}</span></button>
+              <button type="button" onClick={() => { setAttachOpen(false); openGallery(); }}><span className="attach-ic attach-lavender"><ImageIcon size={18} /></span><span>{t('chats.photo')}</span></button>
               <button type="button" onClick={() => videoInput.current?.click()}><span className="attach-ic attach-sky"><Film size={18} /></span><span>{t('chats.video')}</span></button>
               <button type="button" onClick={() => fileInput.current?.click()}><span className="attach-ic attach-mint"><Paperclip size={18} /></span><span>{t('chats.file')}</span></button>
               {isGroup && <button type="button" onClick={() => { setAttachOpen(false); setPollOpen(true); }}><span className="attach-ic attach-peach"><BarChart3 size={18} /></span><span>{t('chats.poll')}</span></button>}
@@ -870,6 +1059,8 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
           ) : (
             <div className="composer">
               <IconButton label={t('common.more')} onClick={() => { setAttachOpen((v) => !v); setPanel(null); }} className={cn(attachOpen && 'is-active')}><Plus size={21} /></IconButton>
+              <IconButton label={t('chats.camera')} onClick={openCamera} className="composer-photo"><CameraIcon size={20} /></IconButton>
+              <IconButton label={t('chats.gallery')} onClick={openGallery} className="composer-photo"><ImageIcon size={20} /></IconButton>
               <div className="composer-box">
                 <textarea
                   ref={inputRef}
@@ -902,7 +1093,8 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
           )}
           {uploading && <div className="uploading-note"><Spinner size={13} /> {t('common.uploading')}</div>}
 
-          <input ref={imageInput} type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden onChange={(e) => { void pickFile('image', e.target.files?.[0]); e.target.value = ''; }} />
+          <input ref={imageInput} type="file" accept="image/*" hidden onChange={(e) => { void pickPhotoFile(e.target.files?.[0]); e.target.value = ''; }} />
+          <input ref={cameraInput} type="file" accept="image/*" capture="environment" hidden onChange={(e) => { void pickPhotoFile(e.target.files?.[0]); e.target.value = ''; }} />
           <input ref={videoInput} type="file" accept="video/mp4,video/webm" hidden onChange={(e) => { void pickFile('video', e.target.files?.[0]); e.target.value = ''; }} />
           <input ref={fileInput} type="file" hidden onChange={(e) => { void pickFile('file', e.target.files?.[0]); e.target.value = ''; }} />
         </div>
@@ -919,12 +1111,13 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
               })}
             </div>
             <div className="menu-list">
-              <button type="button" className="menu-item" onClick={() => { setReplyTo(menuMsg); setEditing(null); setMenuMsg(null); inputRef.current?.focus(); }}><span className="menu-icon"><Reply size={17} /></span><span className="grow"><b>{t('chats.reply')}</b></span></button>
+              <button type="button" className="menu-item" onClick={() => void copyMessage(menuMsg)}><span className="menu-icon"><Copy size={17} /></span><span className="grow"><b>{t('common.copy')}</b></span></button>
+              <button type="button" className="menu-item has-border" onClick={() => beginReply(menuMsg)}><span className="menu-icon"><Reply size={17} /></span><span className="grow"><b>{t('chats.reply')}</b></span></button>
+              <button type="button" className="menu-item has-border menu-danger" onClick={() => void deleteForMe(menuMsg)}><span className="menu-icon menu-icon-danger"><Trash2 size={17} /></span><span className="grow"><b>{t('chats.deleteForMe')}</b></span></button>
+              {canDeleteForEveryone(menuMsg, uid) && <button type="button" className="menu-item has-border menu-danger" onClick={() => { setDeleteTarget(menuMsg); setMenuMsg(null); }}><span className="menu-icon menu-icon-danger"><Trash2 size={17} /></span><span className="grow"><b>{t('chats.deleteForEveryone')}</b></span></button>}
               {menuMsg.kind === 'text' && menuMsg.body && <button type="button" className="menu-item has-border" disabled={Boolean(translating[menuMsg.id])} onClick={() => void translate(menuMsg)}><span className="menu-icon"><Sparkles size={17} /></span><span className="grow"><b>{translating[menuMsg.id] ? t('chats.translating') : t('chats.translate')}</b><small>{langNative}</small></span></button>}
-              {menuMsg.kind === 'text' && menuMsg.body && <button type="button" className="menu-item has-border" onClick={() => { void copyToClipboard(menuMsg.body).then((ok) => toast(ok ? t('toast.copied') : t('errors.generic'), ok ? 'success' : 'error')); setMenuMsg(null); }}><span className="menu-icon"><Copy size={17} /></span><span className="grow"><b>{t('common.copy')}</b></span></button>}
               <button type="button" className="menu-item has-border" onClick={() => { if (room.pins.some((p) => p.message_id === menuMsg.id)) { void doUnpin(menuMsg.id); setMenuMsg(null); } else void doPin(menuMsg); }}><span className="menu-icon"><Pin size={17} /></span><span className="grow"><b>{room.pins.some((p) => p.message_id === menuMsg.id) ? t('chats.unpin') : t('chats.pin')}</b></span></button>
               {menuMsg.sender_id === uid && menuMsg.kind === 'text' && <button type="button" className="menu-item has-border" onClick={() => startEdit(menuMsg)}><span className="menu-icon"><Pencil size={17} /></span><span className="grow"><b>{t('chats.editMessage')}</b></span></button>}
-              {menuMsg.sender_id === uid && <button type="button" className="menu-item has-border menu-danger" onClick={() => { setDeleteTarget(menuMsg); setMenuMsg(null); }}><span className="menu-icon menu-icon-danger"><Trash2 size={17} /></span><span className="grow"><b>{t('chats.deleteMessage')}</b></span></button>}
               {menuMsg.sender_id !== uid && <button type="button" className="menu-item has-border menu-danger" onClick={() => { setReportMsg(menuMsg); setMenuMsg(null); }}><span className="menu-icon menu-icon-danger"><Flag size={17} /></span><span className="grow"><b>{t('common.report')}</b></span></button>}
             </div>
           </div>
@@ -942,12 +1135,12 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
         </div>
       </Modal>
 
-      <ConfirmDialog open={Boolean(deleteTarget)} onClose={() => setDeleteTarget(null)} onConfirm={() => void doDelete()} title={t('chats.deleteMessage')} body={t('chats.deleteConfirm')} confirmLabel={t('common.delete')} cancelLabel={t('common.cancel')} danger loading={deleting} />
+      <ConfirmDialog open={Boolean(deleteTarget)} onClose={() => setDeleteTarget(null)} onConfirm={() => void doDelete()} title={t('chats.deleteForEveryone')} body={t('chats.deleteForEveryoneConfirm')} confirmLabel={t('common.delete')} cancelLabel={t('common.cancel')} danger loading={deleting} />
       <PinListModal open={pinnedOpen} onClose={() => setPinnedOpen(false)} pins={room.pins} messages={messages} onJump={jumpTo} onUnpin={(id) => void doUnpin(id)} />
       <PollModal open={pollOpen} onClose={() => setPollOpen(false)} conversationId={conversationId} onCreated={() => { void qc.invalidateQueries({ queryKey: ['chat', conversationId, uid] }); }} />
       {isGroup && <CircleSettingsModal open={circleOpen} onClose={() => setCircleOpen(false)} room={room} onChanged={() => { void roomQuery.refetch(); }} onLeft={() => navigate('/chats', { replace: true })} />}
       <ReportModal open={Boolean(reportMsg)} onClose={() => setReportMsg(null)} reportedUserId={reportMsg?.sender_id} conversationId={conversationId} messageId={reportMsg?.id} name={members.find((m) => m.user_id === reportMsg?.sender_id)?.profile.display_name} />
-      <Lightbox src={lightbox} onClose={() => setLightbox(null)} />
+      <Lightbox src={lightbox?.url ?? null} onClose={() => setLightbox(null)} alt={lightbox?.alt} closeLabel={t('chats.closeImage')} />
     </div>
   );
 }

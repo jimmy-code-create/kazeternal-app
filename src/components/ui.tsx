@@ -3,9 +3,10 @@ import {
   type InputHTMLAttributes,
   type ReactNode,
   type TextareaHTMLAttributes,
-  type SelectHTMLAttributes,
+  type   SelectHTMLAttributes,
   useEffect,
   useRef,
+  useState,
 } from 'react';
 import { createPortal } from 'react-dom';
 import { AlertCircle, Check, LoaderCircle, X } from 'lucide-react';
@@ -312,18 +313,137 @@ export function ToastHost() {
 }
 
 /* ---------- Image preview ---------- */
-export function Lightbox({ src, onClose, alt }: { src: string | null; onClose: () => void; alt?: string }) {
+export function Lightbox({ src, onClose, alt, closeLabel = 'Close image' }: { src: string | null; onClose: () => void; alt?: string; closeLabel?: string }) {
+  const [loaded, setLoaded] = useState(false);
+  const [scale, setScale] = useState(1);
+  const [offset, setOffset] = useState({ x: 0, y: 0 });
+  const [dragging, setDragging] = useState(false);
+  const pointers = useRef<Map<number, { x: number; y: number }>>(new Map());
+  const pinch = useRef<{ dist: number; scale: number } | null>(null);
+  const dragStart = useRef<{ x: number; y: number; ox: number; oy: number } | null>(null);
+
+  const clearGesture = () => {
+    pointers.current.clear();
+    pinch.current = null;
+    dragStart.current = null;
+    setDragging(false);
+    setScale(1);
+    setOffset({ x: 0, y: 0 });
+  };
+
+  useEffect(() => {
+    setLoaded(false);
+    clearGesture();
+  }, [src]);
+
   useEffect(() => {
     if (!src) return;
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = prevOverflow;
+    };
   }, [src, onClose]);
+
   if (!src) return null;
+
+  const distance = (a: { x: number; y: number }, b: { x: number; y: number }) => Math.hypot(a.x - b.x, a.y - b.y);
+
+  const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    try { e.currentTarget.setPointerCapture(e.pointerId); } catch { /* synthetic pointers have no capture */ }
+    pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pointers.current.size === 2) {
+      const [a, b] = Array.from(pointers.current.values());
+      pinch.current = { dist: Math.max(1, distance(a, b)), scale };
+      dragStart.current = null;
+      setDragging(true);
+    } else if (pointers.current.size === 1) {
+      dragStart.current = { x: e.clientX, y: e.clientY, ox: offset.x, oy: offset.y };
+      setDragging(true);
+    }
+  };
+
+  const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (!pointers.current.has(e.pointerId)) return;
+    pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pointers.current.size >= 2 && pinch.current) {
+      const [a, b] = Array.from(pointers.current.values());
+      const nextScale = Math.min(4, Math.max(1, pinch.current.scale * (distance(a, b) / pinch.current.dist)));
+      setScale(nextScale);
+      if (nextScale <= 1.02) setOffset({ x: 0, y: 0 });
+      return;
+    }
+    if (pointers.current.size === 1 && dragStart.current) {
+      const dx = e.clientX - dragStart.current.x;
+      const dy = e.clientY - dragStart.current.y;
+      if (scale > 1.02) {
+        const limitX = (scale - 1) * 160;
+        const limitY = (scale - 1) * 220;
+        setOffset({
+          x: Math.max(-limitX, Math.min(limitX, dragStart.current.ox + dx)),
+          y: Math.max(-limitY, Math.min(limitY, dragStart.current.oy + dy)),
+        });
+      } else {
+        // Swipe downward to dismiss the viewer.
+        setOffset({ x: dx * 0.25, y: dy > 0 ? dy : dy * 0.2 });
+      }
+    }
+  };
+
+  const finishPointer = (e: React.PointerEvent<HTMLDivElement>, cancelled = false) => {
+    pointers.current.delete(e.pointerId);
+    try { e.currentTarget.releasePointerCapture?.(e.pointerId); } catch { /* ignore */ }
+    if (pointers.current.size === 1) {
+      const remaining = Array.from(pointers.current.values())[0];
+      pinch.current = null;
+      dragStart.current = { x: remaining.x, y: remaining.y, ox: offset.x, oy: offset.y };
+      return;
+    }
+    if (pointers.current.size === 0) {
+      const start = dragStart.current;
+      pinch.current = null;
+      dragStart.current = null;
+      setDragging(false);
+      if (!cancelled && start && scale <= 1.02) {
+        const dy = e.clientY - start.y;
+        const dx = Math.abs(e.clientX - start.x);
+        if (dy > 90 && dx < 140) { onClose(); return; }
+      }
+      if (scale <= 1.02) setOffset({ x: 0, y: 0 });
+    }
+  };
+
   return createPortal(
     <div className="lightbox" role="dialog" aria-modal="true" onClick={onClose}>
-      <button type="button" className="lightbox-close" aria-label="Close image" onClick={onClose}><X size={22} /></button>
-      <img src={src} alt={alt || 'Shared media'} onClick={(e) => e.stopPropagation()} />
+      <button type="button" className="lightbox-close" aria-label={closeLabel} onClick={(e) => { e.stopPropagation(); onClose(); }}><X size={22} /></button>
+      <div
+        className={cn('lightbox-stage', dragging && 'is-dragging', scale > 1.02 && 'is-zoomed')}
+        onClick={(e) => { e.stopPropagation(); if (e.target === e.currentTarget) onClose(); }}
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={(e) => finishPointer(e)}
+        onPointerCancel={(e) => finishPointer(e, true)}
+        onWheel={(e) => { if (e.ctrlKey || e.metaKey) { e.preventDefault(); setScale((s) => Math.min(4, Math.max(1, s - e.deltaY * 0.004))); } }}
+      >
+        {!loaded && <div className="lightbox-placeholder" aria-hidden="true" />}
+        <img
+          className={cn('lightbox-img', loaded && 'is-loaded')}
+          src={src}
+          alt={alt || 'Shared media'}
+          draggable={false}
+          style={{
+            transform: `translate3d(${offset.x}px, ${offset.y}px, 0) scale(${scale})`,
+            transition: dragging ? 'none' : 'transform .2s var(--ease)',
+          }}
+          onLoad={() => setLoaded(true)}
+          onError={() => setLoaded(true)}
+          onDragStart={(e) => e.preventDefault()}
+        />
+      </div>
     </div>,
     document.body,
   );

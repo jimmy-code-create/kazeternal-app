@@ -72,7 +72,7 @@ export function SettingsScreen() {
         <div>
           <b>Kazeternal</b>
           <p className="small muted">{t('brand.meaning')}</p>
-          <p className="tiny faint" style={{ marginTop: 4 }}>{t('settings.version', { version: '1.0.1' })}</p>
+          <p className="tiny faint" style={{ marginTop: 4 }}>{t('settings.version', { version: '1.0.2' })}</p>
         </div>
       </div>
     </div>
@@ -160,7 +160,7 @@ async function exportData(userId: string) {
   const firstError = queries.find((q) => q.error)?.error;
   if (firstError) throw firstError;
   return {
-    exported_at: new Date().toISOString(), app: 'Kazeternal', version: '1.0.1',
+    exported_at: new Date().toISOString(), app: 'Kazeternal', version: '1.0.2',
     profile: profile.data, settings: settings.data, conversations: conversations.data,
     memberships: memberships.data, messages: messages.data, friendships: friendships.data,
     friend_requests: requests.data, blocks: blocks.data, reports: reports.data, notifications: notifications.data,

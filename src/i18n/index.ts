@@ -115,6 +115,10 @@ const en: Record<string, string> = {
   'chats.archivedNotice': 'Showing archived conversations', 'chats.muted': 'Muted', 'chats.unmute': 'Unmute',
   'chats.mute': 'Mute notifications', 'chats.archive': 'Archive', 'chats.unarchive': 'Restore', 'chats.requestUnavailable': 'This person cannot receive messages right now.',
   'chats.translateNotConfigured': 'Translation service is not configured. The original message is safe and unchanged.',
+  'chats.camera': 'Camera', 'chats.gallery': 'Gallery', 'chats.closeImage': 'Close image',
+  'chats.cameraDenied': 'Camera access is needed to take a photo.', 'chats.photoUnreadable': 'That photo could not be read.',
+  'chats.deleteForMe': 'Delete for me', 'chats.deleteForEveryone': 'Delete for everyone',
+  'chats.deleteForEveryoneConfirm': 'Delete this message for everyone? This cannot be undone.',
   'chats.clearSearch': 'Clear search', 'chats.emptyTitle': 'No messages yet', 'chats.sayHello': 'Say hello',
   'chats.backToList': 'Back to chats', 'chats.browseAll': 'View all chats', 'chats.untitledCircle': 'Circle',
   'chats.untitledChat': 'Chat', 'chats.emptyArchivedTitle': 'Nothing archived', 'chats.emptyArchivedBody': 'Conversations you archive will rest here.',
@@ -237,6 +241,7 @@ const en: Record<string, string> = {
   'toast.blocked': 'User blocked.', 'toast.unblocked': 'User unblocked.', 'toast.invited': 'Invite code copied.', 'toast.leftCircle': 'You left the circle.',
   'toast.pollPosted': 'Poll posted.', 'toast.messageDeleted': 'Message deleted.', 'toast.messageEdited': 'Message updated.',
   'toast.profileSaved': 'Profile saved.', 'toast.linkCopied': 'Link copied.', 'toast.gameLeft': 'You left the room.',
+  'toast.messageHidden': 'Message hidden for you.',
 
   'time.today': 'Today', 'time.yesterday': 'Yesterday',
 };
@@ -331,6 +336,10 @@ const zhCN: Record<string, string> = {
   'chats.archivedNotice': '正在查看已归档对话', 'chats.muted': '已静音', 'chats.unmute': '取消静音',
   'chats.mute': '消息免打扰', 'chats.archive': '归档', 'chats.unarchive': '恢复', 'chats.requestUnavailable': '对方现在无法接收消息。',
   'chats.translateNotConfigured': '翻译服务尚未配置。原文已妥善保留，没有改变。',
+  'chats.camera': '相机', 'chats.gallery': '相册', 'chats.closeImage': '关闭图片',
+  'chats.cameraDenied': '需要相机权限才能拍照。', 'chats.photoUnreadable': '无法读取这张照片。',
+  'chats.deleteForMe': '仅为我删除', 'chats.deleteForEveryone': '为所有人删除',
+  'chats.deleteForEveryoneConfirm': '要为所有人删除这条消息吗？此操作无法撤销。',
   'chats.clearSearch': '清除搜索', 'chats.emptyTitle': '还没有消息', 'chats.sayHello': '说声你好',
   'chats.backToList': '返回消息', 'chats.browseAll': '查看全部对话', 'chats.untitledCircle': '圈子',
   'chats.untitledChat': '聊天', 'chats.emptyArchivedTitle': '还没有归档的对话', 'chats.emptyArchivedBody': '归档的对话会安静地留在这里。',
@@ -451,6 +460,7 @@ const zhCN: Record<string, string> = {
   'toast.blocked': '已拉黑。', 'toast.unblocked': '已解除拉黑。', 'toast.invited': '邀请码已复制。', 'toast.leftCircle': '已退出圈子。',
   'toast.pollPosted': '投票已发布。', 'toast.messageDeleted': '消息已删除。', 'toast.messageEdited': '消息已更新。',
   'toast.profileSaved': '资料已保存。', 'toast.linkCopied': '链接已复制。', 'toast.gameLeft': '已离开房间。',
+  'toast.messageHidden': '已为你隐藏这条消息。',
 
   'time.today': '今天', 'time.yesterday': '昨天',
 };
