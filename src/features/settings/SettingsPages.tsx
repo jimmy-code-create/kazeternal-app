@@ -15,6 +15,7 @@ import { LANGUAGES, useT } from '../../i18n';
 import { toast } from '../../stores/ui';
 import { cn, formatDate, getErrorMessage, timeAgo } from '../../lib/utils';
 import { fetchProfilesByIds } from '../../services/chat';
+import { APP_VERSION, fetchLatestVersion, isNewerVersion } from '../../lib/version';
 import type { Notification, Profile, ThemeMode } from '../../types';
 
 function SubHeader({ title, subtitle }: { title: string; subtitle?: string }) {
@@ -49,6 +50,13 @@ export function SettingsScreen() {
   const { profile, settings } = useAuthStore();
   const languageNative = LANGUAGES.find((l) => l.code === (settings?.language || lang))?.native || 'English';
   const themeKey = (settings?.theme || 'system') as ThemeMode;
+  const { data: latestVersion } = useQuery({
+    queryKey: ['latest-release'],
+    queryFn: () => fetchLatestVersion(),
+    staleTime: 60 * 60 * 1000,
+    retry: false,
+  });
+  const updateAvailable = isNewerVersion(latestVersion);
   return (
     <div className="page page-mid">
       <PageHeader title={t('settings.title')} subtitle={t('settings.preferences')} />
@@ -66,13 +74,20 @@ export function SettingsScreen() {
         <SettingRow icon={<Ban size={18} />} title={t('profile.blockedUsers')} desc={t('privacy.title')} onClick={() => navigate('/settings/blocked')} />
         <div className="divider" />
         <SettingRow icon={<UserRound size={18} />} title={t('account.title')} desc={profile?.username ? `@${profile.username}` : ''} onClick={() => navigate('/settings/account')} />
+        <div className="divider" />
+        <SettingRow
+          icon={<Smartphone size={18} />}
+          title={t('settings.appVersion')}
+          desc={t('settings.version', { version: APP_VERSION })}
+          right={updateAvailable ? <span className="settings-update-note">{t('settings.updateAvailable', { version: latestVersion ?? '' })}</span> : undefined}
+        />
       </div>
       <div className="card card-pad settings-about">
         <span className="empty-icon"><Sparkles size={22} /></span>
         <div>
           <b>Kazeternal</b>
           <p className="small muted">{t('brand.meaning')}</p>
-          <p className="tiny faint" style={{ marginTop: 4 }}>{t('settings.version', { version: '1.0.2' })}</p>
+          <p className="tiny faint" style={{ marginTop: 4 }}>{t('settings.version', { version: APP_VERSION })}</p>
         </div>
       </div>
     </div>
@@ -160,7 +175,7 @@ async function exportData(userId: string) {
   const firstError = queries.find((q) => q.error)?.error;
   if (firstError) throw firstError;
   return {
-    exported_at: new Date().toISOString(), app: 'Kazeternal', version: '1.0.2',
+    exported_at: new Date().toISOString(), app: 'Kazeternal', version: APP_VERSION,
     profile: profile.data, settings: settings.data, conversations: conversations.data,
     memberships: memberships.data, messages: messages.data, friendships: friendships.data,
     friend_requests: requests.data, blocks: blocks.data, reports: reports.data, notifications: notifications.data,

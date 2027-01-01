@@ -7,13 +7,86 @@ import { avatarTone, clamp, getErrorMessage, graphemeCount, initials } from '../
 import { MIN_PASSWORD_LENGTH, authCopy, classifyAuthError, resolveAuthError } from '../src/lib/authErrors.ts';
 import { imageBox, scaledDimensions } from '../src/lib/image.ts';
 import { canDeleteForEveryone, copyTextForMessage, visibleMessages } from '../src/lib/chatHelpers.ts';
+import { addYearsKey, anniversarySummary, daysTogether, localDateKey, nextMilestone } from '../src/lib/anniversary.ts';
+import { DAILY_LINES, dailyLineFor, dailyLineIndex } from '../src/features/home/dailyLines.ts';
+import { APP_VERSION, fetchLatestVersion, isNewerVersion, parseLatestVersion } from '../src/lib/version.ts';
 
-test('app version is bumped to 1.0.2 with versionCode 3', () => {
+test('app version is bumped to 1.0.3 with versionCode 4', () => {
   const pkg = JSON.parse(readFileSync('package.json', 'utf8')) as { version: string };
-  assert.equal(pkg.version, '1.0.2');
+  assert.equal(pkg.version, '1.0.3');
+  assert.equal(APP_VERSION, '1.0.3');
   const gradle = readFileSync('android/app/build.gradle', 'utf8');
-  assert.match(gradle, /versionCode\s+3\b/);
-  assert.match(gradle, /versionName\s+"1\.0\.2"/);
+  assert.match(gradle, /versionCode\s+4\b/);
+  assert.match(gradle, /versionName\s+"1\.0\.3"/);
+});
+
+test('days-together arithmetic is timezone-safe and milestone dates are hand-calculated', () => {
+  assert.equal(daysTogether('2024-05-20', '2027-01-01'), 956);
+  assert.equal(daysTogether('2024-05-20', '2024-05-20'), 0);
+  assert.equal(daysTogether('2024-02-28', '2024-02-29'), 1);
+  assert.equal(daysTogether('2024-05-20', new Date(2024, 4, 20, 23, 59)), 0);
+  assert.equal(daysTogether('2024-05-20', new Date(2024, 4, 21, 0, 1)), 1);
+  assert.equal(localDateKey(new Date(2027, 0, 1, 23, 59)), '2027-01-01');
+  assert.equal(addYearsKey('2024-02-29', 1), '2025-02-28');
+
+  const m100 = nextMilestone('2024-05-20', '2024-06-01');
+  assert.equal(m100?.kind, 'days100');
+  assert.equal(m100?.dateKey, '2024-08-28');
+  assert.equal(m100?.daysLeft, 88);
+
+  const mAnn = nextMilestone('2024-05-20', '2027-01-01');
+  assert.equal(mAnn?.kind, 'anniversary');
+  assert.equal(mAnn?.years, 3);
+  assert.equal(mAnn?.dateKey, '2027-05-20');
+  assert.equal(mAnn?.daysLeft, 139);
+
+  const onDay = nextMilestone('2024-05-20', '2025-05-20');
+  assert.equal(onDay?.kind, 'anniversary');
+  assert.equal(onDay?.years, 1);
+  assert.equal(onDay?.daysLeft, 0);
+
+  const summary = anniversarySummary('2024-05-20', '2027-01-01');
+  assert.equal(summary?.days, 956);
+  assert.equal(summary?.nextMilestone.dateKey, '2027-05-20');
+  assert.equal(anniversarySummary(null, '2027-01-01'), null);
+  assert.equal(anniversarySummary('not-a-date', '2027-01-01'), null);
+});
+
+test('daily lines cover 30+ entries in English, Simplified and Traditional Chinese and stay stable by date', () => {
+  assert.ok(DAILY_LINES.length >= 30);
+  for (const line of DAILY_LINES) {
+    assert.ok(line.en.trim().length > 0);
+    assert.ok(line.zhCN.trim().length > 0);
+    assert.ok(line.zhTW.trim().length > 0);
+  }
+  const day = new Date(2027, 0, 1);
+  const index = dailyLineIndex(day);
+  assert.equal(dailyLineFor(day, 'en'), DAILY_LINES[index].en);
+  assert.equal(dailyLineFor('2027-01-01', 'zh-CN'), DAILY_LINES[index].zhCN);
+  assert.equal(dailyLineFor('2027-01-01', 'zh-TW'), DAILY_LINES[index].zhTW);
+  assert.equal(dailyLineFor('2027-01-01', 'fr'), DAILY_LINES[index].en);
+  assert.equal(dailyLineFor('2027-01-01', 'en'), dailyLineFor(new Date(2027, 0, 1, 23, 59), 'en'));
+  assert.notEqual(dailyLineFor('2027-01-01', 'en'), dailyLineFor('2027-01-02', 'en'));
+});
+
+test('release version check parses newer versions and fails softly when unreachable', async () => {
+  assert.equal(parseLatestVersion({ tag_name: 'v1.4.2' }), '1.4.2');
+  assert.equal(parseLatestVersion({ version: '1.4.2' }), '1.4.2');
+  assert.equal(parseLatestVersion({ name: 'Kazeternal v1.4.2' }), '1.4.2');
+  assert.equal(parseLatestVersion('Release 1.4.2'), '1.4.2');
+  assert.equal(parseLatestVersion({}), null);
+  assert.equal(isNewerVersion('1.0.4', '1.0.3'), true);
+  assert.equal(isNewerVersion('1.0.3', '1.0.3'), false);
+  assert.equal(isNewerVersion('1.10.0', '1.9.9'), true);
+  assert.equal(isNewerVersion('2.0', '1.9.9'), true);
+  assert.equal(isNewerVersion('not-a-version', '1.0.3'), false);
+
+  const mockFetch = (async () => ({ ok: true, json: async () => ({ tag_name: 'v1.9.0' }) })) as unknown as typeof fetch;
+  assert.equal(await fetchLatestVersion(mockFetch, 'https://example.test/releases'), '1.9.0');
+  const offlineFetch = (async () => { throw new Error('offline'); }) as unknown as typeof fetch;
+  assert.equal(await fetchLatestVersion(offlineFetch, 'https://example.test/releases'), null);
+  const errorFetch = (async () => ({ ok: false, json: async () => ({}) })) as unknown as typeof fetch;
+  assert.equal(await fetchLatestVersion(errorFetch, 'https://example.test/releases'), null);
 });
 
 test('photo helpers downscale large images and size placeholders without layout jump', () => {

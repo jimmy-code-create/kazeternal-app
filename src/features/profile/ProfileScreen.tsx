@@ -15,6 +15,7 @@ import { formatDate, getErrorMessage } from '../../lib/utils';
 import { uploadMedia } from '../../lib/upload';
 import { useConversations } from '../../hooks/useChat';
 import { getFriendIds } from '../../services/chat';
+import { isAnniversaryDateValid } from '../../lib/onboarding';
 
 export function ProfileScreen() {
   const { t, lang } = useT();
@@ -152,7 +153,7 @@ export function ProfileScreen() {
         <Button variant="ghost" icon={<LogOut size={17} />} onClick={() => setConfirmSignOut(true)} className="signout-btn">{t('auth.signOut')}</Button>
         <div className="profile-brand-foot">
           <Brand size="sm" tagline />
-          <span className="small faint">Kazeternal · v1.0.2</span>
+          <span className="small faint">Kazeternal · v1.0.3</span>
         </div>
       </div>
 
@@ -173,6 +174,7 @@ export function EditProfilePage() {
   const [username, setUsername] = useState(profile?.username ?? '');
   const [bio, setBio] = useState(profile?.bio ?? '');
   const [status, setStatus] = useState(profile?.status_text ?? '');
+  const [anniversaryDate, setAnniversaryDate] = useState(profile?.anniversary_date ?? '');
   const [avatarUrl, setAvatarUrl] = useState(profile?.avatar_url ?? '');
   const [uploading, setUploading] = useState(false);
   const [saving, setSaving] = useState(false);
@@ -193,14 +195,23 @@ export function EditProfilePage() {
 
   const submit = async () => {
     setError('');
+    if (!profile) return;
     const cleanUsername = username.trim().toLowerCase();
     if (!/^[a-z0-9_]{3,20}$/.test(cleanUsername)) { setError(t('errors.username')); return; }
     if (!displayName.trim()) { setError(t('errors.required')); return; }
     if (bio.length > 160) { setError(t('errors.bioLong')); return; }
     if (status.length > 60) { setError(t('errors.required')); return; }
+    const cleanAnniversary = anniversaryDate.trim();
+    if (cleanAnniversary && !isAnniversaryDateValid(cleanAnniversary)) { setError(t('onboarding.invalidDate')); return; }
     setSaving(true);
     try {
       await saveProfile({ username: cleanUsername, display_name: displayName.trim(), bio: bio.trim(), status_text: status.trim(), avatar_url: avatarUrl || null });
+      if ((profile.anniversary_date ?? '') !== cleanAnniversary) {
+        const nextAnniversary = cleanAnniversary || null;
+        const { error: dateError } = await supabase.from('profiles').update({ anniversary_date: nextAnniversary }).eq('id', profile.id);
+        if (dateError) throw dateError;
+        useAuthStore.setState((state) => ({ profile: state.profile ? { ...state.profile, anniversary_date: nextAnniversary } : state.profile }));
+      }
       await qc.invalidateQueries({ queryKey: ['conversations'] });
       toast(t('toast.profileSaved'));
       navigate('/profile');
@@ -238,6 +249,9 @@ export function EditProfilePage() {
             <Input value={username} onChange={(e) => setUsername(e.target.value.toLowerCase())} maxLength={20} />
           </FieldShell>
         </div>
+        <FieldShell label={t('onboarding.dateLabel')} hint={t('onboarding.dateHint')} optional={t('common.optional')}>
+          <Input type="date" value={anniversaryDate} max={`${new Date().getFullYear()}-${String(new Date().getMonth() + 1).padStart(2, '0')}-${String(new Date().getDate()).padStart(2, '0')}`} min="1900-01-01" onChange={(e) => setAnniversaryDate(e.target.value)} />
+        </FieldShell>
         <FieldShell label={t('profile.status')} optional={t('common.optional')}>
           <Input value={status} onChange={(e) => setStatus(e.target.value)} maxLength={60} placeholder={t('common.online')} />
         </FieldShell>

@@ -48,6 +48,9 @@ public/              favicon, GIF stickers
    ```env
    VITE_SUPABASE_URL=https://<project-ref>.supabase.co
    VITE_SUPABASE_ANON_KEY=<anon-key>
+   # Optional: plain JSON or text release notes URL used by the soft version check in Settings.
+   # Defaults to the repository's latest GitHub release.
+   VITE_RELEASE_NOTES_URL=
    ```
 
    Never put a `service_role` key in `.env` or in the client.
@@ -83,26 +86,26 @@ npm run build      # typecheck + Vite production build into dist/
 
 Repository: **https://github.com/jimmy-code-create/kazeternal-app**
 
-Every push to `main` runs the **Build Android APK** GitHub Actions workflow. It builds a fresh debug APK, uploads it as a workflow artifact, and attaches it to the **v1.0.2** GitHub Release.
+Every push to `main` runs the **Build Android APK** GitHub Actions workflow. It builds a fresh debug APK, uploads it as a workflow artifact, and attaches it to the **v1.0.3** GitHub Release.
 
 ### Option A — Download from GitHub Actions (newest build)
 
 1. Open https://github.com/jimmy-code-create/kazeternal-app/actions and choose the latest green **Build Android APK** run on `main`.
 2. Scroll to **Artifacts** at the bottom of the run page.
-3. Click **Kazeternal-v1.0.2-debug-apk**. GitHub downloads a ZIP file.
-4. Extract the ZIP. The APK inside is `Kazeternal-v1.0.2.apk`.
+3. Click **Kazeternal-v1.0.3-debug-apk**. GitHub downloads a ZIP file.
+4. Extract the ZIP. The APK inside is `Kazeternal-v1.0.3.apk`.
 
 Artifacts are kept for 90 days. A GitHub account is needed to download artifacts.
 
 ### Option B — Download from the Release page (no login needed)
 
 1. Open https://github.com/jimmy-code-create/kazeternal-app/releases.
-2. Open the **Kazeternal v1.0.2** release.
-3. Under **Assets**, tap **Kazeternal-v1.0.2.apk**.
+2. Open the **Kazeternal v1.0.3** release.
+3. Under **Assets**, tap **Kazeternal-v1.0.3.apk**.
 
 ### Install on an Android phone
 
-1. Download `Kazeternal-v1.0.2.apk` onto the phone (or copy the file to the phone).
+1. Download `Kazeternal-v1.0.3.apk` onto the phone (or copy the file to the phone).
 2. Open the file from **Files** or **Downloads**.
 3. If Android asks, allow **Install unknown apps** for the app you used to open the file (browser or file manager). Find this in **Settings → Apps → Special app access → Install unknown apps**.
 4. Tap **Install**, then **Open**. Android 6.0 or newer is required.
@@ -124,7 +127,7 @@ PYTHONPATH=.build-tools/pylib python3 scripts/make_android_assets.py   # optiona
 cd android && ./gradlew assembleDebug
 ```
 
-Set `JAVA_HOME` and `ANDROID_HOME` to your JDK/SDK paths. The debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`. Copy it to `release/Kazeternal-v1.0.2.apk` if you want the same filename as the CI build. APK files and `release/` are ignored by Git; download official builds from Actions or Releases.
+Set `JAVA_HOME` and `ANDROID_HOME` to your JDK/SDK paths. The debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`. Copy it to `release/Kazeternal-v1.0.3.apk` if you want the same filename as the CI build. APK files and `release/` are ignored by Git; download official builds from Actions or Releases.
 
 Android specifics:
 - Internet, microphone, camera, notification and media permissions are declared (camera/mic are marked optional hardware).

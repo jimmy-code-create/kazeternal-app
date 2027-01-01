@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
-  ArrowRight, Gamepad2, MessageCircle, MoonStar, Plus, RefreshCw, Search, Sparkles, UserPlus, Users, Wind,
+  ArrowRight, CalendarDays, Gamepad2, Heart, MessageCircle, MoonStar, Plus, RefreshCw, Search, Sparkles, UserPlus, Users, Wind,
 } from 'lucide-react';
 import { Avatar, Badge, Button, EmptyState, ErrorState, Spinner } from '../../components/ui';
 import { useAuthStore } from '../../stores/auth';
@@ -10,6 +10,8 @@ import { useT } from '../../i18n';
 import { GAMES, gameTagline, gameTitle } from '../games/catalog';
 import { DEEP_TALK, FRIENDSHIP, contentText, pickRandom } from '../games/content';
 import { clockTime, isOnline, timeAgo } from '../../lib/utils';
+import { anniversarySummary, formatDateKey, type Milestone } from '../../lib/anniversary';
+import { dailyLineFor } from './dailyLines';
 import type { ContentItem } from '../../types';
 
 function isQuietNow(quiet: { quiet_hours_enabled: boolean; quiet_start: string; quiet_end: string } | null | undefined): boolean {
@@ -20,6 +22,18 @@ function isQuietNow(quiet: { quiet_hours_enabled: boolean; quiet_start: string; 
   const [eh, em] = quiet.quiet_end.split(':').map(Number);
   const start = sh * 60 + sm; const end = eh * 60 + em;
   return start <= end ? cur >= start && cur < end : cur >= start || cur < end;
+}
+
+function milestoneLabel(m: Milestone, t: (key: string, vars?: Record<string, string | number>) => string): string {
+  if (m.kind === 'days100') return t('home.milestone100');
+  if (m.kind === 'days500') return t('home.milestone500');
+  return m.years === 1 ? t('home.milestoneYear') : t('home.milestoneYears', { count: m.years ?? 1 });
+}
+
+function milestoneDaysLeft(m: Milestone, t: (key: string, vars?: Record<string, string | number>) => string): string {
+  if (m.daysLeft === 0) return t('home.milestoneToday');
+  if (m.daysLeft === 1) return t('home.milestoneOneDayLeft');
+  return t('home.milestoneDaysLeft', { count: m.daysLeft });
 }
 
 function lastGameFromStorage(): string | null {
@@ -41,6 +55,8 @@ export function HomeScreen() {
   const friendIds = useMemo(() => friends.map((f) => f.id), [friends]);
   const { data: presence } = usePresenceMap(friendIds, friendIds.length > 0);
 
+  const anniversary = useMemo(() => anniversarySummary(profile?.anniversary_date ?? null), [profile?.anniversary_date]);
+  const dailyLine = useMemo(() => dailyLineFor(new Date(), lang), [lang]);
   const starterPool = useMemo(() => [...FRIENDSHIP, ...DEEP_TALK], []);
   const [starter, setStarter] = useState<ContentItem | null>(() => pickRandom(starterPool));
   const lastGame = useMemo(() => lastGameFromStorage(), []);
@@ -57,6 +73,33 @@ export function HomeScreen() {
 
   return (
     <div className="page home-page">
+      <section className="couple-days">
+        {anniversary ? (
+          <>
+            <div className="couple-days-main">
+              <span className="couple-days-label">{t('home.daysTogether')}</span>
+              <div className="couple-days-number">{anniversary.days.toLocaleString(lang)}</div>
+              <span className="couple-days-date">{t('home.togetherSince', { date: formatDateKey(anniversary.dateKey, lang) })}</span>
+            </div>
+            <div className="couple-milestone">
+              <span className="couple-milestone-label"><Heart size={13} /> {t('home.milestoneNext')}</span>
+              <b>{milestoneLabel(anniversary.nextMilestone, t)}</b>
+              <span className="couple-milestone-days">{milestoneDaysLeft(anniversary.nextMilestone, t)}</span>
+              <small>{formatDateKey(anniversary.nextMilestone.dateKey, lang)}</small>
+            </div>
+          </>
+        ) : (
+          <div className="couple-days-empty">
+            <span className="couple-days-empty-icon"><CalendarDays size={22} /></span>
+            <div className="grow">
+              <b>{t('home.setAnniversaryTitle')}</b>
+              <p>{t('home.setAnniversaryPrompt')}</p>
+            </div>
+            <Button size="sm" variant="secondary" icon={<ArrowRight size={15} />} onClick={() => navigate('/profile/edit')}>{t('home.setAnniversaryAction')}</Button>
+          </div>
+        )}
+      </section>
+
       <section className="home-hero">
         <div className="hero-copy">
           <span className="welcome-tagline">{t('brand.tagline')}</span>
@@ -98,6 +141,13 @@ export function HomeScreen() {
 
       <div className="home-columns">
         <section className="home-block">
+          <div className="daily-card">
+            <div className="grow">
+              <span className="daily-card-label"><Heart size={12} /> {t('home.dailyTitle')}</span>
+              <p className="daily-card-text">{dailyLine}</p>
+            </div>
+            <span className="daily-card-mark" aria-hidden="true"><Wind size={17} /></span>
+          </div>
           <div className="section-head">
             <h2>{t('home.recentChats')}</h2>
             <button type="button" className="link" onClick={() => navigate('/chats')}>{t('common.viewAll')} <ArrowRight size={13} /></button>

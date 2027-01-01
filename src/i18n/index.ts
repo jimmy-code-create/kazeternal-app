@@ -83,6 +83,13 @@ const en: Record<string, string> = {
   'home.starterTitle': 'A question to open the door', 'home.friendsOnline': '{count} friends online', 'home.groups': 'Your circles',
   'home.noGroups': 'No circles yet', 'home.newCircle': 'New circle', 'home.becauseQuiet': 'Quiet hours are on. Notifications will rest until {time}.',
   'home.friendFallback': 'friend',
+  'home.daysTogether': 'days together', 'home.togetherSince': 'Together since {date}',
+  'home.milestoneNext': 'Next milestone', 'home.milestone100': '100 days together', 'home.milestone500': '500 days together',
+  'home.milestoneYear': '1 year together', 'home.milestoneYears': '{count} years together',
+  'home.milestoneDaysLeft': '{count} days left', 'home.milestoneOneDayLeft': '1 day left', 'home.milestoneToday': 'Today',
+  'home.setAnniversaryTitle': 'When did your story begin?',
+  'home.setAnniversaryPrompt': 'Add your anniversary date to see how many days you have shared.',
+  'home.setAnniversaryAction': 'Set anniversary date', 'home.dailyTitle': 'A line for today',
 
   'chats.title': 'Chats', 'chats.search': 'Search conversations', 'chats.all': 'All', 'chats.unread': 'Unread',
   'chats.circles': 'Circles', 'chats.archived': 'Archived', 'chats.empty': 'Quiet for now',
@@ -176,6 +183,7 @@ const en: Record<string, string> = {
   'settings.notificationsDesc': 'Keep only the updates you want.', 'settings.wellbeingDesc': 'Quiet hours, breaks and a calmer pace.',
   'settings.accountDesc': 'Sessions, data and account access.', 'settings.signOut': 'Sign out', 'settings.signOutConfirm': 'Sign out of Kazeternal on this device?',
   'settings.about': 'About Kazeternal', 'settings.version': 'Version {version}', 'settings.saved': 'Settings saved.',
+  'settings.appVersion': 'App version', 'settings.updateAvailable': 'Newer version available: {version}',
   'settings.themeNote': 'Kazeternal uses Obsidian, Pearl, Lavender, Mint, Peach and Sky across every theme.',
   'settings.languageNote': 'Chinese (Simplified and Traditional) and English are fully translated. Other languages cover the main navigation and common actions, with English as a fallback.',
 
@@ -306,6 +314,13 @@ const zhCN: Record<string, string> = {
   'home.starterTitle': '用一个问题，打开一扇门', 'home.friendsOnline': '{count} 位朋友在线', 'home.groups': '你的圈子',
   'home.noGroups': '还没有圈子', 'home.newCircle': '新建圈子', 'home.becauseQuiet': '免打扰时段已开启，通知会安静到 {time}。',
   'home.friendFallback': '朋友',
+  'home.daysTogether': '天相伴', 'home.togetherSince': '我们从 {date} 开始',
+  'home.milestoneNext': '下一个纪念日', 'home.milestone100': '100 天纪念', 'home.milestone500': '500 天纪念',
+  'home.milestoneYear': '1 周年纪念', 'home.milestoneYears': '{count} 周年纪念',
+  'home.milestoneDaysLeft': '还有 {count} 天', 'home.milestoneOneDayLeft': '还有 1 天', 'home.milestoneToday': '就是今天',
+  'home.setAnniversaryTitle': '你们的故事从哪天开始？',
+  'home.setAnniversaryPrompt': '添加你们的纪念日，看看一起走过了多少天。',
+  'home.setAnniversaryAction': '设置纪念日', 'home.dailyTitle': '今日一句',
 
   'chats.title': '聊天', 'chats.search': '搜索对话', 'chats.all': '全部', 'chats.unread': '未读',
   'chats.circles': '圈子', 'chats.archived': '已归档', 'chats.empty': '此刻很安静',
@@ -397,6 +412,7 @@ const zhCN: Record<string, string> = {
   'settings.notificationsDesc': '只保留你想要的消息。', 'settings.wellbeingDesc': '免打扰、休息提醒，和更从容的节奏。',
   'settings.accountDesc': '登录设备、数据与账号。', 'settings.signOut': '退出登录', 'settings.signOutConfirm': '要在这台设备上退出 Kazeternal 吗？',
   'settings.about': '关于 Kazeternal', 'settings.version': '版本 {version}', 'settings.saved': '设置已保存。',
+  'settings.appVersion': '应用版本', 'settings.updateAvailable': '有新版本：{version}',
   'settings.themeNote': '无论哪种主题，Kazeternal 都用黑曜石、珠白、薰衣草、薄荷、蜜桃与天空色串起每个角落。',
   'settings.languageNote': '简体中文、繁體中文与 English 已完整翻译。其他语言覆盖主要导航和常用操作，其余内容以英文显示。',
 
@@ -511,6 +527,22 @@ zhTW['auth.loginTitle'] = '歡迎回來';
 zhTW['privacy.title'] = '隱私中心';
 zhTW['brand.tagline'] = '風不止，愛不止';
 zhTW['nav.profile'] = '我的';
+zhTW['home.daysTogether'] = '天相伴';
+zhTW['home.togetherSince'] = '我們從 {date} 開始';
+zhTW['home.milestoneNext'] = '下一個紀念日';
+zhTW['home.milestone100'] = '100 天紀念';
+zhTW['home.milestone500'] = '500 天紀念';
+zhTW['home.milestoneYear'] = '1 週年紀念';
+zhTW['home.milestoneYears'] = '{count} 週年紀念';
+zhTW['home.milestoneDaysLeft'] = '還有 {count} 天';
+zhTW['home.milestoneOneDayLeft'] = '還有 1 天';
+zhTW['home.milestoneToday'] = '就是今天';
+zhTW['home.setAnniversaryTitle'] = '你們的故事從哪天開始？';
+zhTW['home.setAnniversaryPrompt'] = '加入你們的紀念日，看看一起走過了多少天。';
+zhTW['home.setAnniversaryAction'] = '設定紀念日';
+zhTW['home.dailyTitle'] = '今日一句';
+zhTW['settings.appVersion'] = '應用版本';
+zhTW['settings.updateAvailable'] = '有新版本：{version}';
 
 const partial = (p: Record<string, string>) => p;
 
