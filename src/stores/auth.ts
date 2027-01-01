@@ -42,6 +42,7 @@ interface AuthState {
 }
 
 let authListenerBound = false;
+let profileLoad: { userId: string; promise: Promise<void> } | null = null;
 
 function applyTheme(theme: ThemeMode): void {
   const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -90,47 +91,54 @@ export const useAuthStore = create<AuthState>((set, get) => ({
     }
   },
 
-  loadProfile: async (userId: string) => {
-    if (get().loadingProfile) return;
-    set({ loadingProfile: true });
-    try {
-      const [{ data: profile, error: pErr }, { data: settings, error: sErr }] = await Promise.all([
-        supabase.from('profiles').select('*').eq('id', userId).maybeSingle(),
-        supabase.from('user_settings').select('*').eq('user_id', userId).maybeSingle(),
-      ]);
-      if (pErr) throw pErr;
-      if (sErr) throw sErr;
-      let nextProfile = profile as Profile | null;
-      let nextSettings = settings as UserSettings | null;
-      const currentUser = get().user;
-      if (!nextProfile && currentUser) {
-        const u = currentUser;
-        const fallbackUsername = `wind_${u.id.replace(/-/g, '').slice(0, 6)}`;
-        const { data: created } = await supabase.from('profiles').upsert({
-          id: userId,
-          username: fallbackUsername,
-          display_name: (u.user_metadata?.display_name as string) || u.email?.split('@')[0] || 'Friend',
-        }).select('*').single();
-        nextProfile = (created as Profile | null) ?? null;
+  loadProfile: (userId: string) => {
+    if (profileLoad?.userId === userId) return profileLoad.promise;
+    const promise = (async () => {
+      set({ loadingProfile: true });
+      try {
+        const [{ data: profile, error: pErr }, { data: settings, error: sErr }] = await Promise.all([
+          supabase.from('profiles').select('*').eq('id', userId).maybeSingle(),
+          supabase.from('user_settings').select('*').eq('user_id', userId).maybeSingle(),
+        ]);
+        if (pErr) throw pErr;
+        if (sErr) throw sErr;
+        if (get().user?.id !== userId) return;
+        let nextProfile = profile as Profile | null;
+        let nextSettings = settings as UserSettings | null;
+        const currentUser = get().user;
+        if (!nextProfile && currentUser) {
+          const u = currentUser;
+          const fallbackUsername = `wind_${u.id.replace(/-/g, '').slice(0, 6)}`;
+          const { data: created } = await supabase.from('profiles').upsert({
+            id: userId,
+            username: fallbackUsername,
+            display_name: (u.user_metadata?.display_name as string) || u.email?.split('@')[0] || 'Friend',
+          }).select('*').single();
+          nextProfile = (created as Profile | null) ?? null;
+        }
+        if (!nextSettings) {
+          const { data: createdSettings } = await supabase.from('user_settings').upsert({
+            user_id: userId,
+            ...DEFAULT_SETTINGS,
+            language: (get().user?.user_metadata?.language as string) || 'zh-CN',
+          }).select('*').single();
+          nextSettings = (createdSettings as UserSettings | null) ?? null;
+        }
+        if (get().user?.id !== userId) return;
+        set({ profile: nextProfile, settings: nextSettings });
+        if (nextSettings) {
+          applyTheme(nextSettings.theme);
+          useLangStore.getState().setLang(nextSettings.language);
+        }
+      } catch (error) {
+        console.warn('Profile load failed:', error);
+      } finally {
+        set({ loadingProfile: false });
+        if (profileLoad?.userId === userId) profileLoad = null;
       }
-      if (!nextSettings) {
-        const { data: createdSettings } = await supabase.from('user_settings').upsert({
-          user_id: userId,
-          ...DEFAULT_SETTINGS,
-          language: (get().user?.user_metadata?.language as string) || 'zh-CN',
-        }).select('*').single();
-        nextSettings = (createdSettings as UserSettings | null) ?? null;
-      }
-      set({ profile: nextProfile, settings: nextSettings });
-      if (nextSettings) {
-        applyTheme(nextSettings.theme);
-        useLangStore.getState().setLang(nextSettings.language);
-      }
-    } catch (error) {
-      console.warn('Profile load failed:', error);
-    } finally {
-      set({ loadingProfile: false });
-    }
+    })();
+    profileLoad = { userId, promise };
+    return promise;
   },
 
   signIn: async (email, password) => {
@@ -158,6 +166,10 @@ export const useAuthStore = create<AuthState>((set, get) => ({
       await get().loadProfile(data.session.user.id);
       return { needsVerification: false };
     }
+    // Supabase returns a user with no identities for an existing email when confirmation is on.
+    if (data.user && Array.isArray(data.user.identities) && data.user.identities.length === 0) {
+      throw new Error('User already registered');
+    }
     return { needsVerification: true };
   },
 
@@ -166,6 +178,7 @@ export const useAuthStore = create<AuthState>((set, get) => ({
       await supabase.rpc('heartbeat_presence', { p_online: false });
     } catch { /* best effort */ }
     await supabase.auth.signOut();
+    profileLoad = null;
     set({ session: null, user: null, profile: null, settings: null });
   },
 

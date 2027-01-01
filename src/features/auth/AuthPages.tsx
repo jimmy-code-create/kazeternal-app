@@ -1,17 +1,17 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import {
-  ArrowLeft, ArrowRight, CheckCircle2, Eye, EyeOff, HeartHandshake, Mail, MessageCircleHeart, ShieldCheck, Sparkles, Wind,
+  ArrowLeft, ArrowRight, CheckCircle2, Eye, EyeOff, HeartHandshake, LogIn, Mail, MessageCircleHeart, RotateCw, ShieldCheck, Sparkles, Wind,
 } from 'lucide-react';
 import { Brand, LogoMark } from '../../components/Brand';
 import { Button, FieldShell, Input } from '../../components/ui';
 import { supabase, AUTH_REDIRECT } from '../../lib/supabase';
 import { useAuthStore } from '../../stores/auth';
 import { LANGUAGES, useLangStore, useT } from '../../i18n';
-import { getErrorMessage } from '../../lib/utils';
+import { MIN_PASSWORD_LENGTH, authCopy, rawAuthMessage, resolveAuthError, type ResolvedAuthError } from '../../lib/authErrors';
 
 export function LanguageSelect({ className }: { className?: string }) {
   const { lang } = useT();
@@ -75,6 +75,27 @@ function MobileBrandRow() {
     <div className="auth-mobile-row">
       <div className="auth-mobile-brand"><Brand size="sm" tagline /></div>
       <LanguageSelect />
+    </div>
+  );
+}
+
+function AuthErrorBanner({ error, busy, onRetry, retryLabel, action }: {
+  error: ResolvedAuthError;
+  busy: boolean;
+  onRetry: () => void;
+  retryLabel: string;
+  action?: ReactNode;
+}) {
+  return (
+    <div className="form-error" role="alert" style={{ flexDirection: 'column', alignItems: 'stretch', gap: 8 }}>
+      <span>{error.message}</span>
+      <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+        {action ?? (
+          <Button type="button" size="sm" variant="secondary" icon={<RotateCw size={14} />} loading={busy} disabled={busy} onClick={onRetry}>
+            {retryLabel}
+          </Button>
+        )}
+      </div>
     </div>
   );
 }
@@ -151,31 +172,38 @@ const loginSchema = z.object({
 type LoginForm = z.infer<typeof loginSchema>;
 
 export function LoginPage() {
-  const { t } = useT();
+  const { t, lang } = useT();
+  const copy = authCopy(lang);
   const navigate = useNavigate();
   const location = useLocation();
   const signIn = useAuthStore((s) => s.signIn);
-  const [error, setError] = useState('');
+  const [error, setError] = useState<ResolvedAuthError | null>(null);
   const [showPw, setShowPw] = useState(false);
-  const { register, handleSubmit, getValues, formState: { errors, isSubmitting } } = useForm<LoginForm>({
+  const [busy, setBusy] = useState(false);
+  const busyRef = useRef(false);
+  const { register, handleSubmit, getValues, formState: { errors } } = useForm<LoginForm>({
     resolver: zodResolver(loginSchema),
     defaultValues: { email: (location.state as { email?: string } | null)?.email || '', password: '' },
   });
 
   const onSubmit = async (values: LoginForm) => {
-    setError('');
+    if (busyRef.current) return;
+    busyRef.current = true;
+    setBusy(true);
+    setError(null);
     try {
       await signIn(values.email, values.password);
       navigate('/', { replace: true });
     } catch (err) {
-      const msg = getErrorMessage(err);
-      if (/verify your email|not confirmed/i.test(msg)) {
+      const resolved = resolveAuthError(err, lang);
+      if (resolved.kind === 'emailNotConfirmed') {
         navigate(`/verify-email?email=${encodeURIComponent(values.email)}`);
         return;
       }
-      if (/Incorrect email or password/i.test(msg)) setError(t('errors.credentials'));
-      else if (/Network unavailable/i.test(msg)) setError(t('errors.network'));
-      else setError(msg);
+      setError(resolved);
+    } finally {
+      busyRef.current = false;
+      setBusy(false);
     }
   };
 
@@ -187,7 +215,7 @@ export function LoginPage() {
         <p>{t('auth.loginSubtitle')}</p>
       </div>
       <form className="auth-form" onSubmit={handleSubmit(onSubmit)} noValidate>
-        {error && <div className="form-error" role="alert">{error}</div>}
+        {error && <AuthErrorBanner error={error} busy={busy} retryLabel={copy.retry} onRetry={() => { void handleSubmit(onSubmit)(); }} />}
         <FieldShell label={t('auth.email')} error={errors.email ? t('errors.email') : undefined}>
           <Input type="email" autoComplete="email" placeholder="you@example.com" {...register('email')} />
         </FieldShell>
@@ -203,7 +231,7 @@ export function LoginPage() {
           <span />
           <Link className="text-link" to="/forgot-password" state={{ email: getValues('email') }}>{t('auth.forgot')}</Link>
         </div>
-        <Button type="submit" size="lg" full loading={isSubmitting} icon={<ArrowRight size={18} />}>{t('auth.signIn')}</Button>
+        <Button type="submit" size="lg" full loading={busy} disabled={busy} icon={<ArrowRight size={18} />}>{t('auth.signIn')}</Button>
       </form>
       <div className="auth-foot">
         {t('auth.noAccount')} <Link className="text-link" to="/signup">{t('auth.signUp')}</Link>
@@ -217,27 +245,32 @@ const signupSchema = z.object({
   displayName: z.string().trim().min(1, 'required').max(40),
   username: z.string().trim().toLowerCase().regex(/^[a-z0-9_]{3,20}$/, 'username'),
   email: z.string().trim().email(),
-  password: z.string().min(8, 'password').max(72),
+  password: z.string().min(MIN_PASSWORD_LENGTH, 'password').max(72),
 });
 type SignupForm = z.infer<typeof signupSchema>;
-
 export function SignupPage() {
   const { t, lang } = useT();
+  const copy = authCopy(lang);
   const navigate = useNavigate();
   const signUp = useAuthStore((s) => s.signUp);
-  const [error, setError] = useState('');
+  const [error, setError] = useState<ResolvedAuthError | null>(null);
   const [showPw, setShowPw] = useState(false);
-  const { register, handleSubmit, formState: { errors, isSubmitting } } = useForm<SignupForm>({
+  const [busy, setBusy] = useState(false);
+  const busyRef = useRef(false);
+  const { register, handleSubmit, getValues, formState: { errors } } = useForm<SignupForm>({
     resolver: zodResolver(signupSchema),
     defaultValues: { displayName: '', username: '', email: '', password: '' },
   });
 
   const onSubmit = async (values: SignupForm) => {
-    setError('');
+    if (busyRef.current) return;
+    busyRef.current = true;
+    setBusy(true);
+    setError(null);
     try {
       const { data: available, error: rpcError } = await supabase.rpc('username_available', { p_username: values.username });
       if (rpcError) throw rpcError;
-      if (!available) { setError(t('errors.usernameTaken')); return; }
+      if (!available) { setError({ kind: 'usernameTaken', message: copy.usernameTaken }); return; }
       const result = await signUp({ ...values, language: lang });
       if (result.needsVerification) {
         navigate(`/verify-email?email=${encodeURIComponent(values.email)}`, { replace: true });
@@ -245,12 +278,10 @@ export function SignupPage() {
         navigate('/', { replace: true });
       }
     } catch (err) {
-      const msg = getErrorMessage(err);
-      if (/already has an account|already registered/i.test(msg)) setError(t('errors.emailInUse'));
-      else if (/username/i.test(msg) && /taken|duplicate/i.test(msg)) setError(t('errors.usernameTaken'));
-      else if (/rate|too many/i.test(msg)) setError(t('errors.rateLimit'));
-      else if (/Network unavailable/i.test(msg)) setError(t('errors.network'));
-      else setError(msg);
+      setError(resolveAuthError(err, lang));
+    } finally {
+      busyRef.current = false;
+      setBusy(false);
     }
   };
 
@@ -262,7 +293,25 @@ export function SignupPage() {
         <p>{t('auth.signUpSubtitle')}</p>
       </div>
       <form className="auth-form" onSubmit={handleSubmit(onSubmit)} noValidate>
-        {error && <div className="form-error" role="alert">{error}</div>}
+        {error && (
+          <AuthErrorBanner
+            error={error}
+            busy={busy}
+            retryLabel={copy.retry}
+            onRetry={() => { void handleSubmit(onSubmit)(); }}
+            action={error.kind === 'emailInUse' ? (
+              <Button
+                type="button"
+                size="sm"
+                variant="secondary"
+                icon={<LogIn size={14} />}
+                onClick={() => navigate('/login', { state: { email: getValues('email') } })}
+              >
+                {copy.signInInstead}
+              </Button>
+            ) : undefined}
+          />
+        )}
         <div className="form-row">
           <FieldShell label={t('auth.displayName')} error={errors.displayName ? t('errors.required') : undefined}>
             <Input autoComplete="name" placeholder={t('auth.displayName')} maxLength={40} {...register('displayName')} />
@@ -275,7 +324,7 @@ export function SignupPage() {
         <FieldShell label={t('auth.email')} error={errors.email ? t('errors.email') : undefined}>
           <Input type="email" autoComplete="email" placeholder="you@example.com" {...register('email')} />
         </FieldShell>
-        <FieldShell label={t('auth.password')} hint={t('auth.passwordHint')} error={errors.password ? t('errors.password') : undefined}>
+        <FieldShell label={t('auth.password')} hint={copy.passwordHint} error={errors.password ? copy.passwordTooShort : undefined}>
           <div className="input-group">
             <Input type={showPw ? 'text' : 'password'} autoComplete="new-password" placeholder="••••••••" style={{ paddingLeft: 15, paddingRight: 44 }} {...register('password')} />
             <button type="button" className="auth-password-toggle" style={{ position: 'absolute', right: 4 }} aria-label={showPw ? 'Hide password' : 'Show password'} onClick={() => setShowPw((v) => !v)}>
@@ -283,7 +332,7 @@ export function SignupPage() {
             </button>
           </div>
         </FieldShell>
-        <Button type="submit" size="lg" full loading={isSubmitting} icon={<Sparkles size={18} />}>{t('auth.signUp')}</Button>
+        <Button type="submit" size="lg" full loading={busy} disabled={busy} icon={<Sparkles size={18} />}>{t('auth.signUp')}</Button>
       </form>
       <div className="auth-foot">
         {t('auth.haveAccount')} <Link className="text-link" to="/login">{t('auth.signIn')}</Link>
@@ -297,18 +346,24 @@ const emailSchema = z.object({ email: z.string().trim().email() });
 type EmailForm = z.infer<typeof emailSchema>;
 
 export function ForgotPasswordPage() {
-  const { t } = useT();
+  const { t, lang } = useT();
+  const copy = authCopy(lang);
   const navigate = useNavigate();
   const location = useLocation();
   const [sent, setSent] = useState(false);
-  const [error, setError] = useState('');
-  const { register, handleSubmit, formState: { errors, isSubmitting } } = useForm<EmailForm>({
+  const [error, setError] = useState<ResolvedAuthError | null>(null);
+  const [busy, setBusy] = useState(false);
+  const busyRef = useRef(false);
+  const { register, handleSubmit, formState: { errors } } = useForm<EmailForm>({
     resolver: zodResolver(emailSchema),
     defaultValues: { email: (location.state as { email?: string } | null)?.email || '' },
   });
 
   const onSubmit = async (values: EmailForm) => {
-    setError('');
+    if (busyRef.current) return;
+    busyRef.current = true;
+    setBusy(true);
+    setError(null);
     try {
       const { error: resetError } = await supabase.auth.resetPasswordForEmail(values.email.trim().toLowerCase(), {
         redirectTo: `${AUTH_REDIRECT}?next=reset-password`,
@@ -316,7 +371,10 @@ export function ForgotPasswordPage() {
       if (resetError) throw resetError;
       setSent(true);
     } catch (err) {
-      setError(getErrorMessage(err));
+      setError(resolveAuthError(err, lang));
+    } finally {
+      busyRef.current = false;
+      setBusy(false);
     }
   };
 
@@ -340,11 +398,11 @@ export function ForgotPasswordPage() {
             <p>{t('auth.resetSubtitle')}</p>
           </div>
           <form className="auth-form" onSubmit={handleSubmit(onSubmit)} noValidate>
-            {error && <div className="form-error" role="alert">{error}</div>}
+            {error && <AuthErrorBanner error={error} busy={busy} retryLabel={copy.retry} onRetry={() => { void handleSubmit(onSubmit)(); }} />}
             <FieldShell label={t('auth.email')} error={errors.email ? t('errors.email') : undefined}>
               <Input type="email" autoComplete="email" placeholder="you@example.com" {...register('email')} />
             </FieldShell>
-            <Button type="submit" size="lg" full loading={isSubmitting} icon={<Mail size={18} />}>{t('auth.sendReset')}</Button>
+            <Button type="submit" size="lg" full loading={busy} disabled={busy} icon={<Mail size={18} />}>{t('auth.sendReset')}</Button>
           </form>
         </>
       )}
@@ -353,29 +411,40 @@ export function ForgotPasswordPage() {
 }
 
 const resetSchema = z.object({
-  password: z.string().min(8, 'password').max(72),
+  password: z.string().min(MIN_PASSWORD_LENGTH, 'password').max(72),
   confirm: z.string().min(1, 'required'),
 }).refine((v) => v.password === v.confirm, { path: ['confirm'], message: 'match' });
 type ResetForm = z.infer<typeof resetSchema>;
 
 export function ResetPasswordPage() {
-  const { t } = useT();
+  const { t, lang } = useT();
+  const copy = authCopy(lang);
   const navigate = useNavigate();
-  const [error, setError] = useState('');
+  const [error, setError] = useState<ResolvedAuthError | null>(null);
   const [done, setDone] = useState(false);
-  const { register, handleSubmit, formState: { errors, isSubmitting } } = useForm<ResetForm>({
+  const [busy, setBusy] = useState(false);
+  const busyRef = useRef(false);
+  const { register, handleSubmit, formState: { errors } } = useForm<ResetForm>({
     resolver: zodResolver(resetSchema), defaultValues: { password: '', confirm: '' },
   });
 
   const onSubmit = async (values: ResetForm) => {
-    setError('');
+    if (busyRef.current) return;
+    busyRef.current = true;
+    setBusy(true);
+    setError(null);
     try {
       const { error: updateError } = await supabase.auth.updateUser({ password: values.password });
       if (updateError) throw updateError;
       setDone(true);
     } catch (err) {
-      const msg = getErrorMessage(err);
-      setError(/session|missing/i.test(msg) ? t('auth.invalidReset') : msg);
+      const resolved = resolveAuthError(err, lang);
+      const raw = rawAuthMessage(err);
+      if (/session|missing|expired/i.test(raw)) setError({ kind: 'generic', message: t('auth.invalidReset') });
+      else setError(resolved);
+    } finally {
+      busyRef.current = false;
+      setBusy(false);
     }
   };
 
@@ -398,14 +467,14 @@ export function ResetPasswordPage() {
             <p>{t('auth.resetSubtitle')}</p>
           </div>
           <form className="auth-form" onSubmit={handleSubmit(onSubmit)} noValidate>
-            {error && <div className="form-error" role="alert">{error}</div>}
-            <FieldShell label={t('auth.newPassword')} error={errors.password ? t('errors.password') : undefined}>
+            {error && <AuthErrorBanner error={error} busy={busy} retryLabel={copy.retry} onRetry={() => { void handleSubmit(onSubmit)(); }} />}
+            <FieldShell label={t('auth.newPassword')} hint={copy.passwordHint} error={errors.password ? copy.passwordTooShort : undefined}>
               <Input type="password" autoComplete="new-password" placeholder="••••••••" {...register('password')} />
             </FieldShell>
             <FieldShell label={t('auth.password')} error={errors.confirm ? t('errors.passwordsMismatch') : undefined}>
               <Input type="password" autoComplete="new-password" placeholder="••••••••" {...register('confirm')} />
             </FieldShell>
-            <Button type="submit" size="lg" full loading={isSubmitting}>{t('auth.updatePassword')}</Button>
+            <Button type="submit" size="lg" full loading={busy} disabled={busy}>{t('auth.updatePassword')}</Button>
           </form>
         </>
       )}
@@ -467,17 +536,19 @@ export function AuthCallbackPage() {
 }
 
 export function VerifyEmailPage() {
-  const { t } = useT();
+  const { t, lang } = useT();
   const navigate = useNavigate();
   const [params] = useSearchParams();
   const email = params.get('email') || '';
   const [sending, setSending] = useState(false);
+  const busyRef = useRef(false);
   const [sent, setSent] = useState(false);
-  const [error, setError] = useState('');
+  const [error, setError] = useState<ResolvedAuthError | null>(null);
 
   const resend = async () => {
-    if (!email) return;
-    setSending(true); setError(''); setSent(false);
+    if (!email || busyRef.current) return;
+    busyRef.current = true;
+    setSending(true); setError(null); setSent(false);
     try {
       const { error: resendError } = await supabase.auth.resend({
         type: 'signup', email,
@@ -486,9 +557,9 @@ export function VerifyEmailPage() {
       if (resendError) throw resendError;
       setSent(true);
     } catch (err) {
-      const msg = getErrorMessage(err);
-      setError(/rate|too many/i.test(msg) ? t('errors.rateLimit') : msg);
+      setError(resolveAuthError(err, lang));
     } finally {
+      busyRef.current = false;
       setSending(false);
     }
   };
@@ -503,8 +574,8 @@ export function VerifyEmailPage() {
           <p>{t('auth.verifyBody', { email: email || '—' })}</p>
         </div>
         {sent && <div className="form-success"><CheckCircle2 size={16} /> {t('auth.resendSent')}</div>}
-        {error && <div className="form-error" role="alert">{error}</div>}
-        <Button size="lg" full variant="secondary" loading={sending} onClick={resend} disabled={!email}>{t('auth.resend')}</Button>
+        {error && <div className="form-error" role="alert">{error.message}</div>}
+        <Button size="lg" full variant="secondary" loading={sending} onClick={resend} disabled={!email || sending}>{t('auth.resend')}</Button>
         <Button size="lg" full onClick={() => navigate('/login', { state: { email } })}>{t('auth.backToLogin')}</Button>
       </div>
     </AuthShell>

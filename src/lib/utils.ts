@@ -1,4 +1,5 @@
 import type { Profile } from '../types';
+import { classifyAuthError, rawAuthMessage } from './authErrors.ts';
 
 export function cn(...parts: Array<string | false | null | undefined>): string {
   return parts.filter(Boolean).join(' ');
@@ -78,21 +79,19 @@ export function randomCode(len = 6): string {
 }
 
 export function getErrorMessage(error: unknown, fallback = 'Something went wrong'): string {
-  if (typeof error === 'string') return error;
-  if (error && typeof error === 'object') {
-    const e = error as { message?: string; error_description?: string; details?: string; hint?: string; code?: string };
-    const msg = e.message || e.error_description || e.details || e.hint;
-    if (msg) {
-      if (/Invalid login credentials/i.test(msg)) return 'Incorrect email or password.';
-      if (/Email not confirmed/i.test(msg)) return 'Please verify your email first.';
-      if (/User already registered/i.test(msg)) return 'This email already has an account.';
-      if (/duplicate key.*username|profiles_username_key/i.test(msg)) return 'That username is already taken.';
-      if (/Failed to fetch|NetworkError|Load failed/i.test(msg)) return 'Network unavailable. Check your connection and try again.';
-      if (/rate limit|Too many requests|over_email_send_rate_limit/i.test(msg)) return 'Too many attempts. Wait a moment and try again.';
-      return msg;
-    }
+  const msg = rawAuthMessage(error);
+  if (!msg) return fallback;
+  switch (classifyAuthError(error).kind) {
+    case 'rateLimit': return 'Too many tries. Wait a few minutes and try again.';
+    case 'emailInUse': return 'This email already has an account.';
+    case 'passwordTooShort': return 'Password is too short. Use at least 6 characters.';
+    case 'weakPassword': return 'Pick a stronger password. Use at least 6 characters and avoid common words.';
+    case 'invalidCredentials': return 'Incorrect email or password.';
+    case 'emailNotConfirmed': return 'Please verify your email first.';
+    case 'network': return 'Network unavailable. Check your connection and try again.';
+    case 'usernameTaken': return 'That username is already taken.';
+    default: return msg;
   }
-  return fallback;
 }
 
 export function uid(): string {

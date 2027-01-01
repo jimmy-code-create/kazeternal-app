@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { CATALOG, GAMES, gameTitle, gameTagline } from '../src/features/games/catalog.ts';
 import { avatarTone, clamp, getErrorMessage, graphemeCount, initials } from '../src/lib/utils.ts';
+import { MIN_PASSWORD_LENGTH, authCopy, classifyAuthError, resolveAuthError } from '../src/lib/authErrors.ts';
 
 test('game library has 24 unique titles with valid metadata', () => {
   assert.equal(GAMES.length, 24);
@@ -54,4 +55,32 @@ test('error messages are mapped to friendly text', () => {
   assert.equal(getErrorMessage({ message: 'Failed to fetch' }), 'Network unavailable. Check your connection and try again.');
   assert.equal(getErrorMessage('plain error'), 'plain error');
   assert.equal(getErrorMessage(null, 'fallback'), 'fallback');
+});
+
+test('auth errors explain the real reason and never show a bare rate-limit message', () => {
+  assert.equal(MIN_PASSWORD_LENGTH, 6);
+  const rate = resolveAuthError({ code: 'over_email_send_rate_limit', message: 'email rate limit exceeded', status: 429 }, 'en');
+  assert.equal(rate.kind, 'rateLimit');
+  assert.equal(rate.message, 'Too many tries. Wait a few minutes and try again.');
+  assert.equal(resolveAuthError({ message: 'Too many attempts' }, 'en').message, 'Too many tries. Wait a few minutes and try again.');
+  assert.match(resolveAuthError({ message: 'Too many requests' }, 'zh-CN').message, /等几分钟/);
+
+  const existing = resolveAuthError({ code: 'user_already_exists', message: 'User already registered' }, 'en');
+  assert.equal(existing.kind, 'emailInUse');
+  assert.match(existing.message, /already has an account/);
+  assert.match(resolveAuthError({ message: 'A user with this email address has already been registered' }, 'en').message, /already has an account/);
+
+  const short = resolveAuthError({ code: 'weak_password', message: 'Password should be at least 6 characters.' }, 'en');
+  assert.equal(short.kind, 'passwordTooShort');
+  assert.match(short.message, /at least 6 characters/);
+  assert.match(resolveAuthError({ message: 'Password is too short' }, 'zh-CN').message, /6 个字符/);
+});
+
+test('generic auth errors keep a useful reason and hide internal details', () => {
+  assert.equal(resolveAuthError({ message: 'Signups are paused for this project' }, 'en').message, 'Signups are paused for this project');
+  assert.equal(resolveAuthError({ message: 'Database error saving new user' }, 'en').message, 'Something went wrong. Please try again.');
+  assert.equal(resolveAuthError(null, 'en').message, 'Something went wrong. Please try again.');
+  assert.equal(classifyAuthError({ message: 'Failed to fetch' }).kind, 'network');
+  assert.equal(classifyAuthError({ message: 'Invalid login credentials' }).kind, 'invalidCredentials');
+  assert.equal(authCopy('zh-TW').retry, '再試一次');
 });
