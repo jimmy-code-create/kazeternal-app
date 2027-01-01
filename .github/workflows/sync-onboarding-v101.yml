@@ -10,7 +10,6 @@ permissions:
 
 jobs:
   sync:
-    if: ${{ !hashFiles('src/features/onboarding/OnboardingPage.tsx') }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -21,7 +20,7 @@ jobs:
       - name: Download bundle
         run: curl -fL "https://csesoljkirbyhrpqhlhl.supabase.co/storage/v1/object/public/media/046a8f52-e10a-43c6-8c8b-14345b070577/onboarding-v101.zip" -o /tmp/bundle.tar.gz
 
-      - name: Extract and push
+      - name: Apply onboarding files
         run: |
           tar -xzf /tmp/bundle.tar.gz -C .
           git config user.name "github-actions[bot]"
