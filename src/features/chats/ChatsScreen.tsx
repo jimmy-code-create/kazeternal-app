@@ -97,7 +97,7 @@ export function ChatsScreen() {
         <div className="input-group chat-search">
           <Search size={17} />
           <Input value={searchText} onChange={(e) => setSearchText(e.target.value)} placeholder={t('chats.search')} />
-          {searchText && <button type="button" className="input-action icon-btn icon-btn-sm" aria-label="Clear search" onClick={() => setSearchText('')}><X size={15} /></button>}
+          {searchText && <button type="button" className="input-action icon-btn icon-btn-sm" aria-label={t('chats.clearSearch')} onClick={() => setSearchText('')}><X size={15} /></button>}
         </div>
         <Segmented value={tab} onChange={setTab} options={tabs.map((x) => ({ value: x.value, label: <span>{x.label}{x.count ? ` · ${x.count}` : ''}</span> }))} className="chats-tabs" />
       </div>
@@ -111,14 +111,17 @@ export function ChatsScreen() {
       ) : filtered.length === 0 ? (
         <EmptyState
           icon={tab === 'archived' ? <Archive size={25} /> : tab === 'circles' ? <Users size={25} /> : <MessageCircle size={25} />}
-          title={searchText ? t('chats.noPeople') : t('chats.empty')}
-          body={searchText ? t('chats.search') : t('chats.emptyBody')}
-          action={!searchText && tab !== 'archived' ? (
-            <div className="row wrap" style={{ justifyContent: 'center' }}>
-              <Button size="sm" icon={<Plus size={15} />} onClick={() => { setNewTab('direct'); setNewOpen(true); }}>{t('chats.newChat')}</Button>
-              <Button size="sm" variant="secondary" icon={<Users size={15} />} onClick={() => { setNewTab('circle'); setNewOpen(true); }}>{t('chats.newCircle')}</Button>
-            </div>
-          ) : undefined}
+          title={searchText ? t('chats.noPeople') : tab === 'archived' ? t('chats.emptyArchivedTitle') : tab === 'unread' ? t('chats.emptyUnreadTitle') : tab === 'circles' ? t('chats.emptyCirclesTitle') : t('chats.empty')}
+          body={searchText ? t('chats.search') : tab === 'archived' ? t('chats.emptyArchivedBody') : tab === 'unread' ? t('chats.emptyUnreadBody') : tab === 'circles' ? t('chats.emptyCirclesBody') : t('chats.emptyBody')}
+          action={searchText ? (
+            <Button size="sm" variant="secondary" onClick={() => setSearchText('')}>{t('chats.clearSearch')}</Button>
+          ) : tab === 'all' ? (
+            <Button size="sm" icon={<Plus size={15} />} onClick={() => { setNewTab('direct'); setNewOpen(true); }}>{t('chats.newChat')}</Button>
+          ) : tab === 'circles' ? (
+            <Button size="sm" icon={<Users size={15} />} onClick={() => { setNewTab('circle'); setNewOpen(true); }}>{t('chats.newCircle')}</Button>
+          ) : (
+            <Button size="sm" variant="secondary" icon={<MessageCircle size={15} />} onClick={() => setTab('all')}>{t('chats.browseAll')}</Button>
+          )}
         />
       ) : (
         <div className="chat-list card">
@@ -176,6 +179,7 @@ function NewChatModal({
   open, initialTab, onClose, onCreated,
 }: { open: boolean; initialTab: NewTab; onClose: () => void; onCreated: (id: string) => void }) {
   const { t } = useT();
+  const navigate = useNavigate();
   const userId = useAuthStore((s) => s.user?.id) as string;
   const [tab, setTab] = useState<NewTab>(initialTab);
   const [query, setQuery] = useState('');
@@ -264,10 +268,20 @@ function NewChatModal({
         {tab === 'direct' && (
           <>
             <div className="input-group"><Search size={17} /><Input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={t('chats.searchPeople')} autoFocus /></div>
-            {debounced.length >= 2 && searchQuery.isLoading ? <div className="page-loader" style={{ minHeight: 100 }}><Spinner /></div> : (
+            {debounced.length >= 2 && searchQuery.isLoading ? <div className="page-loader" style={{ minHeight: 100 }}><Spinner size={18} /><span>{t('common.loading')}</span></div> : (
               <div className="picker-list">
                 {debounced.length < 2 && <span className="field-label">{t('friends.title')}</span>}
-                {directList.length === 0 ? <EmptyState icon={<Users size={22} />} title={debounced.length >= 2 ? t('chats.noPeople') : t('friends.empty')} body={debounced.length >= 2 ? t('friends.search') : t('friends.emptyBody')} compact /> : directList.map((p) => (
+                {directList.length === 0 ? (
+                  <EmptyState
+                    icon={<Users size={22} />}
+                    title={debounced.length >= 2 ? t('chats.noPeople') : t('friends.empty')}
+                    body={debounced.length >= 2 ? t('friends.search') : t('friends.emptyBody')}
+                    action={debounced.length >= 2
+                      ? <Button size="sm" variant="secondary" onClick={() => setQuery('')}>{t('chats.clearSearch')}</Button>
+                      : <Button size="sm" variant="secondary" onClick={() => { onClose(); navigate('/friends?tab=search'); }}>{t('friends.addFriend')}</Button>}
+                    compact
+                  />
+                ) : directList.map((p) => (
                   <button key={p.id} type="button" className="picker-row" disabled={busyId === p.id} onClick={() => void startDirect(p)}>
                     <Avatar name={p.display_name} src={p.avatar_url} size={42} />
                     <span className="grow"><b>{p.display_name}</b><small>@{p.username}</small></span>
@@ -290,7 +304,15 @@ function NewChatModal({
             </FieldShell>
             <div>
               <span className="field-label" style={{ marginBottom: 7 }}>{t('chats.chooseMembers')} {selected.size > 0 && <em>{selected.size}</em>}</span>
-              {loadingFriends ? <Spinner size={18} /> : friends.length === 0 ? <p className="form-note">{t('friends.emptyBody')}</p> : (
+              {loadingFriends ? <div className="page-loader" style={{ minHeight: 80 }}><Spinner size={18} /><span>{t('common.loading')}</span></div> : friends.length === 0 ? (
+                <EmptyState
+                  compact
+                  icon={<Users size={22} />}
+                  title={t('friends.empty')}
+                  body={t('friends.emptyBody')}
+                  action={<Button size="sm" variant="secondary" onClick={() => { onClose(); navigate('/friends?tab=search'); }}>{t('friends.addFriend')}</Button>}
+                />
+              ) : (
                 <div className="chip-select">
                   {friends.map((p) => (
                     <button key={p.id} type="button" className={cn('select-chip', selected.has(p.id) && 'is-selected')} onClick={() => toggleSelected(p.id)}>

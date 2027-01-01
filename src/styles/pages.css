@@ -148,6 +148,25 @@
 .profile-sheet-actions { display: flex; flex-direction: column; gap: 8px; }
 .profile-sheet-actions .btn { width: 100%; }
 
+/* ============ First-run onboarding ============ */
+.onboarding-screen { min-height: 100dvh; display: flex; align-items: center; justify-content: center; padding: calc(24px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom)); overflow-y: auto; background: radial-gradient(circle at 15% 12%, var(--primary-soft), transparent 46%), radial-gradient(circle at 88% 85%, var(--mint-soft), transparent 44%); }
+.onboarding-card { width: 100%; max-width: 460px; margin: auto; display: flex; flex-direction: column; gap: 18px; padding: 26px; }
+.onboarding-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.onboarding-step { font-size: 11.5px; font-weight: 650; color: var(--muted); white-space: nowrap; }
+.onboarding-progress { display: flex; gap: 6px; }
+.onboarding-progress i { height: 4px; flex: 1; border-radius: 99px; background: var(--surface-3); transition: background .2s; }
+.onboarding-progress i.is-active { background: var(--primary); }
+.onboarding-copy { display: flex; flex-direction: column; gap: 8px; }
+.onboarding-copy h1 { font-family: var(--font-display); font-size: clamp(26px, 5vw, 32px); font-weight: 560; letter-spacing: -.025em; line-height: 1.12; }
+.onboarding-copy p { color: var(--muted); font-size: 13.5px; line-height: 1.65; }
+.onboarding-form { display: flex; flex-direction: column; gap: 18px; }
+.onboarding-avatar-step { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 8px 0 2px; text-align: center; }
+.onboarding-avatar-note { margin: 0; }
+.onboarding-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 4px; }
+.onboarding-actions > span { flex: 1; }
+.onboarding-actions .btn:last-child { margin-left: auto; }
+.onboarding-card .input[type='date'] { color-scheme: inherit; }
+
 /* ============ Profile ============ */
 .profile-hero { overflow: hidden; margin-bottom: 22px; }
 .profile-cover { position: relative; height: 126px; background: linear-gradient(135deg, #201d2c 0%, #14151b 55%, #1c2027 100%); overflow: hidden; }
@@ -163,6 +182,9 @@
 .status-chip { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; padding: 5px 11px; border-radius: 99px; background: var(--surface-2); font-size: 12px; color: var(--text-2); }
 .status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--mint); }
 .profile-bio { color: var(--text-2); font-size: 14px; line-height: 1.62; margin: 12px 0 8px; white-space: pre-wrap; }
+.profile-bio-empty { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin: 12px 0 8px; }
+.profile-bio-empty p { color: var(--muted); font-size: 14px; line-height: 1.6; }
+.profile-state-card .page-loader { min-height: 160px; }
 .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 0 22px 22px; }
 .stat-card { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 13px 8px; border-radius: 16px; background: var(--surface-2); border: 1px solid var(--line); color: var(--muted); }
 .stat-card b { font-size: 19px; font-weight: 750; color: var(--text); line-height: 1.2; }
@@ -267,6 +289,7 @@
 .chat-top { padding-top: calc(12px + env(safe-area-inset-top)); }
 .chat-shell .page-loader { flex: 1; }
 .chat-scroll { gap: 0; }
+.chat-scroll > .empty { margin: auto; width: 100%; }
 .day-divider { display: flex; align-items: center; justify-content: center; margin: 14px 0 10px; }
 .day-divider span { font-size: 10.5px; font-weight: 650; color: var(--faint); background: var(--surface-2); padding: 4px 11px; border-radius: 99px; letter-spacing: .02em; }
 .msg-row { display: flex; align-items: flex-end; gap: 8px; margin-top: 3px; max-width: 100%; }

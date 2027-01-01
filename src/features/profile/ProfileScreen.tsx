@@ -5,7 +5,7 @@ import {
   ArrowLeft, Bell, BellRing, Camera, ChevronRight, Globe2, Heart, Languages, LockKeyhole, LogOut, MoonStar,
   Pencil, ShieldCheck, Sparkles, UserRound, Users, Gamepad2, MessageCircleHeart, ImagePlus, Check,
 } from 'lucide-react';
-import { Avatar, Badge, Button, ConfirmDialog, FieldShell, Input, PageHeader, Spinner, Textarea } from '../../components/ui';
+import { Avatar, Button, ConfirmDialog, EmptyState, FieldShell, Input, PageHeader, PageLoader, Spinner, Textarea } from '../../components/ui';
 import { Brand } from '../../components/Brand';
 import { supabase } from '../../lib/supabase';
 import { useAuthStore } from '../../stores/auth';
@@ -19,7 +19,7 @@ import { getFriendIds } from '../../services/chat';
 export function ProfileScreen() {
   const { t, lang } = useT();
   const navigate = useNavigate();
-  const { profile, user, signOut } = useAuthStore();
+  const { profile, user, signOut, loadingProfile, refresh } = useAuthStore();
   const userId = user?.id as string;
   const [confirmSignOut, setConfirmSignOut] = useState(false);
   const [signingOut, setSigningOut] = useState(false);
@@ -74,7 +74,19 @@ export function ProfileScreen() {
   return (
     <div className="page page-mid">
       <PageHeader title={t('profile.title')} subtitle={t('brand.tagline')} />
-      {profile && (
+      {!profile ? (
+        <section className="card card-pad profile-state-card">
+          {loadingProfile ? <PageLoader label={t('profile.loading')} /> : (
+            <EmptyState
+              compact
+              icon={<UserRound size={26} />}
+              title={t('profile.emptyTitle')}
+              body={t('profile.emptyBody')}
+              action={<Button size="sm" variant="secondary" onClick={() => { if (userId) void refresh(); else navigate('/login'); }}>{t('common.retry')}</Button>}
+            />
+          )}
+        </section>
+      ) : (
         <section className="profile-hero card">
           <div className="profile-cover">
             <span className="profile-cover-e">e</span>
@@ -92,7 +104,12 @@ export function ProfileScreen() {
               <Button variant="secondary" icon={<Pencil size={15} />} onClick={() => navigate('/profile/edit')}>{t('profile.edit')}</Button>
             </div>
             {profile.status_text && <div className="status-chip"><span className="status-dot" />{profile.status_text}</div>}
-            <p className="profile-bio">{profile.bio || t('profile.noBio')}</p>
+            {profile.bio ? <p className="profile-bio">{profile.bio}</p> : (
+              <div className="profile-bio-empty">
+                <p>{t('profile.noBio')}</p>
+                <button type="button" className="text-link" onClick={() => navigate('/profile/edit')}>{t('profile.addBio')}</button>
+              </div>
+            )}
             <span className="small faint">{t('profile.joined', { date: formatDate(profile.created_at, lang) })}</span>
           </div>
           <div className="stats-row">
@@ -135,7 +152,7 @@ export function ProfileScreen() {
         <Button variant="ghost" icon={<LogOut size={17} />} onClick={() => setConfirmSignOut(true)} className="signout-btn">{t('auth.signOut')}</Button>
         <div className="profile-brand-foot">
           <Brand size="sm" tagline />
-          <span className="small faint">Kazeternal · v1.0.0</span>
+          <span className="small faint">Kazeternal · v1.0.1</span>
         </div>
       </div>
 
@@ -208,7 +225,7 @@ export function EditProfilePage() {
           </div>
           <div className="grow">
             <Button variant="secondary" size="sm" icon={<ImagePlus size={15} />} loading={uploading} onClick={() => fileRef.current?.click()}>{t('profile.changeAvatar')}</Button>
-            <p className="small faint" style={{ marginTop: 6 }}>JPG, PNG or WebP · max 25 MB</p>
+            <p className="small faint" style={{ marginTop: 6 }}>{t('profile.avatarHint')}</p>
           </div>
           <input ref={fileRef} type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden onChange={(e) => { void pickAvatar(e.target.files?.[0]); e.target.value = ''; }} />
         </div>

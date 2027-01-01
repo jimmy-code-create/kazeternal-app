@@ -34,7 +34,7 @@ const en: Record<string, string> = {
   'common.block': 'Block', 'common.unblock': 'Unblock', 'common.add': 'Add', 'common.accept': 'Accept',
   'common.reject': 'Decline', 'common.pending': 'Pending', 'common.added': 'Added', 'common.viewAll': 'View all',
   'common.saved': 'Saved', 'common.uploading': 'Uploading…', 'common.unknown': 'Unknown', 'common.now': 'Now',
-  'common.regenerate': 'Shuffle', 'common.all': 'All', 'common.new': 'New',
+  'common.regenerate': 'Shuffle', 'common.all': 'All', 'common.new': 'New', 'common.someone': 'Someone',
 
   'nav.home': 'Home', 'nav.chats': 'Chats', 'nav.games': 'Games', 'nav.friends': 'Friends', 'nav.profile': 'Profile',
 
@@ -64,6 +64,16 @@ const en: Record<string, string> = {
   'auth.authCallback': 'Verifying your link…', 'auth.authCallbackError': 'This link could not be verified. Request a new one and try again.',
   'auth.emailNotVerified': 'Please verify your email before signing in.', 'auth.or': 'or', 'auth.privacyNote': 'By continuing, you agree to keep Kazeternal kind and respectful for everyone.',
 
+  'onboarding.step': 'Step {current} of 3', 'onboarding.welcome': 'A little space for the two of you',
+  'onboarding.nameTitle': 'What should we call you?', 'onboarding.nameBody': 'This is the name the two of you will see.',
+  'onboarding.nameHint': 'You can change it later in your profile.', 'onboarding.namePlaceholder': 'Your name',
+  'onboarding.avatarTitle': 'Pick a little picture', 'onboarding.avatarBody': 'A photo, a sky, anything that feels like you.',
+  'onboarding.avatarUpload': 'Choose a photo', 'onboarding.avatarOptional': 'Optional — you can change it any time.',
+  'onboarding.dateTitle': 'When did your story begin?', 'onboarding.dateBody': 'Your anniversary date. We will keep it close.',
+  'onboarding.dateLabel': 'Anniversary date', 'onboarding.dateHint': 'Choose the day that belongs to you two.',
+  'onboarding.invalidDate': 'Choose a valid date that is not in the future.', 'onboarding.finish': 'Open our space',
+  'onboarding.saved': 'Welcome home.',
+
   'home.morning': 'Good morning', 'home.afternoon': 'Good afternoon', 'home.evening': 'Good evening',
   'home.subtitle': 'The wind carries something good today.', 'home.quickNewChat': 'New chat', 'home.quickPlay': 'Play a game',
   'home.quickFindFriends': 'Find friends', 'home.recentChats': 'Recent conversations', 'home.noChats': 'No conversations yet',
@@ -72,6 +82,7 @@ const en: Record<string, string> = {
   'home.noActivity': 'No friends online right now. Send a note and let them know you are thinking of them.',
   'home.starterTitle': 'A question to open the door', 'home.friendsOnline': '{count} friends online', 'home.groups': 'Your circles',
   'home.noGroups': 'No circles yet', 'home.newCircle': 'New circle', 'home.becauseQuiet': 'Quiet hours are on. Notifications will rest until {time}.',
+  'home.friendFallback': 'friend',
 
   'chats.title': 'Chats', 'chats.search': 'Search conversations', 'chats.all': 'All', 'chats.unread': 'Unread',
   'chats.circles': 'Circles', 'chats.archived': 'Archived', 'chats.empty': 'Quiet for now',
@@ -104,6 +115,11 @@ const en: Record<string, string> = {
   'chats.archivedNotice': 'Showing archived conversations', 'chats.muted': 'Muted', 'chats.unmute': 'Unmute',
   'chats.mute': 'Mute notifications', 'chats.archive': 'Archive', 'chats.unarchive': 'Restore', 'chats.requestUnavailable': 'This person cannot receive messages right now.',
   'chats.translateNotConfigured': 'Translation service is not configured. The original message is safe and unchanged.',
+  'chats.clearSearch': 'Clear search', 'chats.emptyTitle': 'No messages yet', 'chats.sayHello': 'Say hello',
+  'chats.backToList': 'Back to chats', 'chats.browseAll': 'View all chats', 'chats.untitledCircle': 'Circle',
+  'chats.untitledChat': 'Chat', 'chats.emptyArchivedTitle': 'Nothing archived', 'chats.emptyArchivedBody': 'Conversations you archive will rest here.',
+  'chats.emptyUnreadTitle': 'All caught up', 'chats.emptyUnreadBody': 'No unread conversations right now.',
+  'chats.emptyCirclesTitle': 'No circles yet', 'chats.emptyCirclesBody': 'Gather your favorite people in a small circle.',
 
   'friends.title': 'Friends', 'friends.search': 'Find people by name or @username', 'friends.requests': 'Requests',
   'friends.addFriend': 'Add friend', 'friends.incoming': 'Received', 'friends.outgoing': 'Sent',
@@ -114,6 +130,7 @@ const en: Record<string, string> = {
   'friends.blocked': 'Blocked', 'friends.reportUser': 'Report {name}', 'friends.sharedCircles': 'Shared circles',
   'friends.recentlyActive': 'Recently active', 'friends.friendSince': 'Friends since {date}', 'friends.message': 'Message',
   'friends.pendingBadge': 'Pending', 'friends.searchHint': 'Search to add new friends',
+  'friends.loading': 'Gathering your people…', 'friends.clearSearch': 'Clear search',
 
   'games.title': 'Games', 'games.subtitle': 'A little play, a little closer.', 'games.featured': 'Featured',
   'games.conversation': 'Just us, talking', 'games.word': 'Words & riddles', 'games.multiplayer': 'Live rooms',
@@ -137,6 +154,8 @@ const en: Record<string, string> = {
   'games.soloHint': 'Play at your own pace.', 'games.saved': 'Saved automatically',
   'games.answerLocked': 'Answer locked in', 'games.higher': 'Higher ↑', 'games.lower': 'Lower ↓', 'games.correctGuess': 'Correct!',
   'games.secretWas': 'The number was {n}', 'games.inProgress': 'In progress', 'chats.jump': 'Jump to latest',
+  'games.minutesShort': '{min} min', 'games.emptyTitle': 'The games are resting',
+  'games.emptyBody': 'Take a breath, then come back to play.', 'games.backHome': 'Back to home',
 
   'profile.title': 'Profile', 'profile.edit': 'Edit profile', 'profile.bio': 'Bio', 'profile.status': 'Status',
   'profile.joined': 'Joined {date}', 'profile.friendCount': 'Friends', 'profile.circleCount': 'Circles', 'profile.gameCount': 'Games',
@@ -144,12 +163,17 @@ const en: Record<string, string> = {
   'profile.settings': 'Settings', 'profile.privacy': 'Privacy center', 'profile.language': 'Language', 'profile.theme': 'Appearance',
   'profile.notifications': 'Notifications', 'profile.wellbeing': 'Wellbeing', 'profile.blockedUsers': 'Blocked users',
   'profile.account': 'Account', 'profile.viewProfile': 'View profile', 'profile.usernameLabel': '@{username}',
+  'profile.avatarHint': 'JPG, PNG or WebP · up to 25 MB', 'profile.loading': 'Opening your space…',
+  'profile.emptyTitle': 'Your profile is still quiet', 'profile.emptyBody': 'Take a breath and try again, or add a few words about you.',
+  'profile.addBio': 'Add a line',
 
   'settings.title': 'Settings', 'settings.preferences': 'Your space', 'settings.languageDesc': 'Choose the language you read best.',
   'settings.themeDesc': 'Make Kazeternal feel like yours.', 'settings.privacyDesc': 'Control what others can see.',
   'settings.notificationsDesc': 'Keep only the updates you want.', 'settings.wellbeingDesc': 'Quiet hours, breaks and a calmer pace.',
   'settings.accountDesc': 'Sessions, data and account access.', 'settings.signOut': 'Sign out', 'settings.signOutConfirm': 'Sign out of Kazeternal on this device?',
   'settings.about': 'About Kazeternal', 'settings.version': 'Version {version}', 'settings.saved': 'Settings saved.',
+  'settings.themeNote': 'Kazeternal uses Obsidian, Pearl, Lavender, Mint, Peach and Sky across every theme.',
+  'settings.languageNote': 'Chinese (Simplified and Traditional) and English are fully translated. Other languages cover the main navigation and common actions, with English as a fallback.',
 
   'theme.dark': 'Dark', 'theme.light': 'Light', 'theme.system': 'System', 'theme.darkDesc': 'Obsidian night, soft light.',
   'theme.lightDesc': 'Pearl morning, clear space.', 'theme.systemDesc': 'Follows your device appearance.',
@@ -166,6 +190,9 @@ const en: Record<string, string> = {
   'privacy.deleteConfirm': 'Delete your account permanently?', 'privacy.noBlocked': 'You have not blocked anyone.',
   'privacy.visibilityDesc': 'Friends only is the gentlest default.',
   'privacy.signedOutAll': 'Other sessions have been signed out.',
+  'privacy.discoverabilityNote': 'Profiles stay discoverable by username for friend requests. Private fields such as email and settings are never shown.',
+  'privacy.currentSession': 'Supabase Auth · This device',
+  'privacy.securityNote': 'Kazeternal does not claim end-to-end encryption. Messages are protected by secure authentication, transport encryption and database Row Level Security. Media is stored in a public-read bucket with unguessable links; do not share anything you would not want copied.',
 
   'wellbeing.title': 'Wellbeing', 'wellbeing.quietHours': 'Quiet hours', 'wellbeing.quietDesc': 'Notifications stay quiet during this time.',
   'wellbeing.from': 'From', 'wellbeing.to': 'To', 'wellbeing.breaks': 'Break reminders', 'wellbeing.breaksDesc': 'A gentle reminder to rest your eyes and move a little.',
@@ -174,6 +201,7 @@ const en: Record<string, string> = {
   'wellbeing.summaryDesc': 'Group notifications into one calm digest.', 'wellbeing.sessionTime': 'This session: {min} minutes',
   'wellbeing.breakTime': 'Time for a slow breath. Stretch, sip some water, and look somewhere far away.',
   'wellbeing.breakDismiss': 'Thank you', 'wellbeing.breakLater': 'Later', 'wellbeing.quietActive': 'Quiet hours are active.',
+  'wellbeing.gentleNote': 'Kazeternal never uses streaks or guilt to keep you here. Come and go as you please.',
 
   'notifications.title': 'Notifications', 'notifications.markAll': 'Mark all read', 'notifications.empty': 'Nothing new',
   'notifications.emptyBody': 'Requests, messages and invitations will appear here.', 'notifications.friendRequest': 'sent you a friend request',
@@ -191,6 +219,7 @@ const en: Record<string, string> = {
   'account.emailSent': 'Check your inbox for the link.', 'account.sessions': 'Active sessions', 'account.sessionsDesc': 'Sign out everywhere if you used a shared device.',
   'account.delete': 'Delete account', 'account.deleteDesc': 'Start a permanent deletion from the Privacy center.',
   'account.goPrivacy': 'Open Privacy center', 'account.memberSince': 'Member since {date}',
+  'account.sessionNote': 'Session tokens are stored locally on this device and refreshed securely. Sign out of all other sessions if you used a shared device.',
 
   'errors.generic': 'Something went wrong. Please try again.', 'errors.required': 'This field is required.',
   'errors.credentials': 'Incorrect email or password.', 'errors.network': 'Network unavailable. Check your connection and try again.',
@@ -225,7 +254,7 @@ const zhCN: Record<string, string> = {
   'common.block': '拉黑', 'common.unblock': '解除拉黑', 'common.add': '添加', 'common.accept': '接受',
   'common.reject': '拒绝', 'common.pending': '待处理', 'common.added': '已添加', 'common.viewAll': '查看全部',
   'common.saved': '已保存', 'common.uploading': '上传中…', 'common.unknown': '未知', 'common.now': '刚刚',
-  'common.regenerate': '换一组', 'common.all': '全部', 'common.new': '新',
+  'common.regenerate': '换一组', 'common.all': '全部', 'common.new': '新', 'common.someone': '有人',
 
   'nav.home': '首页', 'nav.chats': '聊天', 'nav.games': '游戏', 'nav.friends': '好友', 'nav.profile': '我的',
 
@@ -253,6 +282,16 @@ const zhCN: Record<string, string> = {
   'auth.authCallback': '正在验证链接…', 'auth.authCallbackError': '链接验证失败。请重新获取链接后再试。',
   'auth.emailNotVerified': '请先验证邮箱，然后登录。', 'auth.or': '或', 'auth.privacyNote': '继续使用即表示你愿意让 Kazeternal 始终友善、彼此尊重。',
 
+  'onboarding.step': '第 {current} 步，共 3 步', 'onboarding.welcome': '留一点只属于你们的空间',
+  'onboarding.nameTitle': '我们该怎么称呼你？', 'onboarding.nameBody': '这是对方会看到的那个名字。',
+  'onboarding.nameHint': '之后随时可以在资料里修改。', 'onboarding.namePlaceholder': '你的名字',
+  'onboarding.avatarTitle': '选一张小小的头像', 'onboarding.avatarBody': '一张照片、一片天空，像你的都可以。',
+  'onboarding.avatarUpload': '选择照片', 'onboarding.avatarOptional': '可以不选，之后随时更换。',
+  'onboarding.dateTitle': '你们的故事从哪天开始？', 'onboarding.dateBody': '你们的纪念日，我们会好好记住。',
+  'onboarding.dateLabel': '纪念日', 'onboarding.dateHint': '选一个只属于你们两个人的日子。',
+  'onboarding.invalidDate': '请选择一个有效的日期，不能是未来。', 'onboarding.finish': '进入我们的空间',
+  'onboarding.saved': '欢迎回家。',
+
   'home.morning': '早上好', 'home.afternoon': '下午好', 'home.evening': '晚上好',
   'home.subtitle': '今天的风，会带来一点好消息。', 'home.quickNewChat': '新对话', 'home.quickPlay': '玩一局',
   'home.quickFindFriends': '找朋友', 'home.recentChats': '最近对话', 'home.noChats': '还没有对话',
@@ -261,6 +300,7 @@ const zhCN: Record<string, string> = {
   'home.noActivity': '现在没有朋友在线。发一句问候，让对方知道你在想他。',
   'home.starterTitle': '用一个问题，打开一扇门', 'home.friendsOnline': '{count} 位朋友在线', 'home.groups': '你的圈子',
   'home.noGroups': '还没有圈子', 'home.newCircle': '新建圈子', 'home.becauseQuiet': '免打扰时段已开启，通知会安静到 {time}。',
+  'home.friendFallback': '朋友',
 
   'chats.title': '聊天', 'chats.search': '搜索对话', 'chats.all': '全部', 'chats.unread': '未读',
   'chats.circles': '圈子', 'chats.archived': '已归档', 'chats.empty': '此刻很安静',
@@ -291,6 +331,11 @@ const zhCN: Record<string, string> = {
   'chats.archivedNotice': '正在查看已归档对话', 'chats.muted': '已静音', 'chats.unmute': '取消静音',
   'chats.mute': '消息免打扰', 'chats.archive': '归档', 'chats.unarchive': '恢复', 'chats.requestUnavailable': '对方现在无法接收消息。',
   'chats.translateNotConfigured': '翻译服务尚未配置。原文已妥善保留，没有改变。',
+  'chats.clearSearch': '清除搜索', 'chats.emptyTitle': '还没有消息', 'chats.sayHello': '说声你好',
+  'chats.backToList': '返回消息', 'chats.browseAll': '查看全部对话', 'chats.untitledCircle': '圈子',
+  'chats.untitledChat': '聊天', 'chats.emptyArchivedTitle': '还没有归档的对话', 'chats.emptyArchivedBody': '归档的对话会安静地留在这里。',
+  'chats.emptyUnreadTitle': '消息都看完了', 'chats.emptyUnreadBody': '现在没有未读的对话。',
+  'chats.emptyCirclesTitle': '还没有圈子', 'chats.emptyCirclesBody': '把喜欢的人聚进一个小圈子。',
 
   'friends.title': '好友', 'friends.search': '按昵称或 @用户名找人', 'friends.requests': '好友请求',
   'friends.addFriend': '添加好友', 'friends.incoming': '收到的', 'friends.outgoing': '发出的',
@@ -301,6 +346,7 @@ const zhCN: Record<string, string> = {
   'friends.blocked': '已拉黑', 'friends.reportUser': '举报 {name}', 'friends.sharedCircles': '共同圈子',
   'friends.recentlyActive': '最近活跃', 'friends.friendSince': '{date} 成为好友', 'friends.message': '发消息',
   'friends.pendingBadge': '待处理', 'friends.searchHint': '搜索并添加新朋友',
+  'friends.loading': '正在把朋友们聚过来…', 'friends.clearSearch': '清除搜索',
 
   'games.title': '游戏', 'games.subtitle': '玩一小会儿，靠近一点点。', 'games.featured': '精选',
   'games.conversation': '只是我们，聊聊天', 'games.word': '文字与谜语', 'games.multiplayer': '实时房间',
@@ -324,6 +370,8 @@ const zhCN: Record<string, string> = {
   'games.revealAnswer': '看答案', 'games.passPlay': '传递共玩', 'games.soloHint': '按自己的节奏来。', 'games.saved': '已自动保存',
   'games.answerLocked': '答案已提交', 'games.higher': '再高一点 ↑', 'games.lower': '再低一点 ↓', 'games.correctGuess': '猜中了！',
   'games.secretWas': '答案是 {n}', 'games.inProgress': '进行中', 'chats.jump': '跳到最新',
+  'games.minutesShort': '{min} 分钟', 'games.emptyTitle': '游戏正在休息',
+  'games.emptyBody': '先歇一会儿，再回来玩一局。', 'games.backHome': '回到首页',
 
   'profile.title': '我的', 'profile.edit': '编辑资料', 'profile.bio': '个人简介', 'profile.status': '状态',
   'profile.joined': '{date} 加入', 'profile.friendCount': '好友', 'profile.circleCount': '圈子', 'profile.gameCount': '对局',
@@ -331,12 +379,17 @@ const zhCN: Record<string, string> = {
   'profile.settings': '设置', 'profile.privacy': '隐私中心', 'profile.language': '语言', 'profile.theme': '外观',
   'profile.notifications': '通知', 'profile.wellbeing': '关怀模式', 'profile.blockedUsers': '黑名单',
   'profile.account': '账号', 'profile.viewProfile': '查看主页', 'profile.usernameLabel': '@{username}',
+  'profile.avatarHint': 'JPG、PNG 或 WebP · 不超过 25 MB', 'profile.loading': '正在打开你的空间…',
+  'profile.emptyTitle': '你的主页还安安静静的', 'profile.emptyBody': '深呼吸再试一次，或者写一句关于你的话。',
+  'profile.addBio': '写一句',
 
   'settings.title': '设置', 'settings.preferences': '你的空间', 'settings.languageDesc': '选择你读起来最舒服的语言。',
   'settings.themeDesc': '让 Kazeternal 更像你的样子。', 'settings.privacyDesc': '决定别人可以看到什么。',
   'settings.notificationsDesc': '只保留你想要的消息。', 'settings.wellbeingDesc': '免打扰、休息提醒，和更从容的节奏。',
   'settings.accountDesc': '登录设备、数据与账号。', 'settings.signOut': '退出登录', 'settings.signOutConfirm': '要在这台设备上退出 Kazeternal 吗？',
   'settings.about': '关于 Kazeternal', 'settings.version': '版本 {version}', 'settings.saved': '设置已保存。',
+  'settings.themeNote': '无论哪种主题，Kazeternal 都用黑曜石、珠白、薰衣草、薄荷、蜜桃与天空色串起每个角落。',
+  'settings.languageNote': '简体中文、繁體中文与 English 已完整翻译。其他语言覆盖主要导航和常用操作，其余内容以英文显示。',
 
   'theme.dark': '深色', 'theme.light': '浅色', 'theme.system': '跟随系统', 'theme.darkDesc': '黑曜石之夜，柔和微光。',
   'theme.lightDesc': '珠白清晨，干净明亮。', 'theme.systemDesc': '跟随设备的显示外观。',
@@ -352,6 +405,9 @@ const zhCN: Record<string, string> = {
   'privacy.deleteDesc': '永久删除你的账号、消息和资料。此操作无法撤销。',
   'privacy.deleteConfirm': '要永久删除你的账号吗？', 'privacy.noBlocked': '你还没有拉黑任何人。',
   'privacy.visibilityDesc': '“仅好友”是最温柔的默认设置。', 'privacy.signedOutAll': '其他会话已退出。',
+  'privacy.discoverabilityNote': '别人仍可通过用户名找到你并发起好友请求。邮箱与设置等私密信息永远不会显示。',
+  'privacy.currentSession': 'Supabase Auth · 当前设备',
+  'privacy.securityNote': 'Kazeternal 不宣称端到端加密。消息受安全登录、传输加密与数据库行级安全保护。媒体存放在公开读取的存储空间中，链接难以猜测；请不要分享你不希望被复制的内容。',
 
   'wellbeing.title': '关怀模式', 'wellbeing.quietHours': '免打扰时段', 'wellbeing.quietDesc': '在这段时间内，通知会保持安静。',
   'wellbeing.from': '开始', 'wellbeing.to': '结束', 'wellbeing.breaks': '休息提醒', 'wellbeing.breaksDesc': '温柔提醒你歇一歇眼睛，起来动一动。',
@@ -360,6 +416,7 @@ const zhCN: Record<string, string> = {
   'wellbeing.summaryDesc': '把通知合并成一份安静的摘要。', 'wellbeing.sessionTime': '本次使用：{min} 分钟',
   'wellbeing.breakTime': '慢慢呼吸一下。伸个懒腰，喝口水，看看远处。',
   'wellbeing.breakDismiss': '好的', 'wellbeing.breakLater': '稍后', 'wellbeing.quietActive': '免打扰时段进行中。',
+  'wellbeing.gentleNote': 'Kazeternal 不会用连续签到或愧疚感留住你。来去都由你。',
 
   'notifications.title': '通知', 'notifications.markAll': '全部标为已读', 'notifications.empty': '暂时没有新消息',
   'notifications.emptyBody': '好友请求、消息和邀请会出现在这里。', 'notifications.friendRequest': '向你发送了好友请求',
@@ -377,6 +434,7 @@ const zhCN: Record<string, string> = {
   'account.emailSent': '请打开邮箱查收链接。', 'account.sessions': '登录会话', 'account.sessionsDesc': '如果在共用设备上登录过，请退出所有其他会话。',
   'account.delete': '删除账号', 'account.deleteDesc': '请在隐私中心发起永久删除。',
   'account.goPrivacy': '前往隐私中心', 'account.memberSince': '{date} 加入',
+  'account.sessionNote': '登录凭据只保存在这台设备上，并会安全刷新。如果你用过共用设备，请退出其他所有会话。',
 
   'errors.generic': '出了点问题，请再试一次。', 'errors.required': '这一项不能为空。',
   'errors.credentials': '邮箱或密码不正确。', 'errors.network': '网络不可用，请检查网络后再试。',

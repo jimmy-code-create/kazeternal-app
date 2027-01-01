@@ -9,6 +9,7 @@ export interface Profile {
   bio: string;
   status_text: string;
   avatar_url: string | null;
+  anniversary_date?: string | null;
   created_at: string;
   updated_at?: string;
 }

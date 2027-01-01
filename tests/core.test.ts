@@ -1,8 +1,34 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { isAnniversaryDateValid, needsOnboarding } from '../src/lib/onboarding.ts';
 import { CATALOG, GAMES, gameTitle, gameTagline } from '../src/features/games/catalog.ts';
 import { avatarTone, clamp, getErrorMessage, graphemeCount, initials } from '../src/lib/utils.ts';
 import { MIN_PASSWORD_LENGTH, authCopy, classifyAuthError, resolveAuthError } from '../src/lib/authErrors.ts';
+
+test('app version is bumped to 1.0.1 with versionCode 2', () => {
+  const pkg = JSON.parse(readFileSync('package.json', 'utf8')) as { version: string };
+  assert.equal(pkg.version, '1.0.1');
+  const gradle = readFileSync('android/app/build.gradle', 'utf8');
+  assert.match(gradle, /versionCode\s+2\b/);
+  assert.match(gradle, /versionName\s+"1\.0\.1"/);
+});
+
+test('onboarding is gated on a missing anniversary date and validates dates', () => {
+  assert.equal(needsOnboarding(null), false);
+  assert.equal(needsOnboarding({}), true);
+  assert.equal(needsOnboarding({ anniversary_date: null }), true);
+  assert.equal(needsOnboarding({ anniversary_date: '' }), true);
+  assert.equal(needsOnboarding({ anniversary_date: '2024-05-20' }), false);
+
+  const today = new Date(2027, 0, 1);
+  assert.equal(isAnniversaryDateValid('2027-01-01', today), true);
+  assert.equal(isAnniversaryDateValid('2026-12-31', today), true);
+  assert.equal(isAnniversaryDateValid('2027-01-02', today), false);
+  assert.equal(isAnniversaryDateValid('2024-02-30', today), false);
+  assert.equal(isAnniversaryDateValid('', today), false);
+  assert.equal(isAnniversaryDateValid('20-05-2024', today), false);
+});
 
 test('game library has 24 unique titles with valid metadata', () => {
   assert.equal(GAMES.length, 24);

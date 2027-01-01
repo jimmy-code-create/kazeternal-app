@@ -5,7 +5,7 @@ import {
   Ban, Check, Clock3, Flag, MessageCircle, Search, UserMinus, UserPlus, Users, X,
 } from 'lucide-react';
 import {
-  Avatar, Badge, Button, ConfirmDialog, EmptyState, ErrorState, IconButton, Input, Modal, PageHeader, Segmented, Spinner,
+  Avatar, Badge, Button, ConfirmDialog, EmptyState, ErrorState, IconButton, Input, Modal, PageHeader, PageLoader, Segmented,
 } from '../../components/ui';
 import { ReportModal } from '../moderation/ReportModal';
 import { supabase, uniqueChannel } from '../../lib/supabase';
@@ -227,7 +227,7 @@ export function FriendsScreen() {
 
       {tab === 'friends' && (
         <section className="friends-section">
-          {friendsQuery.isLoading || profilesQuery.isLoading ? <div className="page-loader"><Spinner /></div> : friendsQuery.isError || profilesQuery.isError ? (
+          {friendsQuery.isLoading || profilesQuery.isLoading ? <PageLoader label={t('friends.loading')} /> : friendsQuery.isError || profilesQuery.isError ? (
             <ErrorState message={t('errors.network')} onRetry={() => { void friendsQuery.refetch(); void profilesQuery.refetch(); }} retryLabel={t('common.retry')} />
           ) : friends.length === 0 ? (
             <EmptyState icon={<Users size={26} />} title={t('friends.empty')} body={t('friends.emptyBody')} action={<Button icon={<Search size={16} />} onClick={() => setTab('search')}>{t('friends.addFriend')}</Button>} />
@@ -253,7 +253,9 @@ export function FriendsScreen() {
 
       {tab === 'requests' && (
         <section className="friends-section stack">
-          {requestsQuery.isLoading ? <div className="page-loader"><Spinner /></div> : (
+          {requestsQuery.isLoading ? <PageLoader label={t('friends.loading')} /> : requestsQuery.isError ? (
+            <ErrorState message={t('errors.network')} onRetry={() => void requestsQuery.refetch()} retryLabel={t('common.retry')} />
+          ) : (
             <>
               <div className="section-head"><h2>{t('friends.incoming')}</h2><Badge tone="lavender">{incoming.length}</Badge></div>
               {incoming.length === 0 ? <div className="card card-pad muted small">{t('friends.noRequests')}</div> : (
@@ -303,12 +305,26 @@ export function FriendsScreen() {
         <section className="friends-section stack">
           <div className="input-group search-big">
             <Search size={18} />
-            <Input value={searchText} onChange={(e) => setSearchText(e.target.value)} placeholder={t('friends.search')} autoFocus />
+            <Input id="friend-search-input" value={searchText} onChange={(e) => setSearchText(e.target.value)} placeholder={t('friends.search')} autoFocus />
           </div>
           {debounced.length < 2 ? (
-            <EmptyState icon={<Search size={25} />} title={t('friends.addFriend')} body={t('friends.emptyBody')} compact />
-          ) : searchQuery.isLoading ? <div className="page-loader"><Spinner /></div> : searchQuery.data?.length === 0 ? (
-            <EmptyState icon={<Users size={24} />} title={t('chats.noPeople')} body={t('friends.search')} compact />
+            <EmptyState
+              icon={<Search size={25} />}
+              title={t('friends.addFriend')}
+              body={t('friends.emptyBody')}
+              action={<Button size="sm" variant="secondary" icon={<Search size={14} />} onClick={() => document.getElementById('friend-search-input')?.focus()}>{t('common.search')}</Button>}
+              compact
+            />
+          ) : searchQuery.isLoading ? <PageLoader label={t('friends.loading')} /> : searchQuery.isError ? (
+            <ErrorState message={t('errors.network')} onRetry={() => void searchQuery.refetch()} retryLabel={t('common.retry')} />
+          ) : searchQuery.data?.length === 0 ? (
+            <EmptyState
+              icon={<Users size={24} />}
+              title={t('chats.noPeople')}
+              body={t('friends.search')}
+              action={<Button size="sm" variant="secondary" onClick={() => setSearchText('')}>{t('friends.clearSearch')}</Button>}
+              compact
+            />
           ) : (
             <div className="stack-sm">
               {(searchQuery.data ?? []).map((p) => {

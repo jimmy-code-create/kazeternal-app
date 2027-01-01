@@ -126,6 +126,8 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const bottomRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
+  const nearBottomRef = useRef(true);
+  const lastMsgIdRef = useRef<string | null>(null);
   const channelRef = useRef<ReturnType<typeof supabase.channel> | null>(null);
   const typingTimers = useRef<Record<string, number>>({});
   const lastTypingSent = useRef(0);
@@ -283,10 +285,33 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [text, editing, conversationId, uid]);
 
-  // Scroll to newest message
+  // Scroll to newest message without jumping while reading older messages
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' });
-  }, [messages.length]);
+    lastMsgIdRef.current = null;
+    nearBottomRef.current = true;
+  }, [conversationId]);
+
+  useEffect(() => {
+    const last = messages[messages.length - 1];
+    if (!last || lastMsgIdRef.current === last.id) return;
+    const first = lastMsgIdRef.current === null;
+    lastMsgIdRef.current = last.id;
+    if (first) {
+      requestAnimationFrame(() => {
+        const el = scrollRef.current;
+        if (!el) return;
+        el.scrollTop = el.scrollHeight;
+        nearBottomRef.current = true;
+      });
+      return;
+    }
+    if (last.sender_id === uid || nearBottomRef.current) {
+      requestAnimationFrame(() => {
+        const el = scrollRef.current;
+        if (el) el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' });
+      });
+    }
+  }, [messages, uid]);
 
   // Stop recorder on unmount
   useEffect(() => () => {
@@ -298,7 +323,7 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
 
   const broadcastTyping = (typing: boolean) => {
     if (!channelRef.current || !uid) return;
-    void channelRef.current.send({ type: 'broadcast', event: 'typing', payload: { userId: uid, name: profile?.display_name || 'Someone', typing } }).catch(() => {});
+    void channelRef.current.send({ type: 'broadcast', event: 'typing', payload: { userId: uid, name: profile?.display_name || t('common.someone'), typing } }).catch(() => {});
   };
 
   const onTextChange = (value: string) => {
@@ -561,7 +586,7 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
       <div className="chat-shell">
         <div className="chat-top"><div className="chat-top-inner"><IconButton label={t('common.back')} onClick={() => navigate('/chats')}><X size={20} /></IconButton><span className="strong">{t('chats.title')}</span></div></div>
         <div className="page-narrow" style={{ padding: 20, width: '100%', margin: '0 auto' }}>
-          <EmptyState icon={<MessageCircle size={25} />} title={t('chats.title')} body={getErrorMessage(roomQuery.error, t('errors.generic'))} action={<Button onClick={() => navigate('/chats')}>{t('chats.title')}</Button>} />
+          <EmptyState icon={<MessageCircle size={25} />} title={t('chats.title')} body={getErrorMessage(roomQuery.error, t('errors.generic'))} action={<Button onClick={() => navigate('/chats')}>{t('chats.backToList')}</Button>} />
         </div>
       </div>
     );
@@ -584,7 +609,7 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
               </span>
             ) : <Avatar name={directOther?.display_name || 'K'} src={directOther?.avatar_url} size={40} online={directOnline} />}
             <span className="chat-peer-text">
-              <b className="truncate">{conv.kind === 'group' ? (conv.title || 'Circle') : (directOther?.display_name || 'Chat')}</b>
+              <b className="truncate">{conv.kind === 'group' ? (conv.title || t('chats.untitledCircle')) : (directOther?.display_name || t('chats.untitledChat'))}</b>
               <small className={cn('truncate', otherTypingText && 'typing-text')}>
                 {otherTypingText || (isGroup ? `${members.length} ${t('common.members')}` : directOnline ? t('common.online') : `@${directOther?.username || ''}`)}
               </small>
@@ -629,7 +654,14 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
       )}
 
       <div className="chat-main">
-        <div className="chat-scroll" ref={scrollRef}>
+        <div
+          className="chat-scroll"
+          ref={scrollRef}
+          onScroll={(e) => {
+            const el = e.currentTarget;
+            nearBottomRef.current = el.scrollHeight - el.scrollTop - el.clientHeight < 140;
+          }}
+        >
           {isGroup && conv.announcement && (
             <div className="announcement-banner">
               <span className="announcement-ic"><Megaphone size={16} /></span>
@@ -637,7 +669,12 @@ function ChatRoom({ conversationId }: { conversationId: string }) {
             </div>
           )}
           {messages.length === 0 ? (
-            <EmptyState icon={<MessageCircle size={26} />} title={t('chats.noMessages')} body={isGroup ? t('chats.circleDescPlaceholder') : t('home.subtitle')} />
+            <EmptyState
+              icon={<MessageCircle size={26} />}
+              title={t('chats.emptyTitle')}
+              body={t('chats.noMessages')}
+              action={<Button size="sm" variant="secondary" onClick={() => inputRef.current?.focus()}>{t('chats.sayHello')}</Button>}
+            />
           ) : messages.map((m, idx) => {
             const prev = idx > 0 ? messages[idx - 1] : null;
             const showDay = !prev || new Date(prev.created_at).toDateString() !== new Date(m.created_at).toDateString();

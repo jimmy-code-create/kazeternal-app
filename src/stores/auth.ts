@@ -38,6 +38,7 @@ interface AuthState {
   signOutOthers: () => Promise<void>;
   refresh: () => Promise<void>;
   saveProfile: (patch: Partial<Pick<Profile, 'username' | 'display_name' | 'bio' | 'status_text' | 'avatar_url'>>) => Promise<void>;
+  completeOnboarding: (input: { display_name: string; avatar_url: string | null; anniversary_date: string }) => Promise<void>;
   saveSettings: (patch: Partial<UserSettings>) => Promise<void>;
 }
 
@@ -205,6 +206,23 @@ export const useAuthStore = create<AuthState>((set, get) => ({
     });
     if (error) throw error;
     set({ profile: next });
+  },
+
+  completeOnboarding: async ({ display_name, avatar_url, anniversary_date }) => {
+    const current = get().profile;
+    if (!current) throw new Error('Not signed in');
+    const { data, error } = await supabase.rpc('complete_onboarding', {
+      p_display_name: display_name.trim(),
+      p_avatar_url: avatar_url,
+      p_anniversary_date: anniversary_date,
+    });
+    if (error) throw error;
+    const saved = (Array.isArray(data) ? data[0] : data) as Profile | null;
+    if (saved && typeof saved === 'object' && saved.id) {
+      set({ profile: { ...current, ...saved } });
+    } else {
+      set({ profile: { ...current, display_name: display_name.trim(), avatar_url: avatar_url ?? current.avatar_url, anniversary_date } });
+    }
   },
 
   saveSettings: async (patch) => {

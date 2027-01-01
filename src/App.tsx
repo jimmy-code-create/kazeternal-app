@@ -14,6 +14,8 @@ import { useAuthStore } from './stores/auth';
 import { toast } from './stores/ui';
 import { supabase, isNative } from './lib/supabase';
 import { getErrorMessage } from './lib/utils';
+import { needsOnboarding } from './lib/onboarding';
+import { OnboardingPage } from './features/onboarding/OnboardingPage';
 import {
   AuthCallbackPage, ForgotPasswordPage, LoginPage, ResetPasswordPage, SignupPage, VerifyEmailPage, WelcomePage,
 } from './features/auth/AuthPages';
@@ -48,6 +50,13 @@ function ProtectedRoute() {
   const location = useLocation();
   if (!initialized) return <BootScreen />;
   if (!user) return <Navigate to="/welcome" replace state={{ from: location.pathname + location.search }} />;
+  return <Outlet />;
+}
+
+function OnboardingGate() {
+  const { profile, loadingProfile } = useAuthStore();
+  if (!profile && loadingProfile) return <BootScreen />;
+  if (needsOnboarding(profile)) return <OnboardingPage />;
   return <Outlet />;
 }
 
@@ -138,26 +147,28 @@ function AppRoutes() {
         <Route path="/reset-password" element={<ResetPasswordPage />} />
 
         <Route element={<ProtectedRoute />}>
-          <Route element={<AppShell />}>
-            <Route index element={<HomeScreen />} />
-            <Route path="/chats" element={<ChatsScreen />} />
-            <Route path="/friends" element={<FriendsScreen />} />
-            <Route path="/games" element={<GamesScreen />} />
-            <Route path="/games/room/:roomId" element={<GameRoomPage />} />
-            <Route path="/games/:key" element={<GameDetailPage />} />
-            <Route path="/profile" element={<ProfileScreen />} />
-            <Route path="/profile/edit" element={<EditProfilePage />} />
-            <Route path="/notifications" element={<NotificationsPage />} />
-            <Route path="/settings" element={<SettingsScreen />} />
-            <Route path="/settings/theme" element={<ThemePage />} />
-            <Route path="/settings/language" element={<LanguagePage />} />
-            <Route path="/settings/privacy" element={<PrivacyPage />} />
-            <Route path="/settings/notifications" element={<NotificationSettingsPage />} />
-            <Route path="/settings/wellbeing" element={<WellbeingPage />} />
-            <Route path="/settings/blocked" element={<BlockedUsersPage />} />
-            <Route path="/settings/account" element={<AccountPage />} />
+          <Route element={<OnboardingGate />}>
+            <Route element={<AppShell />}>
+              <Route index element={<HomeScreen />} />
+              <Route path="/chats" element={<ChatsScreen />} />
+              <Route path="/friends" element={<FriendsScreen />} />
+              <Route path="/games" element={<GamesScreen />} />
+              <Route path="/games/room/:roomId" element={<GameRoomPage />} />
+              <Route path="/games/:key" element={<GameDetailPage />} />
+              <Route path="/profile" element={<ProfileScreen />} />
+              <Route path="/profile/edit" element={<EditProfilePage />} />
+              <Route path="/notifications" element={<NotificationsPage />} />
+              <Route path="/settings" element={<SettingsScreen />} />
+              <Route path="/settings/theme" element={<ThemePage />} />
+              <Route path="/settings/language" element={<LanguagePage />} />
+              <Route path="/settings/privacy" element={<PrivacyPage />} />
+              <Route path="/settings/notifications" element={<NotificationSettingsPage />} />
+              <Route path="/settings/wellbeing" element={<WellbeingPage />} />
+              <Route path="/settings/blocked" element={<BlockedUsersPage />} />
+              <Route path="/settings/account" element={<AccountPage />} />
+            </Route>
+            <Route path="/chats/:id" element={<ChatRoomPage />} />
           </Route>
-          <Route path="/chats/:id" element={<ChatRoomPage />} />
         </Route>
 
         <Route path="*" element={<CatchAll />} />

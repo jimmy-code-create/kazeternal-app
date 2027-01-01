@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import {
   ArrowRight, Gamepad2, MessageCircle, MoonStar, Plus, RefreshCw, Search, Sparkles, UserPlus, Users, Wind,
 } from 'lucide-react';
-import { Avatar, Badge, Button, EmptyState, Spinner } from '../../components/ui';
+import { Avatar, Badge, Button, EmptyState, ErrorState, Spinner } from '../../components/ui';
 import { useAuthStore } from '../../stores/auth';
 import { useConversations, useFriendProfiles, usePresenceMap } from '../../hooks/useChat';
 import { useT } from '../../i18n';
@@ -36,7 +36,7 @@ export function HomeScreen() {
   const navigate = useNavigate();
   const { profile, settings } = useAuthStore();
   const userId = profile?.id;
-  const { data: conversations, isLoading: loadingConvs } = useConversations();
+  const { data: conversations, isLoading: loadingConvs, isError: convsError, refetch: refetchConvs } = useConversations();
   const { data: friends = [] } = useFriendProfiles();
   const friendIds = useMemo(() => friends.map((f) => f.id), [friends]);
   const { data: presence } = usePresenceMap(friendIds, friendIds.length > 0);
@@ -60,7 +60,7 @@ export function HomeScreen() {
       <section className="home-hero">
         <div className="hero-copy">
           <span className="welcome-tagline">{t('brand.tagline')}</span>
-          <h1>{greeting}, <em>{profile?.display_name?.split(' ')[0] || 'friend'}</em></h1>
+          <h1>{greeting}, <em>{profile?.display_name?.split(' ')[0] || t('home.friendFallback')}</em></h1>
           <p>{t('home.subtitle')}</p>
           <div className="quick-grid">
             <button type="button" className="quick-card quick-lavender" onClick={() => navigate('/chats?new=1')}>
@@ -102,7 +102,9 @@ export function HomeScreen() {
             <h2>{t('home.recentChats')}</h2>
             <button type="button" className="link" onClick={() => navigate('/chats')}>{t('common.viewAll')} <ArrowRight size={13} /></button>
           </div>
-          {loadingConvs ? <div className="page-loader" style={{ minHeight: 120 }}><Spinner /></div> : recent.length === 0 ? (
+          {loadingConvs ? <div className="page-loader" style={{ minHeight: 120 }}><Spinner /><span>{t('common.loading')}</span></div> : convsError ? (
+            <ErrorState message={t('errors.network')} onRetry={() => void refetchConvs()} retryLabel={t('common.retry')} />
+          ) : recent.length === 0 ? (
             <EmptyState icon={<MessageCircle size={25} />} title={t('home.noChats')} body={t('home.noChatsBody')} action={<Button size="sm" icon={<Plus size={15} />} onClick={() => navigate('/chats?new=1')}>{t('home.startChat')}</Button>} compact />
           ) : (
             <div className="convo-cards">

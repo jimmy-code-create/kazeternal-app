@@ -72,7 +72,7 @@ export function SettingsScreen() {
         <div>
           <b>Kazeternal</b>
           <p className="small muted">{t('brand.meaning')}</p>
-          <p className="tiny faint" style={{ marginTop: 4 }}>{t('settings.version', { version: '1.0.0' })}</p>
+          <p className="tiny faint" style={{ marginTop: 4 }}>{t('settings.version', { version: '1.0.1' })}</p>
         </div>
       </div>
     </div>
@@ -111,7 +111,7 @@ export function ThemePage() {
           </button>
         ))}
       </div>
-      <p className="form-note" style={{ marginTop: 16 }}>Kazeternal uses Obsidian, Pearl, Lavender, Mint, Peach and Sky across every theme.</p>
+      <p className="form-note" style={{ marginTop: 16 }}>{t('settings.themeNote')}</p>
     </div>
   );
 }
@@ -137,7 +137,7 @@ export function LanguagePage() {
           </button>
         ))}
       </div>
-      <p className="form-note" style={{ marginTop: 14 }}>中文（简体、繁體）与 English are fully translated. Other languages cover the main navigation and common actions, with English as a fallback.</p>
+      <p className="form-note" style={{ marginTop: 14 }}>{t('settings.languageNote')}</p>
     </div>
   );
 }
@@ -160,7 +160,7 @@ async function exportData(userId: string) {
   const firstError = queries.find((q) => q.error)?.error;
   if (firstError) throw firstError;
   return {
-    exported_at: new Date().toISOString(), app: 'Kazeternal', version: '1.0.0',
+    exported_at: new Date().toISOString(), app: 'Kazeternal', version: '1.0.1',
     profile: profile.data, settings: settings.data, conversations: conversations.data,
     memberships: memberships.data, messages: messages.data, friendships: friendships.data,
     friend_requests: requests.data, blocks: blocks.data, reports: reports.data, notifications: notifications.data,
@@ -251,13 +251,13 @@ export function PrivacyPage() {
           <Segmented value={settings.profile_visibility} onChange={(v) => void patch({ profile_visibility: v })} options={[
             { value: 'everyone', label: t('privacy.profileEveryone') }, { value: 'friends', label: t('privacy.profileFriends') },
           ]} />
-          <p className="small muted">Profiles stay discoverable by username for friend requests. Private fields such as email and settings are never shown.</p>
+          <p className="small muted">{t('privacy.discoverabilityNote')}</p>
         </section>
         <section className="card card-pad">
           <SettingRow icon={<MessageCircle size={18} />} title={t('privacy.messageRequests')} desc={t('privacy.messageRequestsDesc')} right={<Toggle label={t('privacy.messageRequests')} checked={settings.allow_message_requests} onChange={(v) => void patch({ allow_message_requests: v })} />} />
         </section>
         <section className="card card-pad stack">
-          <div className="row-between"><div><b>{t('privacy.sessions')}</b><p className="small muted">Supabase Auth · {t('privacy.currentDevice')}</p></div><Smartphone size={18} className="faint" /></div>
+          <div className="row-between"><div><b>{t('privacy.sessions')}</b><p className="small muted">{t('privacy.currentSession')}</p></div><Smartphone size={18} className="faint" /></div>
           <Button variant="secondary" loading={busy === 'sessions'} onClick={() => void doSignOutOthers()}>{t('privacy.signOutAll')}</Button>
         </section>
         <section className="card card-pad">
@@ -266,7 +266,7 @@ export function PrivacyPage() {
         <section className="card card-pad danger-zone">
           <SettingRow danger icon={<Trash2 size={18} />} title={t('privacy.deleteAccount')} desc={t('privacy.deleteDesc')} right={<Button size="sm" variant="danger" onClick={() => setConfirmDelete(true)}>{t('common.delete')}</Button>} />
         </section>
-        <p className="form-note">Kazeternal does not claim end-to-end encryption. Messages are protected by secure authentication, transport encryption and database Row Level Security. Media is stored in a public-read bucket with unguessable links; do not share anything you would not want copied.</p>
+        <p className="form-note">{t('privacy.securityNote')}</p>
       </div>
       <ConfirmDialog open={confirmDelete} onClose={() => setConfirmDelete(false)} onConfirm={() => void deleteAccount()} title={t('privacy.deleteAccount')} body={t('privacy.deleteConfirm')} confirmLabel={t('common.delete')} cancelLabel={t('common.cancel')} danger loading={busy === 'delete'} />
     </div>
@@ -358,7 +358,7 @@ export function WellbeingPage() {
           <span className="empty-icon"><HeartHandshake size={22} /></span>
           <div>
             <b>{t('wellbeing.sessionTime', { min: sessionMin })}</b>
-            <p className="small muted">Kazeternal never uses streaks or guilt to keep you here. Come and go as you please.</p>
+            <p className="small muted">{t('wellbeing.gentleNote')}</p>
           </div>
         </section>
       </div>
@@ -450,7 +450,7 @@ export function AccountPage() {
         <hr className="divider" />
         <SettingRow danger icon={<Trash2 size={18} />} title={t('account.delete')} desc={t('account.deleteDesc')} right={<Button size="sm" variant="danger" onClick={() => navigate('/settings/privacy')}>{t('account.goPrivacy')}</Button>} />
       </div>
-      <p className="form-note" style={{ marginTop: 14 }}>Session tokens are stored locally on this device and refreshed securely. Sign out of all other sessions if you used a shared device.</p>
+      <p className="form-note" style={{ marginTop: 14 }}>{t('account.sessionNote')}</p>
     </div>
   );
 }

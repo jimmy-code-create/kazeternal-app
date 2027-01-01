@@ -35,15 +35,31 @@ export function GamesScreen() {
   const navigate = useNavigate();
   const featured = GAMES.filter((g) => g.featured);
   const [heroIdx, setHeroIdx] = useState(0);
-  const hero = featured[heroIdx % featured.length];
+  const hero = featured.length > 0 ? featured[heroIdx % featured.length] : null;
   const [history] = useState(() => getGameHistory());
   const categories: GameCategory[] = ['conversation', 'word', 'multiplayer'];
+
+  if (GAMES.length === 0) {
+    return (
+      <div className="page games-page">
+        <div className="page-title-row">
+          <div><h1 className="page-h1">{t('games.title')}</h1><p className="page-sub">{t('games.subtitle')}</p></div>
+        </div>
+        <EmptyState
+          icon={<Gamepad2 size={26} />}
+          title={t('games.emptyTitle')}
+          body={t('games.emptyBody')}
+          action={<Button onClick={() => navigate('/')}>{t('games.backHome')}</Button>}
+        />
+      </div>
+    );
+  }
 
   return (
     <div className="page games-page">
       <div className="page-title-row">
         <div><h1 className="page-h1">{t('games.title')}</h1><p className="page-sub">{t('games.subtitle')}</p></div>
-        <span className="page-deco">{CATALOG[hero.key]?.emoji}</span>
+        <span className="page-deco">{hero ? CATALOG[hero.key]?.emoji : null}</span>
       </div>
 
       {hero && (
@@ -87,20 +103,30 @@ export function GamesScreen() {
         return (
           <section key={cat} className="games-section">
             <div className="section-head"><h2>{lang.startsWith('zh') ? meta.zh : meta.en}</h2><span className="section-count">{list.length}</span></div>
-            <div className="games-grid">
-              {list.map((g) => (
-                <button key={g.key} type="button" className={`game-card accent-${g.accent}`} onClick={() => navigate(`/games/${g.key}`)}>
-                  <span className={`game-card-emoji game-${g.accent}`}>{g.emoji}</span>
-                  <b className="game-card-title">{gameTitle(g, lang)}</b>
-                  <p className="game-card-tag">{gameTagline(g, lang)}</p>
-                  <div className="game-card-foot">
-                    <span><Users size={12} /> {g.playersMin === g.playersMax ? g.playersMin : `${g.playersMin}–${g.playersMax}`}</span>
-                    <span><Clock3 size={12} /> {g.minutes}m</span>
-                    <span className="game-card-modes">{modeLabel(g, t).slice(0, 2).map((m) => <i key={m}>{m}</i>)}</span>
-                  </div>
-                </button>
-              ))}
-            </div>
+            {list.length === 0 ? (
+              <EmptyState
+                compact
+                icon={<Gamepad2 size={24} />}
+                title={t('games.emptyTitle')}
+                body={t('games.emptyBody')}
+                action={<Button size="sm" variant="secondary" onClick={() => navigate('/')}>{t('games.backHome')}</Button>}
+              />
+            ) : (
+              <div className="games-grid">
+                {list.map((g) => (
+                  <button key={g.key} type="button" className={`game-card accent-${g.accent}`} onClick={() => navigate(`/games/${g.key}`)}>
+                    <span className={`game-card-emoji game-${g.accent}`}>{g.emoji}</span>
+                    <b className="game-card-title">{gameTitle(g, lang)}</b>
+                    <p className="game-card-tag">{gameTagline(g, lang)}</p>
+                    <div className="game-card-foot">
+                      <span><Users size={12} /> {g.playersMin === g.playersMax ? g.playersMin : `${g.playersMin}–${g.playersMax}`}</span>
+                      <span><Clock3 size={12} /> {t('games.minutesShort', { min: g.minutes })}</span>
+                      <span className="game-card-modes">{modeLabel(g, t).slice(0, 2).map((m) => <i key={m}>{m}</i>)}</span>
+                    </div>
+                  </button>
+                ))}
+              </div>
+            )}
           </section>
         );
       })}

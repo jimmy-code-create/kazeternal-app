@@ -159,7 +159,7 @@ export function WelcomePage() {
       </main>
       <footer className="welcome-foot">
         <span className="meaning">风不止，爱不止 · {t('brand.meaning')}</span>
-        <span>Kazeternal · v1.0.0</span>
+        <span>Kazeternal · v1.0.1</span>
       </footer>
     </div>
   );
